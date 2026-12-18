@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — H
 
-Товаров на этой странице: 65. Данные фида на 2026-12-17.
+Товаров на этой странице: 77. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -15,8 +15,10 @@
 | Half-Life: Opposing Force — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-half-life-opposing-force-steam |
 | Halloween: The Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-halloween-the-game-steam |
 | Halls of Torment — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-halls-of-torment-steam |
+| Halo Wars: Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-halo-wars-definitive-edition-steam |
 | Halo: Campaign Evolved — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-halo-campaign-evolved-steam |
 | Halo: The Master Chief Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-halo-the-master-chief-collection-steam |
+| Happy Wheels — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-happy-wheels-steam |
 | Happy's Humble Burger Cult — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-happy-s-humble-burger-cult-steam |
 | Harry Potter: Quidditch Champions — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-harry-potter-quidditch-champions-steam |
 | Haste — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-haste-steam |
@@ -34,10 +36,14 @@
 | Hellblade: Senua's Sacrifice — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hellblade-senua-s-sacrifice-steam |
 | HELLDIVERS™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-helldivers-2-steam |
 | HELLDIVERS™ Dive Harder Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-helldivers-dive-harder-edition-steam |
+| Hellish Quart — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hellish-quart-steam |
 | Hello Kitty Island Adventure — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hello-kitty-island-adventure-steam |
 | Hello Neighbor 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hello-neighbor-2-steam |
 | Hello Neighbor — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hello-neighbor-steam |
+| Her Story — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-her-story-steam |
 | Heretic + Hexen — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-heretic-hexen-steam |
+| Hero's Hour — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hero-s-hour-steam |
+| Heroes of Hammerwatch II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-heroes-of-hammerwatch-ii-steam |
 | Heroes of Might & Magic V: Tribes of the East — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-heroes-of-might-magic-v-tribes-of-the-east-steam |
 | Heroes Of Might And Magic III — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-heroes-of-might-and-magic-iii-steam |
 | Heroes of Might and Magic: Olden Era — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-heroes-of-might-and-magic-olden-era-steam |
@@ -46,14 +52,18 @@
 | High On Life 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-high-on-life-2-steam |
 | High On Life — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-high-on-life-steam |
 | High Times — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-high-times-steam |
+| HighFleet — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-highfleet-steam |
 | HITMAN World of Assassination — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hitman-world-of-assassination-steam |
+| Hobo: Tough Life — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hobo-tough-life-steam |
 | Holdfast: Nations At War — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-holdfast-nations-at-war-steam |
 | Hollow Knight — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hollow-knight-steam |
 | Hollow Knight: Silksong — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hollow-knight-silksong-steam |
 | Homefront®: The Revolution — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-homefront-the-revolution-steam |
 | Homeworld 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-homeworld-3-steam |
+| Hooked on You: A Dead by Daylight Dating Sim™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hooked-on-you-a-dead-by-daylight-dating-sim-steam |
 | Horripilant — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-horripilant-steam |
 | HORSE CLUB Ride West — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-horse-club-ride-west-steam |
+| Hot Lava — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hot-lava-steam |
 | HOT WHEELS UNLEASHED™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hot-wheels-unleashed-steam |
 | Hotel Architect — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hotel-architect-steam |
 | Hotline Miami 2: Wrong Number — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hotline-miami-2-wrong-number-steam |
@@ -62,6 +72,8 @@
 | How to Fish — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-how-to-fish-steam |
 | How to Survive 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-how-to-survive-2-steam |
 | Hozy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hozy-steam |
+| HROT — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hrot-steam |
+| HudSight - оверлей прицела — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hudsight-overley-pritsela-steam |
 | Hull Rupture — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hull-rupture-steam |
 | Human Fall Flat — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-human-fall-flat-steam |
 | HumanitZ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-humanitz-steam |

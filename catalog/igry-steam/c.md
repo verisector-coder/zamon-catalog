@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — C
 
-Товаров на этой странице: 130. Данные фида на 2026-12-17.
+Товаров на этой странице: 142. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -53,6 +53,8 @@
 | CarX Drift Racing Online — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-carx-drift-racing-online-steam |
 | CarX Street — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-carx-street-steam |
 | Case Solved: The London Files — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-case-solved-the-london-files-steam |
+| Cash Cleaner Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cash-cleaner-simulator-steam |
+| Cast n Chill — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cast-n-chill-steam |
 | Castle Crashers® — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-castle-crashers-steam |
 | Castlevania: Belmont's Curse — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-castlevania-belmont-s-curse-steam |
 | Casualties: Unknown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-casualties-unknown-steam |
@@ -60,9 +62,11 @@
 | Cat Mail Co. — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cat-mail-co-steam |
 | Cat Quest II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cat-quest-ii-steam |
 | Cataclismo — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cataclismo-steam |
+| Catherine Classic — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-catherine-classic-steam |
 | Cats Around Us: Black Cat — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cats-around-us-black-cat-steam |
 | Celeste — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-celeste-steam |
 | Chained Together — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-chained-together-steam |
+| Cheap Car Repair — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cheap-car-repair-steam |
 | Chernobylite Complete Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-chernobylite-complete-edition-steam |
 | Chess Ultra — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-chess-ultra-steam |
 | Children of Morta — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-children-of-morta-steam |
@@ -77,6 +81,7 @@
 | City Car Driving 2.0 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-city-car-driving-2-0-steam |
 | City Car Driving — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-city-car-driving-steam |
 | Clair Obscur: Expedition 33 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-clair-obscur-expedition-33-steam |
+| Click the Button — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-click-the-button-steam |
 | Clid The Snail — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-clid-the-snail-steam |
 | Clive Barker's Hellraiser: Revival — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-clive-barker-s-hellraiser-revival-steam |
 | Clone Drone in the Danger Zone — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-clone-drone-in-the-danger-zone-steam |
@@ -95,12 +100,15 @@
 | Construction Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-construction-simulator-steam |
 | Content Warning — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-content-warning-steam |
 | Contraband Police — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-contraband-police-steam |
+| ContractVille — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-contractville-steam |
 | CONTROL Resonant — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-control-resonant-steam |
 | CONTROL Ultimate Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-control-ultimate-edition-steam |
 | Cookie Clicker — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cookie-clicker-steam |
 | Copa City: Matchday Manager — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-copa-city-matchday-manager-steam |
+| Copycat — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-copycat-steam |
 | Coral Island — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-coral-island-steam |
 | Core Keeper — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-core-keeper-steam |
+| Coromon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-coromon-steam |
 | Corsair Cove — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-corsair-cove-steam |
 | Cosmoteer: Конструктор и командир звездолёта — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cosmoteer-konstruktor-i-komandir-zvezdoleta-steam |
 | Cossacks 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cossacks-3-steam |
@@ -109,9 +117,12 @@
 | Cowboy Life Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cowboy-life-simulator-steam |
 | Cozy Grove: Camp Spirit — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cozy-grove-camp-spirit-steam |
 | Craft The World — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-craft-the-world-steam |
+| Creaks — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-creaks-steam |
 | Creepy Shift: Uncle Joe’s Motel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-creepy-shift-uncle-joe-s-motel-steam |
 | Creepy Tale: Snow Child — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-creepy-tale-snow-child-steam |
+| Crime Boss: Rockay City — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crime-boss-rockay-city-steam |
 | Crime Scene Cleaner — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crime-scene-cleaner-steam |
+| Crime Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crime-simulator-steam |
 | Crimson Desert — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crimson-desert-steam |
 | Crimson Moon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crimson-moon-steam |
 | CRISIS CORE –FINAL FANTASY VII– REUNION — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crisis-core-final-fantasy-vii-reunion-steam |
@@ -122,6 +133,7 @@
 | Crusader Kings III — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crusader-kings-iii-steam |
 | Cry Babies Magic Tears: The Big Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cry-babies-magic-tears-the-big-game-steam |
 | Crypt of the NecroDancer — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crypt-of-the-necrodancer-steam |
+| Crysis 2 - Maximum Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crysis-2-maximum-edition-steam |
 | Crysis 2 Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crysis-2-remastered-steam |
 | Crysis 3 Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crysis-3-remastered-steam |
 | Crysis Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crysis-remastered-steam |

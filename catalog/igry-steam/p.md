@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — P
 
-Товаров на этой странице: 90. Данные фида на 2026-12-17.
+Товаров на этой странице: 107. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -23,6 +23,7 @@
 | Pass the Fear — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pass-the-fear-steam |
 | Path of Exile 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-path-of-exile-2-steam |
 | Pathfinder: Wrath of the Righteous - Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pathfinder-wrath-of-the-righteous-enhanced-edition-steam |
+| Pathogenic — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pathogenic-steam |
 | Pathologic 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pathologic-3-steam |
 | Pavlov — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pavlov-steam |
 | PAW Patrol™ Щенячий патруль: Мир динозавров — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-paw-patrol-schenyachiy-patrul-mir-dinozavrov-steam |
@@ -34,6 +35,7 @@
 | PEAK — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-peak-steam |
 | Peggle Deluxe — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-peggle-deluxe-steam |
 | Peglin — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-peglin-steam |
+| Pentiment — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pentiment-steam |
 | People Playground — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-people-playground-steam |
 | Persona 3 Reload — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-persona-3-reload-steam |
 | Persona 4 Arena Ultimax — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-persona-4-arena-ultimax-steam |
@@ -43,12 +45,17 @@
 | Persona 5 Tactica — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-persona-5-tactica-steam |
 | Persona® 5 Strikers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-persona-5-strikers-steam |
 | Phantom Blade Zero — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phantom-blade-zero-steam |
+| Pharaoh™: A New Era — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pharaoh-a-new-era-steam |
 | Phasmophobia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phasmophobia-steam |
+| Phoenix Point — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phoenix-point-steam |
 | PICO PARK — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pico-park-steam |
+| Pikuniku — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pikuniku-steam |
 | Pillars of Eternity II: Deadfire — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pillars-of-eternity-ii-deadfire-steam |
 | Pillars of Eternity — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pillars-of-eternity-steam |
+| Pioneers of Pagonia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pioneers-of-pagonia-steam |
 | Pizza Tower — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pizza-tower-steam |
 | Plague Inc: Evolved — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-plague-inc-evolved-steam |
+| Planescape: Torment: Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-planescape-torment-enhanced-edition-steam |
 | Planet Coaster 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-planet-coaster-2-steam |
 | Planet of Lana — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-planet-of-lana-steam |
 | Planet Zoo 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-planet-zoo-2-steam |
@@ -60,17 +67,24 @@
 | PlateUp! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-plateup-steam |
 | Poker Night at the Inventory — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-poker-night-at-the-inventory-steam |
 | Police Simulator: Patrol Officers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-police-simulator-patrol-officers-steam |
+| Police Stories — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-police-stories-steam |
+| Poly Bridge 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-poly-bridge-2-steam |
 | Poly Bridge — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-poly-bridge-steam |
 | Pool Cleaning Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pool-cleaning-simulator-steam |
 | Portal 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-portal-2-steam |
 | Portal Knights — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-portal-knights-steam |
 | Portal — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-portal-steam |
 | POSTAL 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-postal-2-steam |
+| POSTAL: Brain Damaged — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-postal-brain-damaged-steam |
+| Potato Please — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-potato-please-steam |
 | Potion Craft: Alchemist Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-potion-craft-alchemist-simulator-steam |
+| Potionomics — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-potionomics-steam |
 | PowerWash Simulator 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-powerwash-simulator-2-steam |
 | PowerWash Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-powerwash-simulator-steam |
 | PRAGMATA — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pragmata-steam |
 | Pratfall — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pratfall-steam |
+| Predator: Hunting Grounds — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-predator-hunting-grounds-steam |
+| Prehistoric Kingdom — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prehistoric-kingdom-steam |
 | Prelude Dark Pain — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prelude-dark-pain-steam |
 | Prey — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prey-steam |
 | Prince of Persia The Lost Crown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prince-of-persia-the-lost-crown-steam |
@@ -82,6 +96,7 @@
 | Prison Architect — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prison-architect-steam |
 | Pro Jank Footy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pro-jank-footy-steam |
 | Probably Stolen – симулятор магазина в киберпанке — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-probably-stolen-simulyator-magazina-v-kiberpanke-steam |
+| Project Hospital — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-project-hospital-steam |
 | Project Motor Racing — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-project-motor-racing-steam |
 | Project Neon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-project-neon-steam |
 | Project Wingman — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-project-wingman-steam |
@@ -91,8 +106,10 @@
 | Prototype™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prototype-steam |
 | Psalm 5:9-13 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psalm-5-9-13-steam |
 | Psychonauts — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psychonauts-steam |
+| Psychopomp GOLD — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psychopomp-gold-steam |
 | PUKEY GODDESS SHOT TRICK — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pukey-goddess-shot-trick-steam |
 | Pummel Party — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pummel-party-steam |
+| Pumpkin Jack — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pumpkin-jack-steam |
 | Puppergeist — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-puppergeist-steam |
 | Pure Pool Pro — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pure-pool-pro-steam |
 | Pure Pool — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pure-pool-steam |

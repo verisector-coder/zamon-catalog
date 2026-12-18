@@ -1,12 +1,14 @@
 # Игры для ПК (Steam) — M
 
-Товаров на этой странице: 128. Данные фида на 2026-12-17.
+Товаров на этой странице: 141. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
 | Machinarium — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-machinarium-steam |
+| Machine Party — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-machine-party-steam |
+| Mad Games Tycoon 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mad-games-tycoon-2-steam |
 | Mad King Redemption — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mad-king-redemption-steam |
 | Mad Max — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mad-max-steam |
 | MADiSON — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-madison-steam |
@@ -16,6 +18,7 @@
 | Mafia: Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mafia-definitive-edition-steam |
 | Mafia: The Old Country — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mafia-the-old-country-steam |
 | Mage Arena — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mage-arena-steam |
+| Magicka 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-magicka-2-steam |
 | Magicka — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-magicka-steam |
 | Mama's Sleeping Angels — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mama-s-sleeping-angels-steam |
 | Mandate Order — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mandate-order-steam |
@@ -40,11 +43,14 @@
 | Max Payne 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-max-payne-3-steam |
 | MECCHA CHAMELEON — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-meccha-chameleon-steam |
 | Mechabellum — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mechabellum-steam |
+| MechWarrior 5: Clans — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mechwarrior-5-clans-steam |
 | MechWarrior 5: Mercenaries — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mechwarrior-5-mercenaries-steam |
+| Medal of Honor™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-medal-of-honor-steam |
 | Medieval Dynasty — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-medieval-dynasty-steam |
 | Mega City Force — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mega-city-force-steam |
 | Megabonk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-megabonk-steam |
 | Melvor Idle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-melvor-idle-steam |
+| Men of War II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-men-of-war-ii-steam |
 | MENACE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-menace-steam |
 | Meowgic — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-meowgic-steam |
 | METAL EDEN — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metal-eden-steam |
@@ -67,8 +73,10 @@
 | Microsoft Flight Simulator 2024 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-microsoft-flight-simulator-2024-steam |
 | Middle-earth™: Shadow of Mordor™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-middle-earth-shadow-of-mordor-steam |
 | Middle-earth™: Shadow of War™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-middle-earth-shadow-of-war-steam |
+| Midnight Ghost Hunt — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-midnight-ghost-hunt-steam |
 | Midnight Murder Club — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-midnight-murder-club-steam |
 | Might & Magic: Heroes VI — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-might-magic-heroes-vi-steam |
+| Might & Magic® Heroes® VII — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-might-magic-heroes-vii-steam |
 | Milk outside a bag of milk outside a bag of milk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-milk-outside-a-bag-of-milk-outside-a-bag-of-milk-steam |
 | MIMESIS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mimesis-steam |
 | Mina the Hollower — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mina-the-hollower-steam |
@@ -77,7 +85,9 @@
 | Minecraft Dungeons II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minecraft-dungeons-ii-steam |
 | Minecraft Dungeons — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minecraft-dungeons-steam |
 | Minecraft Legends — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minecraft-legends-steam |
+| MineMogul — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minemogul-steam |
 | Mini Motorways — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mini-motorways-steam |
+| MIO: Memories in Orbit — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mio-memories-in-orbit-steam |
 | Mirror's Edge™ Catalyst — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mirror-s-edge-catalyst-steam |
 | Mirror's Edge™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mirror-s-edge-steam |
 | MISERY — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-misery-steam |
@@ -116,9 +126,11 @@
 | MotoGP™23 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-motogp23-steam |
 | MotoGP™24 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-motogp24-steam |
 | MotoGP™26 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-motogp26-steam |
+| Motor Town: Behind The Wheel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-motor-town-behind-the-wheel-steam |
 | Motorhome: Traveling North America 2 Collector's Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-motorhome-traveling-north-america-2-collector-s-edition-steam |
 | MOTORSLICE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-motorslice-steam |
 | Mount & Blade II: Bannerlord — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mount-blade-ii-bannerlord-steam |
+| Mount & Blade — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mount-blade-steam |
 | Mount & Blade: Warband — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mount-blade-warband-steam |
 | Mouthwashing — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mouthwashing-steam |
 | Moving Out — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-moving-out-steam |
@@ -133,4 +145,5 @@
 | My Summer Car — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-summer-car-steam |
 | My Time at Sandrock — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-time-at-sandrock-steam |
 | My Winter Car — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-winter-car-steam |
+| Mycopunk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mycopunk-steam |
 | myPOPGOES — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mypopgoes-steam |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — W
 
-Товаров на этой странице: 82. Данные фида на 2026-12-17.
+Товаров на этой странице: 90. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -17,7 +17,9 @@
 | Warhammer 40,000: Boltgun — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-boltgun-steam |
 | Warhammer 40,000: Chaos Gate - Daemonhunters — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-chaos-gate-daemonhunters-steam |
 | Warhammer 40,000: Darktide — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-darktide-steam |
+| Warhammer 40,000: Dawn of War - Anniversary Edition (Classic) — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-dawn-of-war-anniversary-edition-classic-steam |
 | Warhammer 40,000: Dawn of War - Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-dawn-of-war-definitive-edition-steam |
+| Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic) — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-dawn-of-war-ii-anniversary-edition-classic-steam |
 | Warhammer 40,000: Dawn of War III — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-dawn-of-war-iii-steam |
 | Warhammer 40,000: Dawn of War IV — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-dawn-of-war-iv-steam |
 | Warhammer 40,000: Gladius - Relics of War — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhammer-40-000-gladius-relics-of-war-steam |
@@ -34,6 +36,7 @@
 | Warhounds — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warhounds-steam |
 | WARNO — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-warno-steam |
 | Wartales — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wartales-steam |
+| Wasteland 2: Director's Cut — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wasteland-2-director-s-cut-steam |
 | Wasteland 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wasteland-3-steam |
 | Watch Dogs®: Legion — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-watch-dogs-legion-steam |
 | Watch\_Dogs™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-watch-dogs-steam |
@@ -41,10 +44,12 @@
 | Waterpark Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-waterpark-simulator-steam |
 | Wavetale — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wavetale-steam |
 | Way of the Hunter 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-way-of-the-hunter-2-steam |
+| Way of the Hunter — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-way-of-the-hunter-steam |
 | Wayfinder — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wayfinder-steam |
 | We Were Here Expeditions: The FriendShip — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-expeditions-the-friendship-steam |
 | We Were Here Forever — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-forever-steam |
 | We Were Here Together — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-together-steam |
+| We Were Here Too — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-too-steam |
 | WEBFISHING — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-webfishing-steam |
 | Well Dweller — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-well-dweller-steam |
 | What Remains of Edith Finch — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-what-remains-of-edith-finch-steam |
@@ -74,10 +79,12 @@
 | WolfQuest: Anniversary Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolfquest-anniversary-edition-steam |
 | Workers & Resources: Soviet Republic — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-workers-resources-soviet-republic-steam |
 | World of Goo — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-world-of-goo-steam |
+| WORLD OF HORROR — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-world-of-horror-steam |
 | World War Z — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-world-war-z-steam |
 | WorldBox - God Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worldbox-god-simulator-steam |
 | Worms Armageddon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worms-armageddon-steam |
 | Worms Reloaded — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worms-reloaded-steam |
+| Worms Revolution — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worms-revolution-steam |
 | Worms Rumble — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worms-rumble-steam |
 | Worms Ultimate Mayhem — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worms-ultimate-mayhem-steam |
 | Worms W.M.D — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worms-w-m-d-steam |
@@ -85,6 +92,7 @@
 | WRC 10 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-10-fia-world-rally-championship-steam |
 | WRC 8 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-8-fia-world-rally-championship-steam |
 | Wreck Runners — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreck-runners-steam |
+| Wreckfest 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreckfest-2-steam |
 | Wreckfest — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreckfest-steam |
 | WUCHANG: Fallen Feathers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wuchang-fallen-feathers-steam |
 | WWE 2K26 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wwe-2k26-steam |

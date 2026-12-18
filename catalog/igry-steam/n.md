@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — N
 
-Товаров на этой странице: 44. Данные фида на 2026-12-17.
+Товаров на этой странице: 50. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -25,6 +25,8 @@
 | Neon Abyss 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-neon-abyss-2-steam |
 | Neon Abyss — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-neon-abyss-steam |
 | Neon White — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-neon-white-steam |
+| Neva — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-neva-steam |
+| Neverwinter Nights: Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-neverwinter-nights-enhanced-edition-steam |
 | Ni no Kuni™ II: Revenant Kingdom — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ni-no-kuni-ii-revenant-kingdom-steam |
 | NieR Replicant ver.1.22474487139… — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nier-replicant-ver-1-22474487139-steam |
 | NieR:Automata — Game of the YoRHa Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nier-automata-game-of-the-yorha-edition-steam |
@@ -39,10 +41,13 @@
 | Nivalis Nights — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nivalis-nights-steam |
 | No Man's Sky — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-no-man-s-sky-steam |
 | No More Room in Hell 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-no-more-room-in-hell-2-steam |
+| No One Survived — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-no-one-survived-steam |
 | No Rest for the Wicked — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-no-rest-for-the-wicked-steam |
 | No, I'm not a Human — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-no-i-m-not-a-human-steam |
+| Nobody Saves the World — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nobody-saves-the-world-steam |
 | Nobody Wants to Die — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nobody-wants-to-die-steam |
 | Noita — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-noita-steam |
+| Nordic Ashes: Survivors of Ragnarok — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nordic-ashes-survivors-of-ragnarok-steam |
 | Norland — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-norland-steam |
 | Northgard: Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-northgard-definitive-edition-steam |
 | Not For Broadcast — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-not-for-broadcast-steam |
@@ -50,3 +55,4 @@
 | Nuclear Nightmare — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nuclear-nightmare-steam |
 | Nuclear Option — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nuclear-option-steam |
 | Nuclear Throne — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nuclear-throne-steam |
+| Nunholy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nunholy-steam |

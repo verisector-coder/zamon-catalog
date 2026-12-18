@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — V
 
-Товаров на этой странице: 24. Данные фида на 2026-12-17.
+Товаров на этой странице: 29. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -16,6 +16,7 @@
 | Vampire: The Masquerade – Swansong — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-the-masquerade-swansong-steam |
 | Vampires: Bloodlord Rising — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampires-bloodlord-rising-steam |
 | Vampyr — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampyr-steam |
+| Vanquish — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vanquish-steam |
 | VEIN — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vein-steam |
 | Vengeance of Mr. Peppermint — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vengeance-of-mr-peppermint-steam |
 | Verdun — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-verdun-steam |
@@ -23,10 +24,14 @@
 | VHOLUME — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vholume-steam |
 | Victoria 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-victoria-3-steam |
 | Viewfinder — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-viewfinder-steam |
+| Visage — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-visage-steam |
 | Viscera Cleanup Detail — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-viscera-cleanup-detail-steam |
 | VLADiK BRUTAL — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vladik-brutal-steam |
+| Void Crew — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-void-crew-steam |
 | Void Miner — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-void-miner-steam |
 | VOID/BREAKER — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-void-breaker-steam |
 | Voidling Bound — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-voidling-bound-steam |
+| Voidtrain — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-voidtrain-steam |
+| Volcanoids — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-volcanoids-steam |
 | Voltaire: The Vegan Vampire — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-voltaire-the-vegan-vampire-steam |
 | VTOL VR — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vtol-vr-steam |

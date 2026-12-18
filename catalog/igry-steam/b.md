@@ -1,21 +1,25 @@
 # Игры для ПК (Steam) — B
 
-Товаров на этой странице: 115. Данные фида на 2026-12-17.
+Товаров на этой странице: 132. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
 | Back 4 Blood — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-back-4-blood-steam |
+| Back to the Dawn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-back-to-the-dawn-steam |
 | Backpack Battles — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-backpack-battles-steam |
+| Backpack Hero — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-backpack-hero-steam |
 | Backrooms Lost Runners — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-backrooms-lost-runners-steam |
 | BACKROOMS: APPREHENSION — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-backrooms-apprehension-steam |
 | Backrooms: Escape Together — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-backrooms-escape-together-steam |
 | Balatro — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-balatro-steam |
 | Baldi's Basics Plus — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-baldi-s-basics-plus-steam |
 | Baldur's Gate 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-baldur-s-gate-3-steam |
+| Baldur's Gate II: Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-baldur-s-gate-ii-enhanced-edition-steam |
 | Baldur's Gate: Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-baldur-s-gate-enhanced-edition-steam |
 | BALL x PIT — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ball-x-pit-steam |
+| Banishers: Ghosts of New Eden — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-banishers-ghosts-of-new-eden-steam |
 | Barbarian Saga: The Beastmaster — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-barbarian-saga-the-beastmaster-steam |
 | Barony — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-barony-steam |
 | Barotrauma — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-barotrauma-steam |
@@ -41,13 +45,20 @@
 | Battletoads — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-battletoads-steam |
 | Bayonetta — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bayonetta-steam |
 | BeamNG.drive — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beamng-drive-steam |
+| Bear and Breakfast — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bear-and-breakfast-steam |
 | Bears In Space — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bears-in-space-steam |
 | Beast of Reincarnation — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beast-of-reincarnation-steam |
+| Beasts of Bermuda — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beasts-of-bermuda-steam |
+| Beat Cop — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beat-cop-steam |
 | Beat Saber — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beat-saber-steam |
 | Beauties and the Stranded — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beauties-and-the-stranded-steam |
 | Beer Manufacture Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beer-manufacture-simulator-steam |
+| Beholder 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beholder-2-steam |
 | Beholder — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beholder-steam |
+| Beholder: Conductor — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-beholder-conductor-steam |
+| Bejeweled® 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bejeweled-3-steam |
 | Bellwright — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bellwright-steam |
+| Ben and Ed — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ben-and-ed-steam |
 | Bench Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bench-simulator-steam |
 | Bendy and the Dark Revival — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bendy-and-the-dark-revival-steam |
 | Bendy and the Ink Machine — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bendy-and-the-ink-machine-steam |
@@ -67,6 +78,7 @@
 | BioShock™ 2 Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bioshock-2-remastered-steam |
 | BioShock™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bioshock-steam |
 | BioShock® 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bioshock-2-steam |
+| Biped — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-biped-steam |
 | BIRDCAGE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-birdcage-steam |
 | Birds Watching — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-birds-watching-steam |
 | BitCraft Online — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bitcraft-online-steam |
@@ -86,6 +98,7 @@
 | BLEACH Rebirth of Souls — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bleach-rebirth-of-souls-steam |
 | Blood and Bacon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-blood-and-bacon-steam |
 | Blood Dungeon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-blood-dungeon-steam |
+| Blood West — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-blood-west-steam |
 | Bloodstained: Ritual of the Night — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bloodstained-ritual-of-the-night-steam |
 | Bloons TD 6 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bloons-td-6-steam |
 | Blue Prince — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-blue-prince-steam |
@@ -93,6 +106,7 @@
 | BOMBANANA! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bombanana-steam |
 | BONELAB — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bonelab-steam |
 | Bonki D Bonk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bonki-d-bonk-steam |
+| BOOK OF HOURS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-book-of-hours-steam |
 | Bopl Battle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bopl-battle-steam |
 | Borderlands 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-2-steam |
 | Borderlands 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-3-steam |
@@ -100,6 +114,7 @@
 | Borderlands Game of the Year Enhanced — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-game-of-the-year-enhanced-steam |
 | Borderlands Game of the Year — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-game-of-the-year-steam |
 | Borderlands: The Pre-Sequel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-the-pre-sequel-steam |
+| BPM: BULLETS PER MINUTE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bpm-bullets-per-minute-steam |
 | Bramble: The Mountain King — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bramble-the-mountain-king-steam |
 | Breathedge 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-breathedge-2-steam |
 | Breathedge — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-breathedge-steam |
@@ -115,9 +130,11 @@
 | Brothers - A Tale of Two Sons — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-brothers-a-tale-of-two-sons-steam |
 | Brutal Legend — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-brutal-legend-steam |
 | Buckshot Roulette — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-buckshot-roulette-steam |
+| Bugsnax — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bugsnax-steam |
 | Builder Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-builder-simulator-steam |
 | Bulletstorm: Full Clip Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bulletstorm-full-clip-edition-steam |
 | Bully: Scholarship Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bully-scholarship-edition-steam |
 | Burglin' Gnomes — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-burglin-gnomes-steam |
+| Burnout™ Paradise Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-burnout-paradise-remastered-steam |
 | Bus Simulator 21 Next Stop — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bus-simulator-21-next-stop-steam |
 | Bus Simulator 27 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bus-simulator-27-steam |

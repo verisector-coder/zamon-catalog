@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — E
 
-Товаров на этой странице: 44. Данные фида на 2026-12-17.
+Товаров на этой странице: 51. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -12,27 +12,34 @@
 | EA SPORTS™ WRC — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ea-sports-wrc-steam |
 | EARTH DEFENSE FORCE 5 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-earth-defense-force-5-steam |
 | EARTH DEFENSE FORCE 6 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-earth-defense-force-6-steam |
+| Eastshade — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eastshade-steam |
 | Eastward — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eastward-steam |
+| Easy Delivery Co. — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-easy-delivery-co-steam |
 | Easy Red 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-easy-red-2-steam |
 | Echo Weaver — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echo-weaver-steam |
 | Echoes of Aincrad — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echoes-of-aincrad-steam |
 | Echoes of the End: Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echoes-of-the-end-enhanced-edition-steam |
 | Echoes of the Plum Grove — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echoes-of-the-plum-grove-steam |
 | Eco — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eco-steam |
+| Eldegarde — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eldegarde-steam |
 | ELDEN RING NIGHTREIGN — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elden-ring-nightreign-steam |
 | ELDEN RING — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elden-ring-steam |
 | Electrician Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-electrician-simulator-steam |
+| Elin — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elin-steam |
 | Elite Dangerous — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elite-dangerous-steam |
 | Empires of the Undergrowth — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-empires-of-the-undergrowth-steam |
 | Empyrion - Galactic Survival — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-empyrion-galactic-survival-steam |
+| Endacopia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endacopia-steam |
 | ENDER LILIES: Quietus of the Knights — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ender-lilies-quietus-of-the-knights-steam |
 | ENDER MAGNOLIA: Bloom in the Mist — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ender-magnolia-bloom-in-the-mist-steam |
 | ENDLESS Legend™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endless-legend-2-steam |
 | ENDLESS Space™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endless-space-2-steam |
+| Endzone - A World Apart — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endzone-a-world-apart-steam |
 | Enshrouded — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-enshrouded-steam |
 | Enter the Gungeon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-enter-the-gungeon-steam |
 | Escape from Duckov 逃离鸭科夫 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-from-duckov-steam |
 | Escape from Tarkov — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-from-tarkov-steam |
+| Escape Simulator 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-simulator-2-steam |
 | Escape Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-simulator-steam |
 | Escape the Backrooms — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-the-backrooms-steam |
 | Esoteric Ebb — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-esoteric-ebb-steam |

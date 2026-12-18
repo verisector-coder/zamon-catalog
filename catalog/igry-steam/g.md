@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — G
 
-Товаров на этой странице: 63. Данные фида на 2026-12-17.
+Товаров на этой странице: 70. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -18,6 +18,7 @@
 | Gears 5 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gears-5-steam |
 | Gears of War: E-Day — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gears-of-war-e-day-steam |
 | Gears of War: Reloaded — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gears-of-war-reloaded-steam |
+| Gears Tactics — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gears-tactics-steam |
 | Gecko Gods — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gecko-gods-steam |
 | Generation Zero® — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-generation-zero-steam |
 | Geometry Dash — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-geometry-dash-steam |
@@ -27,8 +28,10 @@
 | Ghost Watchers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ghost-watchers-steam |
 | Ghostrunner 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ghostrunner-2-steam |
 | Ghostrunner — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ghostrunner-steam |
+| Ghosts of Tabor — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ghosts-of-tabor-steam |
 | Ghostwire: Tokyo — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ghostwire-tokyo-steam |
 | Gloomhaven — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gloomhaven-steam |
+| Gloomwood — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gloomwood-steam |
 | Goat Simulator 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-goat-simulator-3-steam |
 | Goat Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-goat-simulator-steam |
 | God of War Рагнарёк — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-god-of-war-ragnarek-steam |
@@ -53,18 +56,22 @@
 | Gray Zone Warfare — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gray-zone-warfare-steam |
 | GreedFall — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-greedfall-steam |
 | Green Hell — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-green-hell-steam |
+| Gremlins, Inc. — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gremlins-inc-steam |
 | GRID Legends — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grid-legends-steam |
 | Griftlands — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-griftlands-steam |
 | Grim Dawn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grim-dawn-steam |
+| Grim Fandango Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grim-fandango-remastered-steam |
 | GRIME II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grime-ii-steam |
 | GRIME — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grime-steam |
 | GRIS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gris-steam |
+| Grocery Store Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grocery-store-simulator-steam |
 | GROUND BRANCH — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ground-branch-steam |
 | Ground Zero Hero — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ground-zero-hero-steam |
 | Grounded 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grounded-2-steam |
 | Grounded — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grounded-steam |
 | GTFO — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gtfo-steam |
 | Guild Wars® Reforged — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-guild-wars-reforged-steam |
+| Guilty as Sock! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-guilty-as-sock-steam |
 | GUILTY GEAR -STRIVE- — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-guilty-gear-strive-steam |
 | Gunfire Reborn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gunfire-reborn-steam |
 | Guns, Gore and Cannoli 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-guns-gore-and-cannoli-2-steam |

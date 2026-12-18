@@ -2,7 +2,7 @@
 
 Цифровые игры для консолей PlayStation.
 
-Товаров в разделе: 987. Данные фида на 2026-12-17.
+Товаров в разделе: 987. Данные фида на 2026-12-18.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 

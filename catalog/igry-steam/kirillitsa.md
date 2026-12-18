@@ -1,11 +1,12 @@
 # Игры для ПК (Steam) — Кириллица
 
-Товаров на этой странице: 23. Данные фида на 2026-12-17.
+Товаров на этой странице: 27. Данные фида на 2026-12-18.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
+| Ваша мать — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vasha-mat-steam |
 | Ведьмак 3: Дикая Охота — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vedmak-3-dikaya-ohota-steam |
 | Вечеринка Апокалипсиса — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vecherinka-apokalipsisa-steam |
 | Гриззи и лемминги - Безумная вечеринка — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grizzi-i-lemmingi-bezumnaya-vecherinka-steam |
@@ -17,10 +18,13 @@
 | ЗВЁЗДНЫЕ ВОЙНЫ Джедаи: Павший Орден™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-zvezdnye-voyny-dzhedai-pavshiy-orden-steam |
 | Издание Spiritfarer®: Farewell — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-izdanie-spiritfarer-farewell-steam |
 | Казино с друзьями — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-kazino-s-druzyami-steam |
+| КЛЕТЬ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-klet-steam |
+| Крысотопия — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-krysotopiya-steam |
 | Максимальное издание Battlefield™ Hardline — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-maksimalnoe-izdanie-battlefield-hardline-steam |
 | Одни из нас™: Часть I — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-odni-iz-nas-chast-i-steam |
 | Одни из нас™: Часть II Обновленная версия — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-odni-iz-nas-chast-ii-obnovlennaya-versiya-steam |
 | Отряд самоубийц: Конец Лиги справедливости — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-otryad-samoubiyts-konets-ligi-spravedlivosti-steam |
+| Партизаны 1941 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-partizany-1941-steam |
 | Полное издание «Horizon Запретный Запад» — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-polnoe-izdanie-horizon-zapretnyy-zapad-steam |
 | Призрак Цусимы: Режиссёрская версия — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prizrak-tsusimy-rezhisserskaya-versiya-steam |
 | РУСЫ ПРОТИВ ЯЩЕРОВ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rusy-protiv-yascherov-2-steam |

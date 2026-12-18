@@ -1,6 +1,6 @@
 # Подарочные карты
 
-Товаров в разделе: 88. Данные фида на 2026-12-17.
+Товаров в разделе: 89. Данные фида на 2026-12-18.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -29,6 +29,7 @@
 | Подарочная карта Apple — Австрия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-avstriya |
 | Подарочная карта Apple — Бельгия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-belgiya |
 | Подарочная карта Apple — Бразилия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-braziliya |
+| Подарочная карта Apple — Великобритания | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-velikobritaniya |
 | Подарочная карта Apple — Германия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-germaniya |
 | Подарочная карта Apple — Индия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-indiya |
 | Подарочная карта Apple — Индонезия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-indoneziya |
