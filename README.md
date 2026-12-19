@@ -86,7 +86,7 @@
 
 Все товары одним файлом: [data/catalog.json](data/catalog.json) и [data/catalog.csv](data/catalog.csv).
 
-Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 85.
+Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 111.
 
 ## Данные для программ
 
