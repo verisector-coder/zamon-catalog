@@ -1,11 +1,12 @@
 # Игры для ПК (Steam) — T
 
-Товаров на этой странице: 248. Данные фида на 2026-12-18.
+Товаров на этой странице: 273. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
+| Tabletop Tavern — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tabletop-tavern-steam |
 | Tactical Breach Wizards — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tactical-breach-wizards-steam |
 | Tailbreak — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tailbreak-steam |
 | Tails of Iron — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tails-of-iron-steam |
@@ -15,6 +16,7 @@
 | Tales of ARISE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-arise-steam |
 | Tales of Graces f Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-graces-f-remastered-steam |
 | Tales of Symphonia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-symphonia-steam |
+| Tales of the Shire: A The Lord of The Rings™ Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-the-shire-a-the-lord-of-the-rings-game-steam |
 | Tales of Vesperia: Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-vesperia-definitive-edition-steam |
 | Tales of Xillia Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-xillia-remastered-steam |
 | Tales of Zestiria — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tales-of-zestiria-steam |
@@ -22,22 +24,29 @@
 | Tannenberg — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tannenberg-steam |
 | Tape to Tape — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tape-to-tape-steam |
 | Tavern Keeper 🍻 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tavern-keeper-steam |
+| Tavern Manager Simulator 🍻 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tavern-manager-simulator-steam |
 | TCG Card Shop Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tcg-card-shop-simulator-steam |
+| Teamfight Manager 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-teamfight-manager-2-steam |
 | Teardown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-teardown-steam |
 | Tears of Metal — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tears-of-metal-steam |
 | Tearscape — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tearscape-steam |
+| Techtonica — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-techtonica-steam |
 | Teenage Mutant Ninja Turtles: Shredder's Revenge — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-teenage-mutant-ninja-turtles-shredder-s-revenge-steam |
 | Teeto — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-teeto-steam |
 | TEKKEN 7 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tekken-7-steam |
 | TEKKEN 8 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tekken-8-steam |
 | Tempest Rising — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tempest-rising-steam |
+| Temtem: Swarm — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-temtem-swarm-steam |
+| Tenebris Somnia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tenebris-somnia-steam |
 | Terminal Shift — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terminal-shift-steam |
 | Terminator: Dark Fate - Defiance — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terminator-dark-fate-defiance-steam |
 | Terminator: Resistance — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terminator-resistance-steam |
 | Terra Invicta — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terra-invicta-steam |
 | Terra Nil — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terra-nil-steam |
+| Terraformers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terraformers-steam |
 | Terraforming Mars — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terraforming-mars-steam |
 | Terraria — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terraria-steam |
+| TerraTech Legion — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terratech-legion-steam |
 | TerraTech — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terratech-steam |
 | Terrinoth®: Heroes of Descent — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-terrinoth-heroes-of-descent-steam |
 | Test Drive Unlimited Solar Crown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-test-drive-unlimited-solar-crown-steam |
@@ -51,11 +60,14 @@
 | The Binding of Isaac — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-binding-of-isaac-steam |
 | The Binding of Isaac: Rebirth — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-binding-of-isaac-rebirth-steam |
 | The Blood of Dawnwalker — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-blood-of-dawnwalker-steam |
+| The Bloodline — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-bloodline-steam |
 | The Bus — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-bus-steam |
 | The Callisto Protocol™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-callisto-protocol-steam |
 | The Casting of Frank Stone™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-casting-of-frank-stone-steam |
+| The Coma 2: Vicious Sisters — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-coma-2-vicious-sisters-steam |
 | The Crew Motorfest — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-crew-motorfest-steam |
 | The Crew™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-crew-2-steam |
+| The Crust — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-crust-steam |
 | The Dark Pictures Anthology: House of Ashes — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-dark-pictures-anthology-house-of-ashes-steam |
 | The Dark Pictures Anthology: Little Hope — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-dark-pictures-anthology-little-hope-steam |
 | The Dark Pictures Anthology: Man of Medan — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-dark-pictures-anthology-man-of-medan-steam |
@@ -83,6 +95,7 @@
 | The Forever Winter — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-forever-winter-steam |
 | The Front — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-front-steam |
 | The Great Ace Attorney Chronicles — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-great-ace-attorney-chronicles-steam |
+| The Great War: Western Front™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-great-war-western-front-steam |
 | The Green Light — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-green-light-steam |
 | The Grinch 2: Saving Christmas — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-grinch-2-saving-christmas-steam |
 | The Gunk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-gunk-steam |
@@ -99,9 +112,11 @@
 | The Knight Witch — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-knight-witch-steam |
 | The Last Campfire — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-last-campfire-steam |
 | The Last Caretaker — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-last-caretaker-steam |
+| The Last Flame — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-last-flame-steam |
 | The Last Gas Station — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-last-gas-station-steam |
 | The Last Spell — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-last-spell-steam |
 | The Last Stand: Aftermath — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-last-stand-aftermath-steam |
+| The Legend of Heroes: Trails in the Sky SC — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-legend-of-heroes-trails-in-the-sky-sc-steam |
 | The Legend of Heroes: Trails in the Sky — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-legend-of-heroes-trails-in-the-sky-steam |
 | The LEGO Movie 2 Videogame — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-lego-movie-2-videogame-steam |
 | The LEGO® Movie - Videogame — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-lego-movie-videogame-steam |
@@ -110,6 +125,7 @@
 | The Long Dark — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-long-dark-steam |
 | The Long Drive — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-long-drive-steam |
 | The Lord of the Rings: Return to Moria™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-lord-of-the-rings-return-to-moria-steam |
+| The Mermaid Mask — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-mermaid-mask-steam |
 | The Midnight Walkers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-midnight-walkers-steam |
 | The Mortuary Assistant — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-mortuary-assistant-steam |
 | The Mound: Omen of Cthulhu — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-mound-omen-of-cthulhu-steam |
@@ -124,6 +140,7 @@
 | The Raven Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-raven-remastered-steam |
 | The Relic: First Guardian — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-relic-first-guardian-steam |
 | The Riftbreaker — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-riftbreaker-steam |
+| The Rogue Prince of Persia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-rogue-prince-of-persia-steam |
 | The Royal Writ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-royal-writ-steam |
 | The Scouring — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-scouring-steam |
 | The Sims™ 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-sims-3-steam |
@@ -136,6 +153,7 @@
 | The Talos Principle 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-talos-principle-2-steam |
 | The Talos Principle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-talos-principle-steam |
 | The Texas Chain Saw Massacre — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-texas-chain-saw-massacre-steam |
+| The Thaumaturge — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-thaumaturge-steam |
 | The Trolley Solution — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-trolley-solution-steam |
 | The Universim — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-universim-steam |
 | The Walking Dead — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-walking-dead-steam |
@@ -168,6 +186,7 @@
 | Thymesia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-thymesia-steam |
 | Tick Tock: A Tale for Two — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tick-tock-a-tale-for-two-steam |
 | Tides of Tomorrow 🌊 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tides-of-tomorrow-steam |
+| Tinkerlands — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tinkerlands-steam |
 | Tiny Bookshop — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tiny-bookshop-steam |
 | Tiny Bunny — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tiny-bunny-steam |
 | Tiny Glade — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tiny-glade-steam |
@@ -190,6 +209,7 @@
 | Tom Clancy's Rainbow Six® Vegas — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-rainbow-six-vegas-steam |
 | Tom Clancy's Splinter Cell Chaos Theory® — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-splinter-cell-chaos-theory-steam |
 | Tom Clancy's Splinter Cell Conviction™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-splinter-cell-conviction-steam |
+| Tom Clancy's Splinter Cell® — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-splinter-cell-steam |
 | Tom Clancy’s Rainbow Six® Extraction — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-rainbow-six-extraction-steam |
 | Tom Clancy’s Splinter Cell Blacklist — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-splinter-cell-blacklist-steam |
 | Tom Clancy’s The Division™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tom-clancy-s-the-division-steam |
@@ -225,9 +245,11 @@
 | Town to City — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-town-to-city-steam |
 | Toy Soldiers: HD — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-toy-soldiers-hd-steam |
 | TOYCRAFTER — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-toycrafter-steam |
+| Trackmania United Forever — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trackmania-united-forever-steam |
 | Trackmania® Turbo — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trackmania-turbo-steam |
 | TRAIL OUT — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trail-out-steam |
 | Trailmakers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trailmakers-steam |
+| Trails in the Sky 2nd Chapter — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trails-in-the-sky-2nd-chapter-steam |
 | Train Sim World® 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-train-sim-world-3-steam |
 | Train Sim World® 6 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-train-sim-world-6-steam |
 | Train Station Renovation — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-train-station-renovation-steam |
@@ -236,6 +258,7 @@
 | Transport Fever 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-transport-fever-3-steam |
 | Travellers Rest — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-travellers-rest-steam |
 | Trepang2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trepang2-steam |
+| Trials Evolution: Gold Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trials-evolution-gold-edition-steam |
 | Trials Fusion™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trials-fusion-steam |
 | Trials of Mana — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trials-of-mana-steam |
 | Trials® Rising — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-trials-rising-steam |
@@ -248,9 +271,11 @@
 | Tropico 6 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tropico-6-steam |
 | Truck-kun is Supporting Me from Another World?! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-truck-kun-is-supporting-me-from-another-world-steam |
 | Truxton Extreme — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-truxton-extreme-steam |
+| TRYP FPV: Drone Racer Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tryp-fpv-drone-racer-simulator-steam |
 | TT Isle of Man: Ride on the Edge 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tt-isle-of-man-ride-on-the-edge-2-steam |
 | TUNIC — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tunic-steam |
 | Turbo Overkill — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-turbo-overkill-steam |
+| Twisted Tower — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-twisted-tower-steam |
 | Two Point Campus — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-two-point-campus-steam |
 | Two Point Hospital — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-two-point-hospital-steam |
 | Two Point Museum — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-two-point-museum-steam |

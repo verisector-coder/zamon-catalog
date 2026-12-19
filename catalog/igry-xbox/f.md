@@ -1,6 +1,6 @@
 # Игры для Xbox — F
 
-Товаров на этой странице: 26. Данные фида на 2026-12-18.
+Товаров на этой странице: 27. Данные фида на 2026-12-19.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -11,6 +11,7 @@
 | Fallout 4: Game of The Year — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-fallout-4-game-of-the-year-xbox |
 | Fallout 76 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-fallout-76-xbox |
 | Far Cry 3 Blood Dragon Classic Edition — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-far-cry-3-blood-dragon-classic-edition-xbox |
+| Far Cry 3 Classic — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-far-cry-3-classic-xbox |
 | Far Cry 4 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-far-cry-4-xbox |
 | Far Cry 5 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-far-cry-5-xbox |
 | Far Cry 6 Anthology Bundle — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-far-cry-6-anthology-bundle-xbox |

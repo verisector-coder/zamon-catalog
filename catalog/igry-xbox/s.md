@@ -1,6 +1,6 @@
 # Игры для Xbox — S
 
-Товаров на этой странице: 47. Данные фида на 2026-12-18.
+Товаров на этой странице: 46. Данные фида на 2026-12-19.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -51,5 +51,4 @@
 | Street Fighter 6 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-street-fighter-6-xbox |
 | Strider — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-strider-xbox |
 | Subnautica: Below Zero — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-subnautica-below-zero-xbox |
-| Super Cyborg — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-super-cyborg-xbox |
 | Syberia - The World Before — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-syberia-the-world-before-xbox |

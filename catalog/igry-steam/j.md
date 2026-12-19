@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — J
 
-Товаров на этой странице: 19. Данные фида на 2026-12-18.
+Товаров на этой странице: 20. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -8,6 +8,7 @@
 |---|---|---|
 | Jagged Alliance 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-jagged-alliance-3-steam |
 | JDM: Japanese Drift Master — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-jdm-japanese-drift-master-steam |
+| Job Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-job-simulator-steam |
 | John Carpenter's Toxic Commando — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-john-carpenter-s-toxic-commando-steam |
 | Jotunnslayer: Hordes of Hel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-jotunnslayer-hordes-of-hel-steam |
 | Journey To The Savage Planet — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-journey-to-the-savage-planet-steam |

@@ -1,6 +1,6 @@
 # Игры для Xbox — C
 
-Товаров на этой странице: 43. Данные фида на 2026-12-18.
+Товаров на этой странице: 46. Данные фида на 2026-12-19.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -16,6 +16,8 @@
 | Call of Duty: Ghosts — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-ghosts-xbox |
 | Call of Duty: Infinite Warfare — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-infinite-warfare-xbox |
 | Call of Duty: Modern Warfare 4 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-modern-warfare-4-xbox |
+| Call of Duty: Modern Warfare II — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-modern-warfare-ii-xbox |
+| Call of Duty: Modern Warfare III — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-modern-warfare-iii-xbox |
 | Call of Duty: Vanguard — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-vanguard-xbox |
 | Call of Duty: WWII — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-duty-wwii-xbox |
 | Call of The Sea — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-call-of-the-sea-xbox |
@@ -23,6 +25,7 @@
 | Car Detailing Simulator — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-car-detailing-simulator-xbox |
 | Car Mechanic Simulator 2021 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-car-mechanic-simulator-2021-xbox |
 | Carmageddon: Max Damage — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-carmageddon-max-damage-xbox |
+| CarX Drift Racing Online — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-carx-drift-racing-online-xbox |
 | Castlevania Collection — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-castlevania-collection-xbox |
 | Cat Quest II — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-cat-quest-ii-xbox |
 | Chess Ultra — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-chess-ultra-xbox |

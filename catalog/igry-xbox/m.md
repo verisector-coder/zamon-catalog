@@ -1,6 +1,6 @@
 # Игры для Xbox — M
 
-Товаров на этой странице: 39. Данные фида на 2026-12-18.
+Товаров на этой странице: 40. Данные фида на 2026-12-19.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -40,6 +40,7 @@
 | Mortal Shell II — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-mortal-shell-ii-xbox |
 | Moto Racer 4 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-moto-racer-4-xbox |
 | Motogp 22 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-motogp-22-xbox |
+| Mount & Blade II: Bannerlord — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-mount-blade-ii-bannerlord-xbox |
 | Mouse: P I for Hire — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-mouse-p-i-for-hire-xbox |
 | Moving Out — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-moving-out-xbox |
 | Mr Prepper — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-mr-prepper-xbox |

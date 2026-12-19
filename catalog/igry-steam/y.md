@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — Y
 
-Товаров на этой странице: 13. Данные фида на 2026-12-18.
+Товаров на этой странице: 14. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -9,6 +9,7 @@
 | Yakuza 0 Director's Cut — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yakuza-0-director-s-cut-steam |
 | Yakuza 5 Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yakuza-5-remastered-steam |
 | Yakuza 6: The Song of Life — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yakuza-6-the-song-of-life-steam |
+| Yakuza Kiwami 3 & Dark Ties — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yakuza-kiwami-3-dark-ties-steam |
 | Yakuza Kiwami — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yakuza-kiwami-steam |
 | Yakuza: Like a Dragon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yakuza-like-a-dragon-steam |
 | YAPYAP — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-yapyap-steam |

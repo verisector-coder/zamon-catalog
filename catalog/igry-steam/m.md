@@ -1,11 +1,12 @@
 # Игры для ПК (Steam) — M
 
-Товаров на этой странице: 141. Данные фида на 2026-12-18.
+Товаров на этой странице: 157. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
+| M.A.S.S. Builder — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-m-a-s-s-builder-steam |
 | Machinarium — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-machinarium-steam |
 | Machine Party — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-machine-party-steam |
 | Mad Games Tycoon 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mad-games-tycoon-2-steam |
@@ -28,8 +29,10 @@
 | Manor Lords — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-manor-lords-steam |
 | Marathon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marathon-steam |
 | Marauders — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marauders-steam |
+| Marc Eckō's Getting Up: Contents Under Pressure — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marc-eck-s-getting-up-contents-under-pressure-steam |
 | Mark of the Ninja: Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mark-of-the-ninja-remastered-steam |
 | Marsupilami 2 - Salsa Palombia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marsupilami-2-salsa-palombia-steam |
+| MARVEL Cosmic Invasion — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marvel-cosmic-invasion-steam |
 | MARVEL Tōkon: Fighting Souls — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marvel-t-kon-fighting-souls-steam |
 | Marvel vs. Capcom: Infinite — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marvel-vs-capcom-infinite-steam |
 | Marvel Человек-Паук 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-marvel-chelovek-pauk-2-steam |
@@ -40,6 +43,8 @@
 | Mass Effect (2007) — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mass-effect-2007-steam |
 | Mass Effect™ издание Legendary — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mass-effect-izdanie-legendary-steam |
 | Mass Effect™: Andromeda, издание Deluxe — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mass-effect-andromeda-izdanie-deluxe-steam |
+| Master Detective Archives: RAIN CODE Plus — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-master-detective-archives-rain-code-plus-steam |
+| Master of Command — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-master-of-command-steam |
 | Max Payne 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-max-payne-3-steam |
 | MECCHA CHAMELEON — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-meccha-chameleon-steam |
 | Mechabellum — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mechabellum-steam |
@@ -49,6 +54,7 @@
 | Medieval Dynasty — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-medieval-dynasty-steam |
 | Mega City Force — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mega-city-force-steam |
 | Megabonk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-megabonk-steam |
+| Melvor Idle 2: A RuneScape Adventure — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-melvor-idle-2-a-runescape-adventure-steam |
 | Melvor Idle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-melvor-idle-steam |
 | Men of War II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-men-of-war-ii-steam |
 | MENACE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-menace-steam |
@@ -61,6 +67,7 @@
 | METAL GEAR SOLID: Peace Walker - Master Collection Version — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metal-gear-solid-peace-walker-master-collection-version-steam |
 | Metal: Hellsinger — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metal-hellsinger-steam |
 | Metaphor: ReFantazio — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metaphor-refantazio-steam |
+| Metel - Horror Escape — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metel-horror-escape-steam |
 | Metro 2033 Redux — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metro-2033-redux-steam |
 | METRO 2039 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metro-2039-steam |
 | Metro Awakening — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-metro-awakening-steam |
@@ -75,11 +82,14 @@
 | Middle-earth™: Shadow of War™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-middle-earth-shadow-of-war-steam |
 | Midnight Ghost Hunt — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-midnight-ghost-hunt-steam |
 | Midnight Murder Club — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-midnight-murder-club-steam |
+| Might & Magic X - Legacy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-might-magic-x-legacy-steam |
 | Might & Magic: Heroes VI — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-might-magic-heroes-vi-steam |
 | Might & Magic® Heroes® VII — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-might-magic-heroes-vii-steam |
 | Milk outside a bag of milk outside a bag of milk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-milk-outside-a-bag-of-milk-outside-a-bag-of-milk-steam |
+| Millennia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-millennia-steam |
 | MIMESIS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mimesis-steam |
 | Mina the Hollower — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mina-the-hollower-steam |
+| Mind Over Magic — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mind-over-magic-steam |
 | MindsEye — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mindseye-steam |
 | Mindustry — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mindustry-steam |
 | Minecraft Dungeons II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minecraft-dungeons-ii-steam |
@@ -87,9 +97,11 @@
 | Minecraft Legends — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minecraft-legends-steam |
 | MineMogul — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-minemogul-steam |
 | Mini Motorways — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mini-motorways-steam |
+| Mini Ninjas — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mini-ninjas-steam |
 | MIO: Memories in Orbit — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mio-memories-in-orbit-steam |
 | Mirror's Edge™ Catalyst — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mirror-s-edge-catalyst-steam |
 | Mirror's Edge™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mirror-s-edge-steam |
+| Mirthwood — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mirthwood-steam |
 | MISERY — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-misery-steam |
 | MiSide — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-miside-steam |
 | Mistfall Hunter — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mistfall-hunter-steam |
@@ -103,6 +115,7 @@
 | Monster Hunter: World — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-monster-hunter-world-steam |
 | Monster Jam Steel Titans — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-monster-jam-steel-titans-steam |
 | Monster Nursery — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-monster-nursery-steam |
+| Monsters are Coming! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-monsters-are-coming-steam |
 | Montabi — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-montabi-steam |
 | Moon Sweepers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-moon-sweepers-steam |
 | Moonlight Chess — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-moonlight-chess-steam |
@@ -138,12 +151,15 @@
 | Mr. Prepper — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mr-prepper-steam |
 | MudRunner — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mudrunner-steam |
 | Murdered: Soul Suspect — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-murdered-soul-suspect-steam |
+| Murky Divers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-murky-divers-steam |
 | Muse Dash — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-muse-dash-steam |
 | MX vs ATV Legends — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mx-vs-atv-legends-steam |
 | MXGP 26 - The Official Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mxgp-26-the-official-game-steam |
 | My Friend Pedro — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-friend-pedro-steam |
+| My Garage — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-garage-steam |
 | My Summer Car — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-summer-car-steam |
 | My Time at Sandrock — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-time-at-sandrock-steam |
 | My Winter Car — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-my-winter-car-steam |
 | Mycopunk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mycopunk-steam |
 | myPOPGOES — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mypopgoes-steam |
+| MyVoiceZoo — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-myvoicezoo-steam |

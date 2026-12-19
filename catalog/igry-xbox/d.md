@@ -1,6 +1,6 @@
 # Игры для Xbox — D
 
-Товаров на этой странице: 55. Данные фида на 2026-12-18.
+Товаров на этой странице: 56. Данные фида на 2026-12-19.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -11,6 +11,7 @@
 | Dark Souls III — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dark-souls-iii-xbox |
 | Darksiders Furys Collection War and Death — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-darksiders-furys-collection-war-and-death-xbox |
 | Darksiders Genesis — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-darksiders-genesis-xbox |
+| Darksiders III — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-darksiders-iii-xbox |
 | De Blob — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-de-blob-xbox |
 | Dead by Daylight Корни Ужаса — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dead-by-daylight-korni-uzhasa-xbox |
 | Dead Island 2 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dead-island-2-xbox |

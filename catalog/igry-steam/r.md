@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — R
 
-Товаров на этой странице: 94. Данные фида на 2026-12-18.
+Товаров на этой странице: 104. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -26,11 +26,15 @@
 | REANIMAL — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-reanimal-steam |
 | Red Dead Online — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-red-dead-online-steam |
 | Red Dead Redemption 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-red-dead-redemption-2-steam |
+| Red Faction — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-red-faction-steam |
+| Redfall — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-redfall-steam |
+| Regiments — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-regiments-steam |
 | REKA — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-reka-steam |
 | REMATCH — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rematch-steam |
 | REMNANT II® — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-remnant-ii-steam |
 | Remnant: From the Ashes — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-remnant-from-the-ashes-steam |
 | REPLACED — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-replaced-steam |
+| Reshine — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-reshine-steam |
 | Resident Evil (1996) — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-resident-evil-1996-steam |
 | Resident Evil 0 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-resident-evil-0-steam |
 | Resident Evil 2 (1998) — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-resident-evil-2-1998-steam |
@@ -53,6 +57,7 @@
 | Return of the Obra Dinn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-return-of-the-obra-dinn-steam |
 | Return to Castle Wolfenstein — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-return-to-castle-wolfenstein-steam |
 | Returnal™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-returnal-steam |
+| Revenge of the Savage Planet — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-revenge-of-the-savage-planet-steam |
 | rFactor 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rfactor-2-steam |
 | RIDE 4 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ride-4-steam |
 | RIDE 5 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ride-5-steam |
@@ -63,7 +68,10 @@
 | Rise of Nations: Extended Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rise-of-nations-extended-edition-steam |
 | Rise of the Ronin — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rise-of-the-ronin-steam |
 | Rise of the Tomb Raider™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rise-of-the-tomb-raider-steam |
+| Risen 2: Dark Waters — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-risen-2-dark-waters-steam |
+| Risen 3 - Titan Lords — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-risen-3-titan-lords-steam |
 | Risen — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-risen-steam |
+| Rising Front — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rising-front-steam |
 | Rising Hell — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rising-hell-steam |
 | Rising Storm 2: Vietnam — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rising-storm-2-vietnam-steam |
 | Risk of Rain 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-risk-of-rain-2-steam |
@@ -72,6 +80,7 @@
 | Rivage — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rivage-steam |
 | Rivals of Aether II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rivals-of-aether-ii-steam |
 | Rivals of Aether — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rivals-of-aether-steam |
+| Riven — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-riven-steam |
 | Road 96 🛣️ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-road-96-steam |
 | Road Redemption — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-road-redemption-steam |
 | Road to Vostok — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-road-to-vostok-steam |
@@ -84,6 +93,7 @@
 | Rogue Heroes: Ruins of Tasos — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rogue-heroes-ruins-of-tasos-steam |
 | Roguebook — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-roguebook-steam |
 | Roman Sands RE:Build — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-roman-sands-re-build-steam |
+| Romancing SaGa 2: Revenge of the Seven — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-romancing-saga-2-revenge-of-the-seven-steam |
 | Romestead — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-romestead-steam |
 | Root — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-root-steam |
 | Rotwood — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rotwood-steam |

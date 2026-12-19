@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — E
 
-Товаров на этой странице: 51. Данные фида на 2026-12-18.
+Товаров на этой странице: 59. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -20,24 +20,32 @@
 | Echoes of Aincrad — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echoes-of-aincrad-steam |
 | Echoes of the End: Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echoes-of-the-end-enhanced-edition-steam |
 | Echoes of the Plum Grove — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-echoes-of-the-plum-grove-steam |
+| Eclipsium — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eclipsium-steam |
 | Eco — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eco-steam |
+| Eden Crafters — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eden-crafters-steam |
 | Eldegarde — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eldegarde-steam |
 | ELDEN RING NIGHTREIGN — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elden-ring-nightreign-steam |
 | ELDEN RING — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elden-ring-steam |
+| Eldest Souls — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eldest-souls-steam |
 | Electrician Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-electrician-simulator-steam |
 | Elin — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elin-steam |
 | Elite Dangerous — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elite-dangerous-steam |
 | Empires of the Undergrowth — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-empires-of-the-undergrowth-steam |
 | Empyrion - Galactic Survival — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-empyrion-galactic-survival-steam |
+| Encased: A Sci-Fi Post-Apocalyptic RPG — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-encased-a-sci-fi-post-apocalyptic-rpg-steam |
 | Endacopia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endacopia-steam |
 | ENDER LILIES: Quietus of the Knights — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ender-lilies-quietus-of-the-knights-steam |
 | ENDER MAGNOLIA: Bloom in the Mist — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ender-magnolia-bloom-in-the-mist-steam |
+| ENDLESS Dungeon™ — Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endless-dungeon-definitive-edition-steam |
 | ENDLESS Legend™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endless-legend-2-steam |
 | ENDLESS Space™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endless-space-2-steam |
 | Endzone - A World Apart — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-endzone-a-world-apart-steam |
+| Enigma of Fear — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-enigma-of-fear-steam |
 | Enshrouded — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-enshrouded-steam |
 | Enter the Gungeon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-enter-the-gungeon-steam |
+| Eriksholm: The Stolen Dream — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-eriksholm-the-stolen-dream-steam |
 | Escape from Duckov 逃离鸭科夫 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-from-duckov-steam |
+| Escape from Playtime — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-from-playtime-steam |
 | Escape from Tarkov — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-from-tarkov-steam |
 | Escape Simulator 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-simulator-2-steam |
 | Escape Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-escape-simulator-steam |

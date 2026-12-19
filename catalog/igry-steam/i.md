@@ -1,14 +1,17 @@
 # Игры для ПК (Steam) — I
 
-Товаров на этой странице: 35. Данные фида на 2026-12-18.
+Товаров на этой странице: 40. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
 | I Am Cat — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-i-am-cat-steam |
+| I Have No Mouth, and I Must Scream — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-i-have-no-mouth-and-i-must-scream-steam |
 | Ib — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ib-steam |
 | ICARUS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-icarus-steam |
+| Idol Manager — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-idol-manager-steam |
+| IfSunSets — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ifsunsets-steam |
 | Immortals Fenyx Rising — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-immortals-fenyx-rising-steam |
 | Immortals of Aveum™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-immortals-of-aveum-steam |
 | In Silence — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-in-silence-steam |
@@ -32,6 +35,8 @@
 | Into the Dead: Our Darkest Days — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-into-the-dead-our-darkest-days-steam |
 | Into the Radius 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-into-the-radius-2-steam |
 | Into the Radius VR — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-into-the-radius-vr-steam |
+| Invincible VS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-invincible-vs-steam |
+| Invokyr — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-invokyr-steam |
 | inZOI — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-inzoi-steam |
 | Ion Fury — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ion-fury-steam |
 | iRacing Arcade — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-iracing-arcade-steam |

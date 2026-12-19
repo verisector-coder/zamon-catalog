@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — U
 
-Товаров на этой странице: 27. Данные фида на 2026-12-18.
+Товаров на этой странице: 28. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -29,6 +29,7 @@
 | Unpacking — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-unpacking-steam |
 | Unrailed! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-unrailed-steam |
 | Unravel Two — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-unravel-two-steam |
+| Unravel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-unravel-steam |
 | Unruly Heroes — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-unruly-heroes-steam |
 | Until Then — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-until-then-steam |
 | Untitled Goose Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-untitled-goose-game-steam |

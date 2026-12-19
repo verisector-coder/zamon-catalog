@@ -1,6 +1,6 @@
 # Игры для Xbox — T
 
-Товаров на этой странице: 57. Данные фида на 2026-12-18.
+Товаров на этой странице: 58. Данные фида на 2026-12-19.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -40,6 +40,7 @@
 | The Raven Remastered — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-raven-remastered-xbox |
 | The Sinking City — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-sinking-city-xbox |
 | The Surge — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-surge-xbox |
+| The Texas Chain Saw Massacre — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-texas-chain-saw-massacre-xbox |
 | The Walking Dead The Final Season — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-walking-dead-the-final-season-xbox |
 | The Walking Dead: The Telltale Definitive Series — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-walking-dead-the-telltale-definitive-series-xbox |
 | The Witcher 3: Wild Hunt — Remastered — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-the-witcher-3-wild-hunt-remastered-xbox |

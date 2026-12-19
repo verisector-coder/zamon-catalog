@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — W
 
-Товаров на этой странице: 90. Данные фида на 2026-12-18.
+Товаров на этой странице: 98. Данные фида на 2026-12-19.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -49,14 +49,18 @@
 | We Were Here Expeditions: The FriendShip — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-expeditions-the-friendship-steam |
 | We Were Here Forever — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-forever-steam |
 | We Were Here Together — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-together-steam |
+| We Were Here Tomorrow — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-tomorrow-steam |
 | We Were Here Too — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-we-were-here-too-steam |
 | WEBFISHING — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-webfishing-steam |
+| Welcome to Elderfield — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-welcome-to-elderfield-steam |
 | Well Dweller — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-well-dweller-steam |
 | What Remains of Edith Finch — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-what-remains-of-edith-finch-steam |
 | WheelMates — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wheelmates-steam |
 | Whiskerwood — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-whiskerwood-steam |
+| Whisper Mountain Outbreak — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-whisper-mountain-outbreak-steam |
 | White Knuckle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-white-knuckle-steam |
 | White Shadows — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-white-shadows-steam |
+| Who's Lila? — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-who-s-lila-steam |
 | Who's Your Daddy?! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-who-s-your-daddy-steam |
 | WILD HEARTS™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wild-hearts-steam |
 | Wildermyth — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wildermyth-steam |
@@ -65,13 +69,16 @@
 | WILL: Follow The Light — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-will-follow-the-light-steam |
 | Windblown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-windblown-steam |
 | Windrose — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-windrose-steam |
+| Winter Burrow — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-winter-burrow-steam |
 | Witch It — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-witch-it-steam |
 | Witch Rise — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-witch-rise-steam |
 | Witchfire — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-witchfire-steam |
 | Witchspire — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-witchspire-steam |
+| Wizard with a Gun — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wizard-with-a-gun-steam |
 | Wo Long: Fallen Dynasty — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wo-long-fallen-dynasty-steam |
 | Wobbledogs — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wobbledogs-steam |
 | Wolcen: Lords of Mayhem — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolcen-lords-of-mayhem-steam |
+| Wolfenstein 3D — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolfenstein-3d-steam |
 | Wolfenstein II: The New Colossus — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolfenstein-ii-the-new-colossus-steam |
 | Wolfenstein: The New Order — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolfenstein-the-new-order-steam |
 | Wolfenstein: The Old Blood — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolfenstein-the-old-blood-steam |
@@ -91,6 +98,7 @@
 | Wrap House Simulator🌯 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrap-house-simulator-steam |
 | WRC 10 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-10-fia-world-rally-championship-steam |
 | WRC 8 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-8-fia-world-rally-championship-steam |
+| WRC 9 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-9-fia-world-rally-championship-steam |
 | Wreck Runners — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreck-runners-steam |
 | Wreckfest 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreckfest-2-steam |
 | Wreckfest — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreckfest-steam |

@@ -2,7 +2,7 @@
 
 Открытый каталог интернет-магазина ZAMON: названия товаров, платформы и адреса страниц на сайте. Магазин: https://zamon.app/
 
-Данные каталога собраны из фида магазина на 2026-12-18. Актуальные цена и наличие указаны на странице товара на сайте.
+Данные каталога собраны из фида магазина на 2026-12-19. Актуальные цена и наличие указаны на странице товара на сайте.
 
 ## Кто такие ZAMON и что продают
 
@@ -77,16 +77,16 @@
 | Раздел | Товаров | Страница каталога |
 |---|---|---|
 | Игры для PlayStation | 987 | [catalog/igry-playstation.md](catalog/igry-playstation.md) |
-| Игры для ПК (Steam) | 2201 | [catalog/igry-steam.md](catalog/igry-steam.md) |
-| Игры для Xbox | 505 | [catalog/igry-xbox.md](catalog/igry-xbox.md) |
+| Игры для ПК (Steam) | 2491 | [catalog/igry-steam.md](catalog/igry-steam.md) |
+| Игры для Xbox | 512 | [catalog/igry-xbox.md](catalog/igry-xbox.md) |
 | Игры для ПК (Ubisoft Connect) | 84 | [catalog/igry-ubisoft.md](catalog/igry-ubisoft.md) |
-| Подписки и нейросети | 139 | [catalog/podpiski-i-neyroseti.md](catalog/podpiski-i-neyroseti.md) |
+| Подписки и нейросети | 140 | [catalog/podpiski-i-neyroseti.md](catalog/podpiski-i-neyroseti.md) |
 | Пополнение кошельков | 58 | [catalog/popolnenie-koshelkov.md](catalog/popolnenie-koshelkov.md) |
 | Подарочные карты | 89 | [catalog/podarochnye-karty.md](catalog/podarochnye-karty.md) |
 
 Все товары одним файлом: [data/catalog.json](data/catalog.json) и [data/catalog.csv](data/catalog.csv).
 
-Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 64.
+Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 85.
 
 ## Данные для программ
 

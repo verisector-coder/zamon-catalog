@@ -2,7 +2,7 @@
 
 Подписки на сервисы и нейросети.
 
-Товаров в разделе: 139. Данные фида на 2026-12-18.
+Товаров в разделе: 140. Данные фида на 2026-12-19.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -86,6 +86,7 @@
 | Microsoft 365 Family — подписка | подписка | https://zamon.app/podpiska-ms365family |
 | Microsoft 365 Personal — подписка | подписка | https://zamon.app/podpiska-microsoft |
 | Midjourney — подписка | подписка | https://zamon.app/podpiska-midjourney |
+| Miro — подписка | подписка | https://zamon.app/podpiska-miro |
 | Mureka — подписка | подписка | https://zamon.app/podpiska-mureka |
 | Murf — подписка | подписка | https://zamon.app/podpiska-murf |
 | n8n — подписка | подписка | https://zamon.app/podpiska-n8n |
