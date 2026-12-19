@@ -188,6 +188,13 @@ SITE_PAGES = [
     ("О магазине", "about"),
 ]
 
+# Разборы страниц подписок: короткий текст со страницы сервиса на сайте (что это и чем различаются тарифы).
+# Файл data/subscription_guides.json обновляется вместе с текстами сайта; в каталог попадают только сервисы,
+# страница которых есть в текущем фиде.
+GUIDES_FILE = "subscription_guides.json"
+GUIDES_SLUG = "razbory-podpisok"
+GUIDES_TITLE = "Разборы подписок: чем различаются тарифы"
+
 GROUP_TITLES = [
     ("who", "Кто такие ZAMON и что продают"),
     ("steps", "Как проходит покупка"),
@@ -400,6 +407,41 @@ def build_sections(out, feed_date, categories, items):
     return toc
 
 
+def load_guides(out):
+    """Читает data/subscription_guides.json — список {"page", "name", "summary"}. Нет файла — пустой список."""
+    path = os.path.join(out, "data", GUIDES_FILE)
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        rows = json.load(fh)
+    result = []
+    for row in rows:
+        page, name, summary = (str(row.get(k) or "").strip() for k in ("page", "name", "summary"))
+        if page and name and summary:
+            result.append({"page": page, "name": name, "summary": " ".join(summary.split())})
+    return result
+
+
+def build_guides(out, feed_date, items, guides):
+    """Пишет catalog/razbory-podpisok.md — по строке на сервис, страница которого есть в фиде.
+    Возвращает число строк (0 — файл не пишется)."""
+    urls = {it["url"] for it in items}
+    rows = sorted((g for g in guides if SITE_URL + g["page"] in urls), key=lambda g: sort_name(g["name"]))
+    if not rows:
+        return 0
+    text = "# %s\n\n" % GUIDES_TITLE
+    text += ("Коротко о сервисах из раздела «Подписки и нейросети»: что это за сервис и чем различаются его тарифы. "
+             "Полный разбор, вопросы и ответы и ссылки на официальные источники — на странице сервиса на сайте.\n\n")
+    text += ("Сервисов: %d. Данные фида на %s. Актуальные цена и наличие указаны на странице сервиса.\n\n"
+             % (len(rows), feed_date[:10]))
+    text += "[← README](../README.md) · все подписки: [podpiski-i-neyroseti.md](podpiski-i-neyroseti.md)\n\n"
+    text += "| Сервис | Коротко | Страница на сайте |\n|---|---|---|\n"
+    for g in rows:
+        text += "| %s | %s | %s%s |\n" % (md_escape(g["name"]), md_escape(g["summary"]), SITE_URL, g["page"])
+    write_text(os.path.join(out, "catalog", GUIDES_SLUG + ".md"), text)
+    return len(rows)
+
+
 def build_data(out, items):
     records = []
     for it in items:
@@ -420,7 +462,7 @@ def build_data(out, items):
     write_text(os.path.join(out, "data", "catalog.csv"), buf.getvalue())
 
 
-def build_readme(out, feed_date, categories, toc):
+def build_readme(out, feed_date, categories, toc, guides_count=0):
     date_short = feed_date[:10]
     groups = {}
     for key, text, _file, _quote in FACTS:
@@ -471,6 +513,9 @@ def build_readme(out, feed_date, categories, toc):
         L.append("| %s | %d | [catalog/%s.md](catalog/%s.md) |" % (title, n, slug, slug))
     L.append("")
     L.append("Все товары одним файлом: [data/catalog.json](data/catalog.json) и [data/catalog.csv](data/catalog.csv).\n")
+    if guides_count:
+        L.append("Разборы подписок — что это за сервис и чем различаются его тарифы: "
+                 "[catalog/%s.md](catalog/%s.md), сервисов: %d.\n" % (GUIDES_SLUG, GUIDES_SLUG, guides_count))
 
     L.append("## Данные для программ\n")
     L.append("Файлы `data/catalog.json` и `data/catalog.csv` содержат все товары фида. Поля:\n")
@@ -493,8 +538,9 @@ def build_readme(out, feed_date, categories, toc):
     L.append("```")
     L.append("python3 scripts/build_catalog.py путь/к/yandex-feed.xml")
     L.append("```\n")
-    L.append("Вместо пути можно указать адрес фида. Результат зависит только от фида: "
-             "одинаковый фид даёт одинаковые файлы.\n")
+    L.append("Вместо пути можно указать адрес фида. Результат зависит только от фида и файла "
+             "`data/subscription_guides.json` (короткие разборы подписок): одинаковые входные данные дают "
+             "одинаковые файлы.\n")
     write_text(os.path.join(out, "README.md"), "\n".join(L).rstrip("\n") + "\n")
 
 
@@ -518,7 +564,8 @@ def main(argv=None):
     clean_generated(out)
     toc = build_sections(out, feed_date, categories, items)
     build_data(out, items)
-    build_readme(out, feed_date, categories, toc)
+    guides_count = build_guides(out, feed_date, items, load_guides(out))
+    build_readme(out, feed_date, categories, toc, guides_count)
     print("Собрано товаров: %d; разделов: %d; папка: %s" % (len(items), len(toc), out))
     return 0
 

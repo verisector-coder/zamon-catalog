@@ -86,6 +86,8 @@
 
 Все товары одним файлом: [data/catalog.json](data/catalog.json) и [data/catalog.csv](data/catalog.csv).
 
+Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 64.
+
 ## Данные для программ
 
 Файлы `data/catalog.json` и `data/catalog.csv` содержат все товары фида. Поля:
@@ -112,4 +114,4 @@
 python3 scripts/build_catalog.py путь/к/yandex-feed.xml
 ```
 
-Вместо пути можно указать адрес фида. Результат зависит только от фида: одинаковый фид даёт одинаковые файлы.
+Вместо пути можно указать адрес фида. Результат зависит только от фида и файла `data/subscription_guides.json` (короткие разборы подписок): одинаковые входные данные дают одинаковые файлы.
