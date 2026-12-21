@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — X
 
-Товаров на этой странице: 6. Данные фида на 2026-12-19.
+Товаров на этой странице: 7. Данные фида на 2026-12-21.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -12,3 +12,4 @@
 | XCOM® 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-xcom-2-steam |
 | XCOM®: Chimera Squad — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-xcom-chimera-squad-steam |
 | Xenonauts 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-xenonauts-2-steam |
+| Xenus 2. White gold. — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-xenus-2-white-gold-steam |

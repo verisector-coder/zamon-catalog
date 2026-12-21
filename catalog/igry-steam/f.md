@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — F
 
-Товаров на этой странице: 142. Данные фида на 2026-12-19.
+Товаров на этой странице: 163. Данные фида на 2026-12-21.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -10,6 +10,7 @@
 | F.E.A.R. — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f-e-a-r-steam |
 | F.I.S.T.: Forged In Shadow Torch — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f-i-s-t-forged-in-shadow-torch-steam |
 | F1® 25 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f1-25-steam |
+| F1® Manager 2023 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f1-manager-2023-steam |
 | F1® Manager 2024 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f1-manager-2024-steam |
 | Fable - The Lost Chapters — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fable-the-lost-chapters-steam |
 | Fable Anniversary — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fable-anniversary-steam |
@@ -29,7 +30,9 @@
 | Fallout 76 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fallout-76-steam |
 | Fallout: A Post Nuclear Role Playing Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fallout-a-post-nuclear-role-playing-game-steam |
 | Fallout: New Vegas — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fallout-new-vegas-steam |
+| FANTASIAN Neo Dimension — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fantasian-neo-dimension-steam |
 | FANTASY LIFE i: The Girl Who Steals Time — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fantasy-life-i-the-girl-who-steals-time-steam |
+| Fantasy World Manager — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fantasy-world-manager-steam |
 | Far Cry 3 - Blood Dragon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-far-cry-3-blood-dragon-steam |
 | Far Cry 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-far-cry-3-steam |
 | Far Cry® 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-far-cry-2-steam |
@@ -45,6 +48,7 @@
 | Faraway — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-faraway-steam |
 | Farever — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farever-steam |
 | Farlands — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farlands-steam |
+| Farm to Table — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farm-to-table-steam |
 | Farm Together 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farm-together-2-steam |
 | Farm Together — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farm-together-steam |
 | Farmer's Life — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farmer-s-life-steam |
@@ -57,7 +61,9 @@
 | Farming Simulator 25 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farming-simulator-25-steam |
 | Farthest Frontier — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-farthest-frontier-steam |
 | Fast Food Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fast-food-simulator-steam |
+| Fata Deum - Симулятор Бога — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fata-deum-simulyator-boga-steam |
 | FATAL FRAME / PROJECT ZERO: Maiden of Black Water — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fatal-frame-project-zero-maiden-of-black-water-steam |
+| FATAL FRAME / PROJECT ZERO: Mask of the Lunar Eclipse — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fatal-frame-project-zero-mask-of-the-lunar-eclipse-steam |
 | FATAL FRAME II: Crimson Butterfly REMAKE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fatal-frame-ii-crimson-butterfly-remake-steam |
 | FATAL FURY: City of the Wolves — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fatal-fury-city-of-the-wolves-steam |
 | FatalZone — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fatalzone-steam |
@@ -92,11 +98,16 @@
 | FINAL FANTASY XV WINDOWS EDITION — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xv-windows-edition-steam |
 | FINAL FANTASY XVI — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xvi-steam |
 | FINAL FANTASY® XIII — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xiii-steam |
+| Finals Week: Последний экзамен — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-finals-week-posledniy-ekzamen-steam |
+| Find The Needle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-find-the-needle-steam |
 | Finding Paradise — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-finding-paradise-steam |
 | Firefighting Simulator - The Squad — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-firefighting-simulator-the-squad-steam |
+| Firefighting Simulator: Ignite — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-firefighting-simulator-ignite-steam |
 | Firewatch — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-firewatch-steam |
 | Fireworks Mania - An Explosive Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fireworks-mania-an-explosive-simulator-steam |
 | First Class Trouble — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-first-class-trouble-steam |
+| First Dwarf — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-first-dwarf-steam |
+| Fishing Inc — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fishing-inc-steam |
 | Fishing: North Atlantic - Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fishing-north-atlantic-enhanced-edition-steam |
 | Five Hearts Under One Roof — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-five-hearts-under-one-roof-steam |
 | Five Nights at Freddy's 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-five-nights-at-freddy-s-2-steam |
@@ -107,8 +118,10 @@
 | Five Nights at Freddy's: Security Breach — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-five-nights-at-freddy-s-security-breach-steam |
 | FixForce — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fixforce-steam |
 | Flamecraft — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-flamecraft-steam |
+| Flashback — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-flashback-steam |
 | FlatOut 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-flatout-2-steam |
 | Flintlock: The Siege of Dawn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-flintlock-the-siege-of-dawn-steam |
+| Floodland — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-floodland-steam |
 | Fobia - St. Dinfna Hotel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fobia-st-dinfna-hotel-steam |
 | Fogpiercer — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fogpiercer-steam |
 | Folletti — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-folletti-steam |
@@ -118,11 +131,13 @@
 | For The King II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-for-the-king-ii-steam |
 | For The King — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-for-the-king-steam |
 | Forager — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forager-steam |
+| Force of Nature 2: Ghost Keeper — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-force-of-nature-2-ghost-keeper-steam |
 | Forensics: Crime Scene Detective — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forensics-crime-scene-detective-steam |
 | Forever Ago — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forever-ago-steam |
 | Forever Skies — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forever-skies-steam |
 | FOREWARNED — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forewarned-steam |
 | ForgeTax — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forgetax-steam |
+| Forsaken Realms: Vahrin's Call — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forsaken-realms-vahrin-s-call-steam |
 | Fort Boyard — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fort-boyard-steam |
 | Forts — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forts-steam |
 | Forza Horizon 5 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-forza-horizon-5-steam |
@@ -132,18 +147,24 @@
 | FOUNDRY — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-foundry-steam |
 | FOUNTAINS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fountains-steam |
 | Foxhole — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-foxhole-steam |
+| FPS Monitor – hardware in-game & desktop overlays — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fps-monitor-hardware-in-game-desktop-overlays-steam |
 | fpsVR — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fpsvr-steam |
 | FPV Kamikaze Drone — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fpv-kamikaze-drone-steam |
 | Fran Bow — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fran-bow-steam |
 | Fresh Tracks — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fresh-tracks-steam |
+| Friendly Steps — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-friendly-steps-steam |
 | Friends vs Friends — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-friends-vs-friends-steam |
 | From Dust — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-from-dust-steam |
 | FRONT MISSION 1st: Remake — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-front-mission-1st-remake-steam |
 | FRONT MISSION 3: Remake — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-front-mission-3-remake-steam |
+| Frosthaven — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-frosthaven-steam |
 | Frostpunk 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-frostpunk-2-steam |
 | Frostpunk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-frostpunk-steam |
+| Frozen Flame — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-frozen-flame-steam |
+| Frozen Ship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-frozen-ship-steam |
 | Frozenheim — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-frozenheim-steam |
 | FTL: Faster Than Light — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ftl-faster-than-light-steam |
+| Fuel Harvest Together — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fuel-harvest-together-steam |
 | Full Throttle Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-full-throttle-remastered-steam |
 | Funnel Runners — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-funnel-runners-steam |
 | Future Knight (CPC/Spectrum) — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-future-knight-cpc-spectrum-steam |

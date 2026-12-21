@@ -2,7 +2,7 @@
 
 Цифровые игры для ПК в Steam.
 
-Товаров в разделе: 2491. Данные фида на 2026-12-19.
+Товаров в разделе: 3081. Данные фида на 2026-12-21.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -10,32 +10,32 @@
 
 | Буква | Товаров | Страница каталога |
 |---|---|---|
-| 0–9 | 9 | [igry-steam/0-9.md](igry-steam/0-9.md) |
-| A | 157 | [igry-steam/a.md](igry-steam/a.md) |
-| B | 140 | [igry-steam/b.md](igry-steam/b.md) |
-| C | 161 | [igry-steam/c.md](igry-steam/c.md) |
-| D | 183 | [igry-steam/d.md](igry-steam/d.md) |
-| E | 59 | [igry-steam/e.md](igry-steam/e.md) |
-| F | 142 | [igry-steam/f.md](igry-steam/f.md) |
-| G | 81 | [igry-steam/g.md](igry-steam/g.md) |
-| H | 93 | [igry-steam/h.md](igry-steam/h.md) |
-| I | 40 | [igry-steam/i.md](igry-steam/i.md) |
-| J | 20 | [igry-steam/j.md](igry-steam/j.md) |
-| K | 41 | [igry-steam/k.md](igry-steam/k.md) |
-| L | 90 | [igry-steam/l.md](igry-steam/l.md) |
-| M | 157 | [igry-steam/m.md](igry-steam/m.md) |
-| N | 62 | [igry-steam/n.md](igry-steam/n.md) |
-| O | 44 | [igry-steam/o.md](igry-steam/o.md) |
-| P | 121 | [igry-steam/p.md](igry-steam/p.md) |
-| Q | 8 | [igry-steam/q.md](igry-steam/q.md) |
-| R | 104 | [igry-steam/r.md](igry-steam/r.md) |
-| S | 276 | [igry-steam/s.md](igry-steam/s.md) |
-| T | 273 | [igry-steam/t.md](igry-steam/t.md) |
-| U | 28 | [igry-steam/u.md](igry-steam/u.md) |
-| V | 32 | [igry-steam/v.md](igry-steam/v.md) |
-| W | 98 | [igry-steam/w.md](igry-steam/w.md) |
-| X | 6 | [igry-steam/x.md](igry-steam/x.md) |
-| Y | 14 | [igry-steam/y.md](igry-steam/y.md) |
-| Z | 15 | [igry-steam/z.md](igry-steam/z.md) |
-| Кириллица | 35 | [igry-steam/kirillitsa.md](igry-steam/kirillitsa.md) |
-| Прочие | 2 | [igry-steam/prochie.md](igry-steam/prochie.md) |
+| 0–9 | 11 | [igry-steam/0-9.md](igry-steam/0-9.md) |
+| A | 191 | [igry-steam/a.md](igry-steam/a.md) |
+| B | 175 | [igry-steam/b.md](igry-steam/b.md) |
+| C | 202 | [igry-steam/c.md](igry-steam/c.md) |
+| D | 227 | [igry-steam/d.md](igry-steam/d.md) |
+| E | 76 | [igry-steam/e.md](igry-steam/e.md) |
+| F | 163 | [igry-steam/f.md](igry-steam/f.md) |
+| G | 107 | [igry-steam/g.md](igry-steam/g.md) |
+| H | 110 | [igry-steam/h.md](igry-steam/h.md) |
+| I | 47 | [igry-steam/i.md](igry-steam/i.md) |
+| J | 23 | [igry-steam/j.md](igry-steam/j.md) |
+| K | 49 | [igry-steam/k.md](igry-steam/k.md) |
+| L | 113 | [igry-steam/l.md](igry-steam/l.md) |
+| M | 180 | [igry-steam/m.md](igry-steam/m.md) |
+| N | 79 | [igry-steam/n.md](igry-steam/n.md) |
+| O | 59 | [igry-steam/o.md](igry-steam/o.md) |
+| P | 142 | [igry-steam/p.md](igry-steam/p.md) |
+| Q | 9 | [igry-steam/q.md](igry-steam/q.md) |
+| R | 129 | [igry-steam/r.md](igry-steam/r.md) |
+| S | 335 | [igry-steam/s.md](igry-steam/s.md) |
+| T | 338 | [igry-steam/t.md](igry-steam/t.md) |
+| U | 43 | [igry-steam/u.md](igry-steam/u.md) |
+| V | 43 | [igry-steam/v.md](igry-steam/v.md) |
+| W | 123 | [igry-steam/w.md](igry-steam/w.md) |
+| X | 7 | [igry-steam/x.md](igry-steam/x.md) |
+| Y | 16 | [igry-steam/y.md](igry-steam/y.md) |
+| Z | 24 | [igry-steam/z.md](igry-steam/z.md) |
+| Кириллица | 57 | [igry-steam/kirillitsa.md](igry-steam/kirillitsa.md) |
+| Прочие | 3 | [igry-steam/prochie.md](igry-steam/prochie.md) |

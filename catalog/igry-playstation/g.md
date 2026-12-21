@@ -1,6 +1,6 @@
 # Игры для PlayStation — G
 
-Товаров на этой странице: 45. Данные фида на 2026-12-19.
+Товаров на этой странице: 44. Данные фида на 2026-12-21.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -14,7 +14,6 @@
 | Gear.Club Unlimited 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-gear-club-unlimited-3-ps5 |
 | Gears of War: Reloaded — PS5, цифровая версия | PS5 | https://zamon.app/kupit-gears-of-war-reloaded-ps5 |
 | Gecko Gods — PS5, цифровая версия | PS5 | https://zamon.app/kupit-gecko-gods-ps5 |
-| GET EVEN — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-get-even-ps4-ps5 |
 | Ghost of Tsushima Director's Cut — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ghost-of-tsushima-director-s-cut-ps4-ps5 |
 | Ghost of Tsushima: Legends — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ghost-of-tsushima-legends-ps5 |
 | Ghost of Yotei — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ghost-of-yotei-ps5 |

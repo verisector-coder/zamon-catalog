@@ -1,11 +1,12 @@
 # Игры для ПК (Steam) — Q
 
-Товаров на этой странице: 8. Данные фида на 2026-12-19.
+Товаров на этой странице: 9. Данные фида на 2026-12-21.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
+| Quadrillion Carrots — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-quadrillion-carrots-steam |
 | Quake 4 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-quake-4-steam |
 | Quake III Arena — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-quake-iii-arena-steam |
 | Quake Live — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-quake-live-steam |
