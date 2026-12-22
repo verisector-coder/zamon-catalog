@@ -1,6 +1,6 @@
 # Игры для Xbox — B
 
-Товаров на этой странице: 32. Данные фида на 2026-12-21.
+Товаров на этой странице: 33. Данные фида на 2026-12-22.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -22,6 +22,7 @@
 | Biomutant — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-biomutant-xbox |
 | Bioshock 2 Remastered — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-bioshock-2-remastered-xbox |
 | Bioshock: The Collection — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-bioshock-the-collection-xbox |
+| Black Myth: Wukong — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-black-myth-wukong-xbox |
 | Blacksad: Under The Skin — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-blacksad-under-the-skin-xbox |
 | Blacktail — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-blacktail-xbox |
 | Blade of Darkness — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-blade-of-darkness-xbox |

@@ -1,6 +1,6 @@
 # Игры для Xbox — W
 
-Товаров на этой странице: 15. Данные фида на 2026-12-21.
+Товаров на этой странице: 14. Данные фида на 2026-12-22.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -19,5 +19,4 @@
 | Wolfenstein: Youngblood — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-wolfenstein-youngblood-xbox |
 | Worms Battlegrounds + Worms W.M.D — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-worms-battlegrounds-worms-w-m-d-xbox |
 | Worms W.M.D — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-worms-w-m-d-xbox |
-| WRC 10 Fia World Rally Championship — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-wrc-10-fia-world-rally-championship-xbox |
 | WWE 2K26 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-wwe-2k26-xbox |
