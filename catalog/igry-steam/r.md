@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — R
 
-Товаров на этой странице: 129. Данные фида на 2026-12-22.
+Товаров на этой странице: 128. Данные фида на 2026-12-23.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -27,7 +27,6 @@
 | Rayman: 30th Anniversary Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rayman-30th-anniversary-edition-steam |
 | Rayman® Legends — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rayman-legends-steam |
 | Rayman® Origins — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-rayman-origins-steam |
-| Ready or Not — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ready-or-not-steam |
 | RealFlight Evolution — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-realflight-evolution-steam |
 | REANIMAL — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-reanimal-steam |
 | Red Dead Online — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-red-dead-online-steam |

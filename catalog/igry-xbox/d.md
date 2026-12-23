@@ -1,6 +1,6 @@
 # Игры для Xbox — D
 
-Товаров на этой странице: 55. Данные фида на 2026-12-22.
+Товаров на этой странице: 56. Данные фида на 2026-12-23.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -35,6 +35,7 @@
 | Diablo II: Prime Evil Collection — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-diablo-ii-prime-evil-collection-xbox |
 | Diablo II: Resurrected — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-diablo-ii-resurrected-xbox |
 | Diablo III: Eternal Collection — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-diablo-iii-eternal-collection-xbox |
+| Diablo IV — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-diablo-iv-xbox |
 | Diablo IV: Lord of Hatred — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-diablo-iv-lord-of-hatred-xbox |
 | Directive 8020 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-directive-8020-xbox |
 | Disco Elysium -the Final Cut — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-disco-elysium-the-final-cut-xbox |
