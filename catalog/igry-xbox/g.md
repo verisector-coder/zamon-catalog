@@ -1,6 +1,6 @@
 # Игры для Xbox — G
 
-Товаров на этой странице: 15. Данные фида на 2026-12-23.
+Товаров на этой странице: 14. Данные фида на 2026-12-24.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -16,7 +16,6 @@
 | Grand Theft Auto V — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-grand-theft-auto-v-xbox |
 | Grand Theft Auto VI — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-grand-theft-auto-vi-xbox |
 | Grand Theft Auto: The Trilogy — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-grand-theft-auto-the-trilogy-xbox |
-| Graveyard Keeper — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-graveyard-keeper-xbox |
 | Greedfall — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-greedfall-xbox |
 | Green Hell — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-green-hell-xbox |
 | Grid Legends — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-grid-legends-xbox |

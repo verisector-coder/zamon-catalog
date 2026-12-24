@@ -1,6 +1,6 @@
 # Игры для PlayStation — M
 
-Товаров на этой странице: 65. Данные фида на 2026-12-23.
+Товаров на этой странице: 65. Данные фида на 2026-12-24.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -65,7 +65,7 @@
 | MOTORSLICE — PS5, цифровая версия | PS5 | https://zamon.app/kupit-motorslice-ps5 |
 | Mount & Blade II: Bannerlord — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-mount-blade-ii-bannerlord-ps4-ps5 |
 | MOUSE: P.I. For Hire — PS5, цифровая версия | PS5 | https://zamon.app/kupit-mouse-p-i-for-hire-ps5 |
-| Moving Out — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-moving-out-ps4-ps5 |
+| Moving Out 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-moving-out-2-ps4-ps5 |
 | MudRunner - American Wilds Edition — PS5, цифровая версия | PS5 | https://zamon.app/kupit-mudrunner-american-wilds-edition-ps5 |
 | MudRunner — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-mudrunner-ps4-ps5 |
 | Murdered: Soul Suspect — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-murdered-soul-suspect-ps4-ps5 |

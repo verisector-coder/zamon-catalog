@@ -2,7 +2,7 @@
 
 Подписки на сервисы и нейросети.
 
-Товаров в разделе: 140. Данные фида на 2026-12-23.
+Товаров в разделе: 152. Данные фида на 2026-12-24.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -12,6 +12,7 @@
 | Adobe Creative Cloud — подписка | подписка | https://zamon.app/podpiska-adobe |
 | Adobe Firefly | Подписки и нейросети | https://zamon.app/podpiska-adobefirefly |
 | Adobe Podcast — подписка | подписка | https://zamon.app/podpiska-adobepodcast |
+| Akool — подписка | подписка | https://zamon.app/podpiska-akool |
 | Anyword — подписка | подписка | https://zamon.app/podpiska-anyword |
 | Bolt.new — подписка | подписка | https://zamon.app/podpiska-bolt |
 | Canva — подписка | подписка | https://zamon.app/podpiska-canva |
@@ -32,16 +33,19 @@
 | Domo AI — подписка | подписка | https://zamon.app/podpiska-domoai |
 | Dreamina Seedance — подписка | подписка | https://zamon.app/podpiska-seedance |
 | Duolingo — подписка | подписка | https://zamon.app/podpiska-duolingo |
+| Dzine — подписка | подписка | https://zamon.app/podpiska-dzine |
 | ElevenLabs — подписка | подписка | https://zamon.app/podpiska-elevenlabs |
 | Elicit — подписка | подписка | https://zamon.app/podpiska-elicit |
 | Emochi — подписка | подписка | https://zamon.app/podpiska-emochi |
 | Facetune — подписка | подписка | https://zamon.app/podpiska-facetune |
 | Factory.ai — подписка | подписка | https://zamon.app/podpiska-factory |
+| Figma Weave — подписка | подписка | https://zamon.app/podpiska-figmaweave |
 | Figma — подписка | подписка | https://zamon.app/podpiska-figma |
 | Filmora — подписка | подписка | https://zamon.app/podpiska-filmora |
 | Fireflies AI — подписка | подписка | https://zamon.app/podpiska-firefliesai |
 | Flair — подписка | подписка | https://zamon.app/podpiska-flair |
 | Fliki — подписка | подписка | https://zamon.app/podpiska-fliki |
+| Flora — подписка | подписка | https://zamon.app/podpiska-flora |
 | Fotor — подписка | подписка | https://zamon.app/podpiska-fotor |
 | Framer — подписка | подписка | https://zamon.app/podpiska-framer |
 | Gamma — подписка | подписка | https://zamon.app/podpiska-gamma |
@@ -65,7 +69,9 @@
 | Ideogram — подписка | подписка | https://zamon.app/podpiska-ideogram |
 | InVideo — подписка | подписка | https://zamon.app/podpiska-invideo |
 | Jasper — подписка | подписка | https://zamon.app/podpiska-jasper |
+| Kagi — подписка | подписка | https://zamon.app/podpiska-kagi |
 | Khanmigo — подписка | подписка | https://zamon.app/podpiska-khanmigo |
+| Kilo — подписка | подписка | https://zamon.app/podpiska-kilo |
 | Kimi — подписка | подписка | https://zamon.app/podpiska-kimi |
 | Kits — подписка | подписка | https://zamon.app/podpiska-kits |
 | Kling AI — подписка | подписка | https://zamon.app/podpiska-kling |
@@ -90,6 +96,7 @@
 | Mureka — подписка | подписка | https://zamon.app/podpiska-mureka |
 | Murf — подписка | подписка | https://zamon.app/podpiska-murf |
 | n8n — подписка | подписка | https://zamon.app/podpiska-n8n |
+| NanoGPT — подписка | подписка | https://zamon.app/podpiska-nanogpt |
 | Napkin AI — подписка | подписка | https://zamon.app/podpiska-napkin |
 | Netflix — подписка | подписка | https://zamon.app/podpiska-netflix |
 | Nichesss — подписка | подписка | https://zamon.app/podpiska-nichesss |
@@ -110,9 +117,11 @@
 | Playground — подписка | подписка | https://zamon.app/podpiska-playground |
 | Poe — подписка | подписка | https://zamon.app/podpiska-poe |
 | Pollo — подписка | подписка | https://zamon.app/podpiska-pollo |
+| Qoder — подписка | подписка | https://zamon.app/podpiska-qoder |
 | QuillBot — подписка | подписка | https://zamon.app/podpiska-quillbot |
 | Quizlet — подписка | подписка | https://zamon.app/podpiska-quizlet |
 | Qwen — подписка | подписка | https://zamon.app/podpiska-qwen |
+| Readdy — подписка | подписка | https://zamon.app/podpiska-readdy |
 | Recraft — подписка | подписка | https://zamon.app/podpiska-recraft |
 | Replit — подписка | подписка | https://zamon.app/podpiska-replit |
 | Runway — подписка | подписка | https://zamon.app/podpiska-runway |
@@ -135,6 +144,7 @@
 | Upscayl — подписка | подписка | https://zamon.app/podpiska-upscayl |
 | v0 by Vercel — подписка | подписка | https://zamon.app/podpiska-v0 |
 | Venice — подписка | подписка | https://zamon.app/podpiska-venice |
+| Vercel — подписка | подписка | https://zamon.app/podpiska-vercel |
 | Vidu — подписка | подписка | https://zamon.app/podpiska-vidu |
 | Vidyo — подписка | подписка | https://zamon.app/podpiska-vidyo |
 | Viggle AI — подписка | подписка | https://zamon.app/podpiska-viggleai |
@@ -147,4 +157,6 @@
 | Wispr Flow — подписка | подписка | https://zamon.app/podpiska-wisprflow |
 | Wonder Dynamics — подписка | подписка | https://zamon.app/podpiska-wonderdynamics |
 | Writesonic — подписка | подписка | https://zamon.app/podpiska-writesonic |
+| Xiaomi MiMo — подписка | подписка | https://zamon.app/podpiska-mimo |
 | YouTube Premium — подписка | подписка | https://zamon.app/podpiska-youtube |
+| Z.ai — подписка | подписка | https://zamon.app/podpiska-glm |
