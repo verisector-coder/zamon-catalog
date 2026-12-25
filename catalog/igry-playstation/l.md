@@ -1,6 +1,6 @@
 # Игры для PlayStation — L
 
-Товаров на этой странице: 32. Данные фида на 2026-12-24.
+Товаров на этой странице: 32. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -34,7 +34,7 @@
 | Little Nightmares III — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-little-nightmares-iii-ps4-ps5 |
 | Look Outside — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-look-outside-ps4-ps5 |
 | Lords of the Fallen (2014) — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lords-of-the-fallen-2014-ps4-ps5 |
-| Lords of the Fallen — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lords-of-the-fallen-ps4-ps5 |
+| Lords of the Fallen — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lords-of-the-fallen-ps4-ps5 |
 | Lost in Random: The Eternal Die — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lost-in-random-the-eternal-die-ps5 |
 | Lost Records: Bloom & Rage — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lost-records-bloom-rage-ps5 |
 | Lost Soul Aside — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lost-soul-aside-ps5 |

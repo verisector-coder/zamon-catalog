@@ -1,6 +1,6 @@
 # Игры для PlayStation — B
 
-Товаров на этой странице: 51. Данные фида на 2026-12-24.
+Товаров на этой странице: 51. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -15,11 +15,11 @@
 | Batman: Return to Arkham — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-batman-return-to-arkham-ps4-ps5 |
 | Battle Brothers — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-battle-brothers-ps4-ps5 |
 | Battle Chasers: Nightwar — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-battle-chasers-nightwar-ps4-ps5 |
-| Battlefield 1 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-battlefield-1-ps5 |
+| Battlefield 1 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-battlefield-1-ps5 |
 | Battlefield 2042 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-battlefield-2042-ps4-ps5 |
-| Battlefield 4 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-battlefield-4-ps5 |
+| Battlefield 4 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-battlefield-4-ps5 |
 | Battlefield 6 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-battlefield-6-ps5 |
-| Battlefield V — PS5, цифровая версия | PS5 | https://zamon.app/kupit-battlefield-v-ps5 |
+| Battlefield V — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-battlefield-v-ps5 |
 | Bayonetta — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bayonetta-ps4-ps5 |
 | BeamNG.drive — PS5, цифровая версия | PS5 | https://zamon.app/kupit-beamng-drive-ps5 |
 | Beast of Reincarnation — PS5, цифровая версия | PS5 | https://zamon.app/kupit-beast-of-reincarnation-ps5 |
@@ -53,7 +53,7 @@
 | Brothers: a Tale of Two Sons Remake — PS5, цифровая версия | PS5 | https://zamon.app/kupit-brothers-a-tale-of-two-sons-remake-ps5 |
 | Brothers: A Tale of Two Sons — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-brothers-a-tale-of-two-sons-ps4-ps5 |
 | Bulletstorm: Full Clip Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bulletstorm-full-clip-edition-ps4-ps5 |
-| Bully (Canis Canem Edit) — PS5, цифровая версия | PS5 | https://zamon.app/kupit-bully-canis-canem-edit-ps5 |
+| Bully (Canis Canem Edit) — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bully-canis-canem-edit-ps5 |
 | Burnout Paradise Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-burnout-paradise-remastered-ps4-ps5 |
 | Bus Simulator 27 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-bus-simulator-27-ps5 |
 | Bus Simulator — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bus-simulator-ps4-ps5 |

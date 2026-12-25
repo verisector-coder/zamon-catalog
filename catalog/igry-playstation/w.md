@@ -1,6 +1,6 @@
 # Игры для PlayStation — W
 
-Товаров на этой странице: 41. Данные фида на 2026-12-24.
+Товаров на этой странице: 41. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -44,6 +44,6 @@
 | WRC 10 FIA World Rally Championship — PS5, цифровая версия | PS5 | https://zamon.app/kupit-wrc-10-fia-world-rally-championship-ps5 |
 | Wreckfest — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-wreckfest-ps4-ps5 |
 | Wreckfest — версия для PS5 | PS5 | https://zamon.app/kupit-wreckfest-ps5 |
-| Wuchang: Fallen Feathers — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-wuchang-fallen-feathers-ps4-ps5 |
+| Wuchang: Fallen Feathers — PS5, цифровая версия | PS5 | https://zamon.app/kupit-wuchang-fallen-feathers-ps4-ps5 |
 | WWE 2K25 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-wwe-2k25-ps4-ps5 |
 | WWE 2K26 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-wwe-2k26-ps5 |

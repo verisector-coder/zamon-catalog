@@ -1,6 +1,6 @@
 # Игры для PlayStation — A
 
-Товаров на этой странице: 71. Данные фида на 2026-12-24.
+Товаров на этой странице: 71. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -8,7 +8,7 @@
 |---|---|---|
 | A Love Letter in Snowfall — PS5, цифровая версия | PS5 | https://zamon.app/kupit-a-love-letter-in-snowfall-ps5 |
 | A Plague Tale: Innocence — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-a-plague-tale-innocence-ps4-ps5 |
-| A Plague Tale: Requiem — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-a-plague-tale-requiem-ps4-ps5 |
+| A Plague Tale: Requiem — PS5, цифровая версия | PS5 | https://zamon.app/kupit-a-plague-tale-requiem-ps4-ps5 |
 | A Way Out — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-a-way-out-ps4-ps5 |
 | A.I.L.A — PS5, цифровая версия | PS5 | https://zamon.app/kupit-a-i-l-a-ps5 |
 | Abiotic Factor — PS5, цифровая версия | PS5 | https://zamon.app/kupit-abiotic-factor-ps5 |
@@ -63,17 +63,17 @@
 | Assassin's Creed Rogue Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assassin-s-creed-rogue-remastered-ps4-ps5 |
 | Assassin's Creed Shadows — PS5, цифровая версия | PS5 | https://zamon.app/kupit-assassin-s-creed-shadows-ps5 |
 | Assassin's Creed Syndicate — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assassin-s-creed-syndicate-ps4-ps5 |
-| Assassin's Creed The Ezio Collection — PS5, цифровая версия | PS5 | https://zamon.app/kupit-assassin-s-creed-the-ezio-collection-ps5 |
+| Assassin's Creed The Ezio Collection — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assassin-s-creed-the-ezio-collection-ps5 |
 | Assassin's Creed Unity — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assassin-s-creed-unity-ps4-ps5 |
 | Assassin's Creed Valhalla — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assassin-s-creed-valhalla-ps4-ps5 |
-| Assassin's Creed® III Remastered — PS5, цифровая версия | PS5 | https://zamon.app/kupit-assassin-s-creed-iii-remastered-ps5 |
+| Assassin's Creed® III Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assassin-s-creed-iii-remastered-ps5 |
 | Assetto Corsa Competizione — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assetto-corsa-competizione-ps4-ps5 |
 | Assetto Corsa — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-assetto-corsa-ps4-ps5 |
 | Asterigos: Curse of the Stars — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-asterigos-curse-of-the-stars-ps4-ps5 |
 | Asterix & Obelix XXL: Romastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-asterix-obelix-xxl-romastered-ps4-ps5 |
 | ASTRO BOT — PS5, цифровая версия | PS5 | https://zamon.app/kupit-astro-bot-ps5 |
 | Atomfall — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-atomfall-ps4-ps5 |
-| Atomic Heart — PS5, цифровая версия | PS5 | https://zamon.app/kupit-atomic-heart-ps5 |
+| Atomic Heart — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-atomic-heart-ps5 |
 | Avatar Legends: The Fighting Game — PS5, цифровая версия | PS5 | https://zamon.app/kupit-avatar-legends-the-fighting-game-ps5 |
 | Avatar: Frontiers of Pandora — PS5, цифровая версия | PS5 | https://zamon.app/kupit-avatar-frontiers-of-pandora-ps5 |
 | Avowed — PS5, цифровая версия | PS5 | https://zamon.app/kupit-avowed-ps5 |

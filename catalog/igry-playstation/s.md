@@ -1,6 +1,6 @@
 # Игры для PlayStation — S
 
-Товаров на этой странице: 102. Данные фида на 2026-12-24.
+Товаров на этой странице: 102. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -24,7 +24,7 @@
 | Sekiro: Shadows Die Twice — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sekiro-shadows-die-twice-ps4-ps5 |
 | Serious Sam: Shatterverse — PS5, цифровая версия | PS5 | https://zamon.app/kupit-serious-sam-shatterverse-ps5 |
 | Session: Skate Sim — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-session-skate-sim-ps4-ps5 |
-| Shadow of the Colossus™ — PS5, цифровая версия | PS5 | https://zamon.app/kupit-shadow-of-the-colossus-ps5 |
+| Shadow of the Colossus™ — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-shadow-of-the-colossus-ps5 |
 | Shadow of the Tomb Raider — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-shadow-of-the-tomb-raider-ps4-ps5 |
 | Shape of Dreams — PS5, цифровая версия | PS5 | https://zamon.app/kupit-shape-of-dreams-ps5 |
 | Sherlock Holmes Chapter One — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sherlock-holmes-chapter-one-ps4-ps5 |
@@ -44,10 +44,10 @@
 | Skull and Bones — PS5, цифровая версия | PS5 | https://zamon.app/kupit-skull-and-bones-ps5 |
 | Skyrim Anniversary Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-skyrim-anniversary-edition-ps4-ps5 |
 | Slay the Spire — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-slay-the-spire-ps4-ps5 |
-| Sleeping Dogs Definitive Edition — PS5, цифровая версия | PS5 | https://zamon.app/kupit-sleeping-dogs-definitive-edition-ps5 |
-| Slime Rancher — PS5, цифровая версия | PS5 | https://zamon.app/kupit-slime-rancher-ps5 |
+| Sleeping Dogs Definitive Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sleeping-dogs-definitive-edition-ps5 |
+| Slime Rancher — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-slime-rancher-ps5 |
 | Smalland: Survive the Wilds — PS5, цифровая версия | PS5 | https://zamon.app/kupit-smalland-survive-the-wilds-ps5 |
-| Sniper Elite 4 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-sniper-elite-4-ps5 |
+| Sniper Elite 4 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sniper-elite-4-ps5 |
 | Sniper Elite 5 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sniper-elite-5-ps4-ps5 |
 | Sniper Elite V2 Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sniper-elite-v2-remastered-ps4-ps5 |
 | Sniper Ghost Warrior Contracts 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-sniper-ghost-warrior-contracts-2-ps4-ps5 |

@@ -1,6 +1,6 @@
 # Игры для PlayStation — R
 
-Товаров на этой странице: 44. Данные фида на 2026-12-24.
+Товаров на этой странице: 44. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -24,7 +24,7 @@
 | Resident Evil 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-2-ps4-ps5 |
 | Resident Evil 3 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-3-ps4-ps5 |
 | resident evil 4 (2005) — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-4-2005-ps4-ps5 |
-| Resident Evil 4 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-resident-evil-4-ps5 |
+| Resident Evil 4 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-4-ps5 |
 | Resident Evil 5 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-5-ps4-ps5 |
 | Resident Evil 6 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-6-ps4-ps5 |
 | Resident Evil 7 biohazard — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-resident-evil-7-biohazard-ps4-ps5 |

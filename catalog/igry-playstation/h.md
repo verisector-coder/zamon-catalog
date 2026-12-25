@@ -1,6 +1,6 @@
 # Игры для PlayStation — H
 
-Товаров на этой странице: 41. Данные фида на 2026-12-24.
+Товаров на этой странице: 41. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -45,5 +45,5 @@
 | How to Survive 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-how-to-survive-2-ps4-ps5 |
 | Human: Fall Flat — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-human-fall-flat-ps4-ps5 |
 | HUMANKIND — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-humankind-ps4-ps5 |
-| HUNT: SHOWDOWN 1896 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-hunt-showdown-1896-ps4-ps5 |
+| HUNT: SHOWDOWN 1896 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-hunt-showdown-1896-ps4-ps5 |
 | Hunting Simulator 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-hunting-simulator-3-ps5 |

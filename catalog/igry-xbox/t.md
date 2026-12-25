@@ -1,6 +1,6 @@
 # Игры для Xbox — T
 
-Товаров на этой странице: 58. Данные фида на 2026-12-24.
+Товаров на этой странице: 59. Данные фида на 2026-12-25.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -50,6 +50,7 @@
 | This Is The Police 2 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-this-is-the-police-2-xbox |
 | This Is The Police — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-this-is-the-police-xbox |
 | Titanfall 2 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-titanfall-2-xbox |
+| Tom Clancy's The Division 2 - Echoes of Central Park DLC — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tom-clancy-s-the-division-2-echoes-of-central-park-dlc-xbox |
 | Tom Clancy's The Division 2 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tom-clancy-s-the-division-2-xbox |
 | Tom Clancy's The Division — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tom-clancy-s-the-division-xbox |
 | Tom Clancys Rainbow Six Siege — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tom-clancys-rainbow-six-siege-xbox |

@@ -1,6 +1,6 @@
 # Игры для PlayStation — C
 
-Товаров на этой странице: 66. Данные фида на 2026-12-24.
+Товаров на этой странице: 66. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -20,10 +20,10 @@
 | Call of Duty: Modern Warfare 4 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-call-of-duty-modern-warfare-4-ps5 |
 | Call of Duty: Modern Warfare II — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-modern-warfare-ii-ps4-ps5 |
 | Call of Duty: Modern Warfare III — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-modern-warfare-iii-ps4-ps5 |
-| Call of Duty: Modern Warfare — PS5, цифровая версия | PS5 | https://zamon.app/kupit-call-of-duty-modern-warfare-ps5 |
+| Call of Duty: Modern Warfare — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-modern-warfare-ps5 |
 | Call of Duty: Vanguard Standard — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-vanguard-standard-ps4-ps5 |
 | Call of Duty: WWII — Gold Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-wwii-gold-edition-ps4-ps5 |
-| Call of Duty®: Black Ops III - Zombies Chronicles Deluxe — PS5, цифровая версия | PS5 | https://zamon.app/kupit-call-of-duty-black-ops-iii-zombies-chronicles-deluxe-ps5 |
+| Call of Duty®: Black Ops III - Zombies Chronicles Deluxe — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-black-ops-iii-zombies-chronicles-deluxe-ps5 |
 | Call of The Sea — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-the-sea-ps4-ps5 |
 | Capcom Fighting Collection 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-capcom-fighting-collection-2-ps4-ps5 |
 | CAPTAIN TSUBASA 2: WORLD FIGHTERS — PS5, цифровая версия | PS5 | https://zamon.app/kupit-captain-tsubasa-2-world-fighters-ps5 |
@@ -45,7 +45,7 @@
 | COCOON — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-cocoon-ps4-ps5 |
 | Code Vein II — PS5, цифровая версия | PS5 | https://zamon.app/kupit-code-vein-ii-ps5 |
 | CODE VEIN — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-code-vein-ps4-ps5 |
-| Commandos: Origins — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-commandos-origins-ps4-ps5 |
+| Commandos: Origins — PS5, цифровая версия | PS5 | https://zamon.app/kupit-commandos-origins-ps4-ps5 |
 | Company of Heroes 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-company-of-heroes-3-ps5 |
 | Conan Exiles — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-conan-exiles-ps4-ps5 |
 | Construction Simulator — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-construction-simulator-ps4-ps5 |

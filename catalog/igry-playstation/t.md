@@ -1,6 +1,6 @@
 # Игры для PlayStation — T
 
-Товаров на этой странице: 97. Данные фида на 2026-12-24.
+Товаров на этой странице: 97. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -36,8 +36,8 @@
 | The Escapists 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-escapists-2-ps4-ps5 |
 | The Evil Within 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-evil-within-2-ps4-ps5 |
 | The Evil Within — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-evil-within-ps4-ps5 |
-| The First Berserker: Khazan — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-first-berserker-khazan-ps4-ps5 |
-| The Forest — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-forest-ps5 |
+| The First Berserker: Khazan — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-first-berserker-khazan-ps4-ps5 |
+| The Forest — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-forest-ps5 |
 | The Great Ace Attorney Chronicles — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-great-ace-attorney-chronicles-ps4-ps5 |
 | THE HOUSE OF THE DEAD: Remake — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-house-of-the-dead-remake-ps4-ps5 |
 | The King is Watching — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-king-is-watching-ps5 |

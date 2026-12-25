@@ -1,6 +1,6 @@
 # Игры для PlayStation — D
 
-Товаров на этой странице: 99. Данные фида на 2026-12-24.
+Товаров на этой странице: 99. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -16,11 +16,11 @@
 | Darksiders Genesis — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-darksiders-genesis-ps4-ps5 |
 | Darksiders II Deathinitive Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-darksiders-ii-deathinitive-edition-ps4-ps5 |
 | Darksiders III — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-darksiders-iii-ps4-ps5 |
-| Darksiders: Fury's Collection - War and Death — PS5, цифровая версия | PS5 | https://zamon.app/kupit-darksiders-fury-s-collection-war-and-death-ps5 |
+| Darksiders: Fury's Collection - War and Death — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-darksiders-fury-s-collection-war-and-death-ps5 |
 | Darwin's Paradox! — PS5, цифровая версия | PS5 | https://zamon.app/kupit-darwin-s-paradox-ps5 |
 | Dave the Diver — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-dave-the-diver-ps4-ps5 |
 | Daymare: 1994 Sandcastle — PS5, цифровая версия | PS5 | https://zamon.app/kupit-daymare-1994-sandcastle-ps5 |
-| Days Gone — PS5, цифровая версия | PS5 | https://zamon.app/kupit-days-gone-ps5 |
+| Days Gone — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-days-gone-ps5 |
 | DayZ — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-dayz-ps4-ps5 |
 | de Blob — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-de-blob-ps4-ps5 |
 | Dead by Daylight — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-dead-by-daylight-ps4-ps5 |
@@ -36,7 +36,7 @@
 | Deadlight: Director's Cut — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-deadlight-director-s-cut-ps4-ps5 |
 | Death Stranding 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-death-stranding-2-ps5 |
 | Death Stranding Director's Cut — PS5, цифровая версия | PS5 | https://zamon.app/kupit-death-stranding-director-s-cut-ps5 |
-| Deathloop — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-deathloop-ps4-ps5 |
+| Deathloop — PS5, цифровая версия | PS5 | https://zamon.app/kupit-deathloop-ps4-ps5 |
 | Deck of Haunts — PS5, цифровая версия | PS5 | https://zamon.app/kupit-deck-of-haunts-ps5 |
 | Deep Rock Galactic — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-deep-rock-galactic-ps4-ps5 |
 | Deep Rock Galactic: Survivor — PS5, цифровая версия | PS5 | https://zamon.app/kupit-deep-rock-galactic-survivor-ps5 |
@@ -51,11 +51,11 @@
 | Devil May Cry 4 Special Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-devil-may-cry-4-special-edition-ps4-ps5 |
 | Devil May Cry 5 Special Edition — PS5, цифровая версия | PS5 | https://zamon.app/kupit-devil-may-cry-5-special-edition-ps5 |
 | Devil May Cry 5 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-devil-may-cry-5-ps4-ps5 |
-| Devil May Cry HD Collection & 4SE Bundle — PS5, цифровая версия | PS5 | https://zamon.app/kupit-devil-may-cry-hd-collection-4se-bundle-ps5 |
-| Devil May Cry HD Collection — PS5, цифровая версия | PS5 | https://zamon.app/kupit-devil-may-cry-hd-collection-ps5 |
+| Devil May Cry HD Collection & 4SE Bundle — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-devil-may-cry-hd-collection-4se-bundle-ps5 |
+| Devil May Cry HD Collection — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-devil-may-cry-hd-collection-ps5 |
 | Diablo II: Resurrected — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-diablo-ii-resurrected-ps4-ps5 |
 | Diablo III: Eternal Collection — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-diablo-iii-eternal-collection-ps4-ps5 |
-| Diablo IV — PS5, цифровая версия | PS5 | https://zamon.app/kupit-diablo-iv-ps5 |
+| Diablo IV — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-diablo-iv-ps5 |
 | Diablo IV: Lord of Hatred — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-diablo-iv-lord-of-hatred-ps4-ps5 |
 | Dice A Million — PS5, цифровая версия | PS5 | https://zamon.app/kupit-dice-a-million-ps5 |
 | Digimon Story Time Stranger — PS5, цифровая версия | PS5 | https://zamon.app/kupit-digimon-story-time-stranger-ps5 |
@@ -70,7 +70,7 @@
 | Disney Dreamlight Valley — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-disney-dreamlight-valley-ps4-ps5 |
 | Dispatch — PS5, цифровая версия | PS5 | https://zamon.app/kupit-dispatch-ps5 |
 | Divinity: Original Sin 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-divinity-original-sin-2-ps4-ps5 |
-| DmC Devil May Cry: Definitive Edition — PS5, цифровая версия | PS5 | https://zamon.app/kupit-dmc-devil-may-cry-definitive-edition-ps5 |
+| DmC Devil May Cry: Definitive Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-dmc-devil-may-cry-definitive-edition-ps5 |
 | Do Not Feed the Monkeys — PS5, цифровая версия | PS5 | https://zamon.app/kupit-do-not-feed-the-monkeys-ps5 |
 | Don't Starve Together Console — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-don-t-starve-together-console-ps4-ps5 |
 | Donut County — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-donut-county-ps4-ps5 |

@@ -1,6 +1,6 @@
 # Игры для PlayStation — G
 
-Товаров на этой странице: 44. Данные фида на 2026-12-24.
+Товаров на этой странице: 44. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -20,13 +20,13 @@
 | Ghost Trick: Phantom Detective — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ghost-trick-phantom-detective-ps4-ps5 |
 | Ghostrunner 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ghostrunner-2-ps5 |
 | Ghostrunner — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ghostrunner-ps4-ps5 |
-| Ghostwire: Tokyo — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ghostwire-tokyo-ps4-ps5 |
+| Ghostwire: Tokyo — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ghostwire-tokyo-ps4-ps5 |
 | Goat Simulator 3 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-goat-simulator-3-ps4-ps5 |
 | Goat Simulator — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-goat-simulator-ps4-ps5 |
 | God of War III Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-iii-remastered-ps4-ps5 |
 | God of War Laufey — PS5, цифровая версия | PS5 | https://zamon.app/kupit-god-of-war-laufey-ps5 |
 | God of War Ragnarök — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-ragnar-k-ps4-ps5 |
-| God of War Sons of Sparta — PS5, цифровая версия | PS5 | https://zamon.app/kupit-god-of-war-sons-of-sparta-ps5 |
+| God of War Sons of Sparta — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-sons-of-sparta-ps5 |
 | God of War — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-ps4-ps5 |
 | GODBREAKERS — PS5, цифровая версия | PS5 | https://zamon.app/kupit-godbreakers-ps5 |
 | Golf With Your Friends — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-golf-with-your-friends-ps4-ps5 |

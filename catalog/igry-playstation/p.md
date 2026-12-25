@@ -1,6 +1,6 @@
 # Игры для PlayStation — P
 
-Товаров на этой странице: 44. Данные фида на 2026-12-24.
+Товаров на этой странице: 44. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -40,7 +40,7 @@
 | Poppy Playtime: глава 4 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-poppy-playtime-chapter-4-ps5 |
 | Portal Knights — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-portal-knights-ps4-ps5 |
 | PowerWash Simulator 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-powerwash-simulator-2-ps5 |
-| PowerWash Simulator — PS5, цифровая версия | PS5 | https://zamon.app/kupit-powerwash-simulator-ps5 |
+| PowerWash Simulator — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-powerwash-simulator-ps5 |
 | PRAGMATA — PS5, цифровая версия | PS5 | https://zamon.app/kupit-pragmata-ps5 |
 | Prey — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-prey-ps4-ps5 |
 | Prince of Persia: The Lost Crown — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-prince-of-persia-the-lost-crown-ps4-ps5 |

@@ -1,6 +1,6 @@
 # Игры для PlayStation — N
 
-Товаров на этой странице: 30. Данные фида на 2026-12-24.
+Товаров на этой странице: 30. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -16,8 +16,8 @@
 | Need for Speed Rivals — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-rivals-ps4-ps5 |
 | Need for Speed Unbound — PS5, цифровая версия | PS5 | https://zamon.app/kupit-need-for-speed-unbound-ps5 |
 | Need for Speed — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-ps4-ps5 |
-| Need for Speed™ Hot Pursuit Remastered — PS5, цифровая версия | PS5 | https://zamon.app/kupit-need-for-speed-hot-pursuit-remastered-ps5 |
-| Need for Speed™: Уникальный набор — PS5, цифровая версия | PS5 | https://zamon.app/kupit-need-for-speed-ultimate-bundle-ps5 |
+| Need for Speed™ Hot Pursuit Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-hot-pursuit-remastered-ps5 |
+| Need for Speed™: Уникальный набор — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-ultimate-bundle-ps5 |
 | Neighbours back From Hell — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-neighbours-back-from-hell-ps4-ps5 |
 | Neon Abyss 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-neon-abyss-2-ps5 |
 | Neon Abyss — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-neon-abyss-ps4-ps5 |

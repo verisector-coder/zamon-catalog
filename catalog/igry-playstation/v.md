@@ -1,12 +1,12 @@
 # Игры для PlayStation — V
 
-Товаров на этой странице: 9. Данные фида на 2026-12-24.
+Товаров на этой странице: 9. Данные фида на 2026-12-25.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
-| V Rising — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-v-rising-ps4-ps5 |
+| V Rising — PS5, цифровая версия | PS5 | https://zamon.app/kupit-v-rising-ps4-ps5 |
 | Valheim — PS5, цифровая версия | PS5 | https://zamon.app/kupit-valheim-ps5 |
 | Valiant Hearts: The Great War — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-valiant-hearts-the-great-war-ps4-ps5 |
 | Valor Mortis — PS5, цифровая версия | PS5 | https://zamon.app/kupit-valor-mortis-ps5 |
