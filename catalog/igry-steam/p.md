@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — P
 
-Товаров на этой странице: 142. Данные фида на 2026-12-25.
+Товаров на этой странице: 141. Данные фида на 2026-12-26.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -25,7 +25,6 @@
 | Party Animals — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-party-animals-steam |
 | Pass the Fear — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pass-the-fear-steam |
 | Path of Achra — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-path-of-achra-steam |
-| Path of Exile 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-path-of-exile-2-steam |
 | Path of Idle: Old Gods Rising — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-path-of-idle-old-gods-rising-steam |
 | Pathfinder: Gallowspire Survivors — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pathfinder-gallowspire-survivors-steam |
 | Pathfinder: Wrath of the Righteous - Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pathfinder-wrath-of-the-righteous-enhanced-edition-steam |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — L
 
-Товаров на этой странице: 113. Данные фида на 2026-12-25.
+Товаров на этой странице: 112. Данные фида на 2026-12-26.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -48,7 +48,6 @@
 | LEGO® Star Wars™ - The Complete Saga — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-star-wars-the-complete-saga-steam |
 | LEGO® Star Wars™ III - The Clone Wars™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-star-wars-iii-the-clone-wars-steam |
 | LEGO® STAR WARS™: The Force Awakens — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-star-wars-the-force-awakens-steam |
-| LEGO® The Incredibles — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-the-incredibles-steam |
 | LEGO® The Lord of the Rings™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-the-lord-of-the-rings-steam |
 | LEGO® Voyagers — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-voyagers-steam |
 | LEGO® Worlds — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lego-worlds-steam |

@@ -2,7 +2,7 @@
 
 Цифровые игры для Xbox.
 
-Товаров в разделе: 507. Данные фида на 2026-12-25.
+Товаров в разделе: 507. Данные фида на 2026-12-26.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 

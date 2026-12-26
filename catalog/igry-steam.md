@@ -2,7 +2,7 @@
 
 Цифровые игры для ПК в Steam.
 
-Товаров в разделе: 3080. Данные фида на 2026-12-25.
+Товаров в разделе: 3078. Данные фида на 2026-12-26.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -22,11 +22,11 @@
 | I | 47 | [igry-steam/i.md](igry-steam/i.md) |
 | J | 23 | [igry-steam/j.md](igry-steam/j.md) |
 | K | 49 | [igry-steam/k.md](igry-steam/k.md) |
-| L | 113 | [igry-steam/l.md](igry-steam/l.md) |
+| L | 112 | [igry-steam/l.md](igry-steam/l.md) |
 | M | 180 | [igry-steam/m.md](igry-steam/m.md) |
 | N | 79 | [igry-steam/n.md](igry-steam/n.md) |
 | O | 59 | [igry-steam/o.md](igry-steam/o.md) |
-| P | 142 | [igry-steam/p.md](igry-steam/p.md) |
+| P | 141 | [igry-steam/p.md](igry-steam/p.md) |
 | Q | 9 | [igry-steam/q.md](igry-steam/q.md) |
 | R | 128 | [igry-steam/r.md](igry-steam/r.md) |
 | S | 335 | [igry-steam/s.md](igry-steam/s.md) |

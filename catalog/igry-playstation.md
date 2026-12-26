@@ -2,7 +2,7 @@
 
 Цифровые игры для консолей PlayStation.
 
-Товаров в разделе: 986. Данные фида на 2026-12-25.
+Товаров в разделе: 985. Данные фида на 2026-12-26.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -26,7 +26,7 @@
 | M | 65 | [igry-playstation/m.md](igry-playstation/m.md) |
 | N | 30 | [igry-playstation/n.md](igry-playstation/n.md) |
 | O | 16 | [igry-playstation/o.md](igry-playstation/o.md) |
-| P | 44 | [igry-playstation/p.md](igry-playstation/p.md) |
+| P | 43 | [igry-playstation/p.md](igry-playstation/p.md) |
 | Q | 1 | [igry-playstation/q.md](igry-playstation/q.md) |
 | R | 44 | [igry-playstation/r.md](igry-playstation/r.md) |
 | S | 102 | [igry-playstation/s.md](igry-playstation/s.md) |

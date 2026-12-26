@@ -1,6 +1,6 @@
 # Игры для PlayStation — P
 
-Товаров на этой странице: 44. Данные фида на 2026-12-25.
+Товаров на этой странице: 43. Данные фида на 2026-12-26.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -12,7 +12,6 @@
 | Painkiller — PS5, цифровая версия | PS5 | https://zamon.app/kupit-painkiller-ps5 |
 | Palworld — PS5, цифровая версия | PS5 | https://zamon.app/kupit-palworld-ps5 |
 | Party Animals — PS5, цифровая версия | PS5 | https://zamon.app/kupit-party-animals-ps5 |
-| Path of Exile 2 Founder's Pack - Path of Exile 2 Early Access — PS5, цифровая версия | PS5 | https://zamon.app/kupit-path-of-exile-2-founder-s-pack-path-of-exile-2-early-access-ps5 |
 | Pathfinder: Wrath of the Righteous - Enhanced Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-pathfinder-wrath-of-the-righteous-enhanced-edition-ps4-ps5 |
 | Pathologic 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-pathologic-3-ps5 |
 | PAW Patrol: Dino World — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-paw-patrol-dino-world-ps4-ps5 |
