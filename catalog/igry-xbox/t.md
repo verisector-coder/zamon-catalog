@@ -1,6 +1,6 @@
 # Игры для Xbox — T
 
-Товаров на этой странице: 59. Данные фида на 2026-12-26.
+Товаров на этой странице: 58. Данные фида на 2026-12-26.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -13,7 +13,6 @@
 | Teenage Mutant Ninja Turtles Shredders Revenge — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-teenage-mutant-ninja-turtles-shredders-revenge-xbox |
 | Tekken 7 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tekken-7-xbox |
 | TEKKEN 8 - Season 1 Character Pass — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tekken-8-season-1-character-pass-xbox |
-| TEKKEN 8 - Season 3 Pass — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tekken-8-season-3-pass-xbox |
 | Tekken 8 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-tekken-8-xbox |
 | Terminator: Resistance — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-terminator-resistance-xbox |
 | Test Drive Unlimited Solar Crown — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-test-drive-unlimited-solar-crown-xbox |

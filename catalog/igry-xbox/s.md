@@ -1,6 +1,6 @@
 # Игры для Xbox — S
 
-Товаров на этой странице: 44. Данные фида на 2026-12-26.
+Товаров на этой странице: 45. Данные фида на 2026-12-26.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -8,6 +8,7 @@
 |---|---|---|
 | Saints Row IV: Re-elected Gat Out of Hell — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-saints-row-iv-re-elected-gat-out-of-hell-xbox |
 | Saints Row The Third Remastered — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-saints-row-the-third-remastered-xbox |
+| Saints Row — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-saints-row-xbox |
 | Satisfactory — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-satisfactory-xbox |
 | Sea of Thieves — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-sea-of-thieves-xbox |
 | Sekiro: Shadows Die Twice — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-sekiro-shadows-die-twice-xbox |

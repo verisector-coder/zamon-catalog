@@ -1,6 +1,6 @@
 # Игры для Xbox — L
 
-Товаров на этой странице: 18. Данные фида на 2026-12-26.
+Товаров на этой странице: 17. Данные фида на 2026-12-26.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -22,5 +22,4 @@
 | Life Is Strange: True Colors — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-life-is-strange-true-colors-xbox |
 | Like a Dragon: Infinite Wealth — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-like-a-dragon-infinite-wealth-xbox |
 | Limbo — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-limbo-xbox |
-| Little Nightmares I II Bundle — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-little-nightmares-i-ii-bundle-xbox |
 | Little Nightmares — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-little-nightmares-xbox |
