@@ -2,7 +2,7 @@
 
 Цифровые игры для Xbox.
 
-Товаров в разделе: 507. Данные фида на 2026-12-26.
+Товаров в разделе: 506. Данные фида на 2026-12-27.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -18,7 +18,7 @@
 | E | 9 | [igry-xbox/e.md](igry-xbox/e.md) |
 | F | 27 | [igry-xbox/f.md](igry-xbox/f.md) |
 | G | 14 | [igry-xbox/g.md](igry-xbox/g.md) |
-| H | 13 | [igry-xbox/h.md](igry-xbox/h.md) |
+| H | 12 | [igry-xbox/h.md](igry-xbox/h.md) |
 | I | 6 | [igry-xbox/i.md](igry-xbox/i.md) |
 | J | 6 | [igry-xbox/j.md](igry-xbox/j.md) |
 | K | 8 | [igry-xbox/k.md](igry-xbox/k.md) |

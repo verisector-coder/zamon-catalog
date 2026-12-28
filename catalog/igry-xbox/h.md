@@ -1,6 +1,6 @@
 # Игры для Xbox — H
 
-Товаров на этой странице: 13. Данные фида на 2026-12-26.
+Товаров на этой странице: 12. Данные фида на 2026-12-27.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -9,7 +9,6 @@
 | Halo: Campaign Evolved — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-halo-campaign-evolved-xbox |
 | Heliborne — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-heliborne-xbox |
 | Hellblade: Senuas Sacrifice — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-hellblade-senuas-sacrifice-xbox |
-| Hitman World of Assassination — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-hitman-world-of-assassination-xbox |
 | Hogwarts Legacy — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-hogwarts-legacy-xbox |
 | Hollow Knight — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-hollow-knight-xbox |
 | Hollow Knight: Silksong — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-hollow-knight-silksong-xbox |
