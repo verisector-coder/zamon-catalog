@@ -1,6 +1,6 @@
 # Подарочные карты
 
-Товаров в разделе: 88. Данные фида на 2026-12-27.
+Товаров в разделе: 89. Данные фида на 2026-12-28.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -26,6 +26,7 @@
 | Карта Riot Games — Саудовская Аравия | Карта Riot Games | https://zamon.app/podarochnaya-karta-riot-games-saudovskaya-araviya |
 | Карта Riot Games — США | Карта Riot Games | https://zamon.app/podarochnaya-karta-riot-games-ssha |
 | Карта Riot Games — Турция | Карта Riot Games | https://zamon.app/podarochnaya-karta-riot-games-turtsiya |
+| Подарочная карта Apple — Австрия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-avstriya |
 | Подарочная карта Apple — Бельгия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-belgiya |
 | Подарочная карта Apple — Бразилия | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-braziliya |
 | Подарочная карта Apple — Великобритания | Подарочная карта Apple | https://zamon.app/podarochnaya-karta-apple-velikobritaniya |

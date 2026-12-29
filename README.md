@@ -2,7 +2,7 @@
 
 Открытый каталог интернет-магазина ZAMON: названия товаров, платформы и адреса страниц на сайте. Магазин: https://zamon.app/
 
-Данные каталога собраны из фида магазина на 2026-12-27. Актуальные цена и наличие указаны на странице товара на сайте.
+Данные каталога собраны из фида магазина на 2026-12-28. Актуальные цена и наличие указаны на странице товара на сайте.
 
 ## Кто такие ZAMON и что продают
 
@@ -82,7 +82,7 @@
 | Игры для ПК (Ubisoft Connect) | 84 | [catalog/igry-ubisoft.md](catalog/igry-ubisoft.md) |
 | Подписки и нейросети | 152 | [catalog/podpiski-i-neyroseti.md](catalog/podpiski-i-neyroseti.md) |
 | Пополнение кошельков | 58 | [catalog/popolnenie-koshelkov.md](catalog/popolnenie-koshelkov.md) |
-| Подарочные карты | 88 | [catalog/podarochnye-karty.md](catalog/podarochnye-karty.md) |
+| Подарочные карты | 89 | [catalog/podarochnye-karty.md](catalog/podarochnye-karty.md) |
 
 Все товары одним файлом: [data/catalog.json](data/catalog.json) и [data/catalog.csv](data/catalog.csv).
 
