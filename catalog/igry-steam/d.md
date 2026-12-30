@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — D
 
-Товаров на этой странице: 227. Данные фида на 2026-12-28.
+Товаров на этой странице: 228. Данные фида на 2026-12-30.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -109,6 +109,7 @@
 | Devil May Cry HD Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-devil-may-cry-hd-collection-steam |
 | DEVOUR — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-devour-steam |
 | Diablo II: Resurrected — издание Infernal — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-diablo-ii-resurrected-izdanie-infernal-steam |
+| Diablo® IV — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-diablo-iv-steam |
 | Die by the Blade — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-die-by-the-blade-steam |
 | Die in the Dungeon — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-die-in-the-dungeon-steam |
 | Digimon Story Time Stranger — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-digimon-story-time-stranger-steam |

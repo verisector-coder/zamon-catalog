@@ -1,6 +1,6 @@
 # Игры для Xbox — S
 
-Товаров на этой странице: 45. Данные фида на 2026-12-28.
+Товаров на этой странице: 46. Данные фида на 2026-12-30.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -14,6 +14,7 @@
 | Sekiro: Shadows Die Twice — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-sekiro-shadows-die-twice-xbox |
 | Senua's Saga: Hellblade II — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-senua-s-saga-hellblade-ii-xbox |
 | Session: Skate Sim — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-session-skate-sim-xbox |
+| Shadow of The Tomb Raider — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-shadow-of-the-tomb-raider-xbox |
 | Sherlock Holmes Chapter One — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-sherlock-holmes-chapter-one-xbox |
 | Ship of Fools — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-ship-of-fools-xbox |
 | Sid Meier's Civilization VI — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-sid-meier-s-civilization-vi-xbox |

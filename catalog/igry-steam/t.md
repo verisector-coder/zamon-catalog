@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — T
 
-Товаров на этой странице: 338. Данные фида на 2026-12-28.
+Товаров на этой странице: 339. Данные фида на 2026-12-30.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -153,6 +153,7 @@
 | The Life and Suffering of Prince Jerian — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-life-and-suffering-of-prince-jerian-steam |
 | The Long Dark — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-long-dark-steam |
 | The Long Drive — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-long-drive-steam |
+| The Lord of the Rings: Gollum™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-lord-of-the-rings-gollum-steam |
 | The Lord of the Rings: Return to Moria™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-lord-of-the-rings-return-to-moria-steam |
 | The Maw — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-maw-steam |
 | The Mermaid Mask — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-mermaid-mask-steam |

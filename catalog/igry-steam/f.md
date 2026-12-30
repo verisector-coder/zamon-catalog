@@ -1,12 +1,13 @@
 # Игры для ПК (Steam) — F
 
-Товаров на этой странице: 163. Данные фида на 2026-12-28.
+Товаров на этой странице: 165. Данные фида на 2026-12-30.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
 | F.E.A.R. 2: Project Origin — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f-e-a-r-2-project-origin-steam |
+| F.E.A.R. 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f-e-a-r-3-steam |
 | F.E.A.R. — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f-e-a-r-steam |
 | F.I.S.T.: Forged In Shadow Torch — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f-i-s-t-forged-in-shadow-torch-steam |
 | F1® 25 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f1-25-steam |
@@ -94,6 +95,7 @@
 | FINAL FANTASY VIII - REMASTERED — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-viii-remastered-steam |
 | FINAL FANTASY VIII — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-viii-steam |
 | FINAL FANTASY X/X-2 HD Remaster — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-x-x-2-hd-remaster-steam |
+| FINAL FANTASY XII THE ZODIAC AGE — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xii-the-zodiac-age-steam |
 | FINAL FANTASY XIV Online — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xiv-online-steam |
 | FINAL FANTASY XV WINDOWS EDITION — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xv-windows-edition-steam |
 | FINAL FANTASY XVI — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-final-fantasy-xvi-steam |

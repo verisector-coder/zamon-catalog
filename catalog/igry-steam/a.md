@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — A
 
-Товаров на этой странице: 191. Данные фида на 2026-12-28.
+Товаров на этой странице: 192. Данные фида на 2026-12-30.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -38,6 +38,7 @@
 | Against the Storm — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-against-the-storm-steam |
 | Age of Darkness: Final Stand — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-age-of-darkness-final-stand-steam |
 | Age of Empires II: Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-age-of-empires-ii-definitive-edition-steam |
+| Age of Empires III: Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-age-of-empires-iii-definitive-edition-steam |
 | Age of Empires IV: Anniversary Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-age-of-empires-iv-anniversary-edition-steam |
 | Age of History 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-age-of-history-3-steam |
 | Age of History II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-age-of-history-ii-steam |

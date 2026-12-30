@@ -1,6 +1,6 @@
 # Игры для Xbox — E
 
-Товаров на этой странице: 9. Данные фида на 2026-12-28.
+Товаров на этой странице: 8. Данные фида на 2026-12-30.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -14,4 +14,3 @@
 | Electrician Simulator — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-electrician-simulator-xbox |
 | Elite Dangerous — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-elite-dangerous-xbox |
 | Euro Fishing — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-euro-fishing-xbox |
-| Evil West — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-evil-west-xbox |
