@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — L
 
-Товаров на этой странице: 112. Данные фида на 2026-12-30.
+Товаров на этой странице: 114. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -65,6 +65,7 @@
 | Library Of Ruina — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-library-of-ruina-steam |
 | Lies of P — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lies-of-p-steam |
 | Life is Strange 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-life-is-strange-2-steam |
+| Life is Strange Remastered Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-life-is-strange-remastered-collection-steam |
 | Life is Strange: Before the Storm — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-life-is-strange-before-the-storm-steam |
 | Life is Strange: Double Exposure — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-life-is-strange-double-exposure-steam |
 | Life is Strange: Reunion — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-life-is-strange-reunion-steam |
@@ -92,6 +93,7 @@
 | Loop Hero — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-loop-hero-steam |
 | Lootbound — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lootbound-steam |
 | Lords of Magic: Special Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lords-of-magic-special-edition-steam |
+| Lords of the Fallen II — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lords-of-the-fallen-ii-steam |
 | Lords of the Fallen — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lords-of-the-fallen-steam |
 | Lords Of The Fallen™ 2014 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lords-of-the-fallen-2014-steam |
 | Lorn's Lure — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-lorn-s-lure-steam |

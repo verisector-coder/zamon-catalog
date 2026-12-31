@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — I
 
-Товаров на этой странице: 47. Данные фида на 2026-12-30.
+Товаров на этой странице: 48. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -25,6 +25,7 @@
 | Industry Giant 4.0 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-industry-giant-4-0-steam |
 | Infection Free Zone — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-infection-free-zone-steam |
 | InfraSpace — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-infraspace-steam |
+| Injustice 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-injustice-3-steam |
 | Injustice™ 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-injustice-2-steam |
 | inKONBINI: One Store. Many Stories — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-inkonbini-one-store-many-stories-steam |
 | Insaniquarium Deluxe — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-insaniquarium-deluxe-steam |

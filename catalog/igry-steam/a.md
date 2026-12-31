@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — A
 
-Товаров на этой странице: 192. Данные фида на 2026-12-30.
+Товаров на этой странице: 194. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -73,6 +73,7 @@
 | Alien Shooter — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-alien-shooter-steam |
 | Alien: Isolation — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-alien-isolation-steam |
 | Alien: Rogue Incursion VR — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-alien-rogue-incursion-vr-steam |
+| Aliens versus Predator Classic 2000 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-aliens-versus-predator-classic-2000-steam |
 | Aliens vs. Predator™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-aliens-vs-predator-steam |
 | Aliens: Dark Descent — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-aliens-dark-descent-steam |
 | Aliens: Fireteam Elite 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-aliens-fireteam-elite-2-steam |
@@ -131,6 +132,7 @@
 | Archon Soul — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-archon-soul-steam |
 | Arctic Drive — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-arctic-drive-steam |
 | Arise: A Simple Story — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-arise-a-simple-story-steam |
+| Arizona Sunshine — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-arizona-sunshine-steam |
 | Arizona Sunshine® VR 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-arizona-sunshine-vr-2-steam |
 | Arizona Sunshine® VR Remake — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-arizona-sunshine-vr-remake-steam |
 | ARK: Survival Ascended — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ark-survival-ascended-steam |

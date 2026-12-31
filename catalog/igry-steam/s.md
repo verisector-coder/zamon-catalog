@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — S
 
-Товаров на этой странице: 335. Данные фида на 2026-12-30.
+Товаров на этой странице: 338. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -206,8 +206,11 @@
 | SPORE™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-spore-steam |
 | SPRAWL zero — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-sprawl-zero-steam |
 | SpyParty — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-spyparty-steam |
+| Spyro Reignited Trilogy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-spyro-reignited-trilogy-steam |
+| Spyro: A Realm Beyond — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-spyro-a-realm-beyond-steam |
 | Squad 44 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-squad-44-steam |
 | Squad — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-squad-steam |
+| Standard Procedures — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-standard-procedures-steam |
 | Star Trek: Infinite — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-star-trek-infinite-steam |
 | Star Trek: Voyager - Across the Unknown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-star-trek-voyager-across-the-unknown-steam |
 | Star Trucker — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-star-trucker-steam |

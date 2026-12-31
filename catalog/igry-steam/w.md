@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — W
 
-Товаров на этой странице: 123. Данные фида на 2026-12-30.
+Товаров на этой странице: 125. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -93,6 +93,7 @@
 | Witchspire — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-witchspire-steam |
 | Wizard with a Gun — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wizard-with-a-gun-steam |
 | Wizardry: Proving Grounds of the Mad Overlord — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wizardry-proving-grounds-of-the-mad-overlord-steam |
+| Wo Long 2: Wings of Ember — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wo-long-2-wings-of-ember-steam |
 | Wo Long: Fallen Dynasty — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wo-long-fallen-dynasty-steam |
 | Wobbledogs — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wobbledogs-steam |
 | Wolcen: Lords of Mayhem — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wolcen-lords-of-mayhem-steam |
@@ -121,6 +122,7 @@
 | Worshippers of Cthulhu — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-worshippers-of-cthulhu-steam |
 | Wrap House Simulator🌯 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrap-house-simulator-steam |
 | WRC 10 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-10-fia-world-rally-championship-steam |
+| WRC 7 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-7-fia-world-rally-championship-steam |
 | WRC 8 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-8-fia-world-rally-championship-steam |
 | WRC 9 FIA World Rally Championship — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wrc-9-fia-world-rally-championship-steam |
 | Wreck Runners — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-wreck-runners-steam |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — N
 
-Товаров на этой странице: 79. Данные фида на 2026-12-30.
+Товаров на этой странице: 80. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -51,6 +51,7 @@
 | Nine Sols — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nine-sols-steam |
 | NINJA GAIDEN 2 Black — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ninja-gaiden-2-black-steam |
 | NINJA GAIDEN 4 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ninja-gaiden-4-steam |
+| NINJA GAIDEN: Master Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ninja-gaiden-master-collection-steam |
 | NINJA GAIDEN: Ragebound — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-ninja-gaiden-ragebound-steam |
 | Nioh 2 – The Complete Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nioh-2-the-complete-edition-steam |
 | Nioh 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-nioh-3-steam |

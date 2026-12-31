@@ -1,6 +1,6 @@
 # Игры для Xbox — B
 
-Товаров на этой странице: 33. Данные фида на 2026-12-30.
+Товаров на этой странице: 32. Данные фида на 2026-12-31.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -11,7 +11,6 @@
 | Batman: Arkham Knight — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-batman-arkham-knight-xbox |
 | Batman: Return to Arkham — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-batman-return-to-arkham-xbox |
 | Battle Chasers: Nightwar — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-battle-chasers-nightwar-xbox |
-| Battle Worlds: Kronos — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-battle-worlds-kronos-xbox |
 | Battlefield 1 Революция — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-battlefield-1-revolyutsiya-xbox |
 | Battlefield 2042 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-battlefield-2042-xbox |
 | Battlefield 4 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-battlefield-4-xbox |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — F
 
-Товаров на этой странице: 165. Данные фида на 2026-12-30.
+Товаров на этой странице: 166. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -15,6 +15,7 @@
 | F1® Manager 2024 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-f1-manager-2024-steam |
 | Fable - The Lost Chapters — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fable-the-lost-chapters-steam |
 | Fable Anniversary — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fable-anniversary-steam |
+| Fable — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fable-steam |
 | Factorio — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-factorio-steam |
 | Factory Town — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-factory-town-steam |
 | Fade to Silence — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-fade-to-silence-steam |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — C
 
-Товаров на этой странице: 202. Данные фида на 2026-12-30.
+Товаров на этой странице: 207. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -128,6 +128,7 @@
 | Colonize — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-colonize-steam |
 | Colony Ship: A Post-Earth Role Playing Game — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-colony-ship-a-post-earth-role-playing-game-steam |
 | Colorbound — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-colorbound-steam |
+| Command & Conquer Remastered Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-command-conquer-remastered-collection-steam |
 | Commandos: Origins — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-commandos-origins-steam |
 | Company of Heroes 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-company-of-heroes-2-steam |
 | Company of Heroes 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-company-of-heroes-3-steam |
@@ -138,6 +139,7 @@
 | Constance — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-constance-steam |
 | Construction Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-construction-simulator-steam |
 | Content Warning — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-content-warning-steam |
+| Contra Anniversary Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-contra-anniversary-collection-steam |
 | Contraband Police — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-contraband-police-steam |
 | ContractVille — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-contractville-steam |
 | CONTROL Resonant — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-control-resonant-steam |
@@ -158,6 +160,7 @@
 | Cossacks 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cossacks-3-steam |
 | Cossacks II: Napoleonic Wars — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cossacks-ii-napoleonic-wars-steam |
 | Cossacks: Back to War — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cossacks-back-to-war-steam |
+| Counter-Strike 1.6 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-counter-strike-1-6-steam |
 | Counter-Strike: Condition Zero — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-counter-strike-condition-zero-steam |
 | Counter-Strike: Source — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-counter-strike-source-steam |
 | Cowboy Life Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cowboy-life-simulator-steam |
@@ -167,6 +170,7 @@
 | Craft The World — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-craft-the-world-steam |
 | Craftlings — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-craftlings-steam |
 | Craftomation 101: Programming & Craft — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-craftomation-101-programming-craft-steam |
+| Crash Bandicoot N. Sane Trilogy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crash-bandicoot-n-sane-trilogy-steam |
 | Creaks — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-creaks-steam |
 | Creepy Shift: Uncle Joe’s Motel — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-creepy-shift-uncle-joe-s-motel-steam |
 | Creepy Tale: Snow Child — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-creepy-tale-snow-child-steam |
@@ -197,6 +201,7 @@
 | Crysis Warhead® — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crysis-warhead-steam |
 | Crysis — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-crysis-steam |
 | Cthulhu: The Cosmic Abyss — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cthulhu-the-cosmic-abyss-steam |
+| Cube Escape Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cube-escape-collection-steam |
 | Cubic Cosmos — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cubic-cosmos-steam |
 | Cubic Odyssey — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-cubic-odyssey-steam |
 | Culdcept The First — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-culdcept-the-first-steam |

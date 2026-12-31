@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — D
 
-Товаров на этой странице: 228. Данные фида на 2026-12-30.
+Товаров на этой странице: 229. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -196,6 +196,7 @@
 | Driver® Parallel Lines — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-driver-parallel-lines-steam |
 | Driving Is Hard — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-driving-is-hard-steam |
 | Drop Duchy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-drop-duchy-steam |
+| Dropnauts — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-dropnauts-steam |
 | Drug Dealer Simulator 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-drug-dealer-simulator-2-steam |
 | Drunken Wrestlers 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-drunken-wrestlers-2-steam |
 | DSX — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-dsx-steam |

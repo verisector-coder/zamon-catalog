@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — H
 
-Товаров на этой странице: 110. Данные фида на 2026-12-30.
+Товаров на этой странице: 111. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -97,6 +97,7 @@
 | Hotline Miami — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hotline-miami-steam |
 | Hotshot Racing — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-hotshot-racing-steam |
 | House Builder — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-house-builder-steam |
+| House Flipper Remastered Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-house-flipper-remastered-collection-steam |
 | How Many Dudes? — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-how-many-dudes-steam |
 | How They Built the Pyramids — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-how-they-built-the-pyramids-steam |
 | How to Fish — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-how-to-fish-steam |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — P
 
-Товаров на этой странице: 141. Данные фида на 2026-12-30.
+Товаров на этой странице: 143. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -65,6 +65,7 @@
 | Pharaoh™: A New Era — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pharaoh-a-new-era-steam |
 | Phasmophobia — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phasmophobia-steam |
 | Phoenix Point — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phoenix-point-steam |
+| Phoenix Wright: Ace Attorney Trilogy — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phoenix-wright-ace-attorney-trilogy-steam |
 | Phonopolis — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-phonopolis-steam |
 | Photomaly — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-photomaly-steam |
 | PICO PARK 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pico-park-2-steam |
@@ -138,6 +139,7 @@
 | Prototype 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prototype-2-steam |
 | Prototype™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-prototype-steam |
 | Psalm 5:9-13 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psalm-5-9-13-steam |
+| Psychonauts 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psychonauts-2-steam |
 | Psychonauts — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psychonauts-steam |
 | Psychopomp GOLD — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-psychopomp-gold-steam |
 | PUKEY GODDESS SHOT TRICK — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-pukey-goddess-shot-trick-steam |

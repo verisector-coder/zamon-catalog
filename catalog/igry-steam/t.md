@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — T
 
-Товаров на этой странице: 339. Данные фида на 2026-12-30.
+Товаров на этой странице: 345. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -118,6 +118,7 @@
 | The Guild 1 Remake: Europa 1410 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-guild-1-remake-europa-1410-steam |
 | The Gunk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-gunk-steam |
 | The Headliners — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-headliners-steam |
+| The Henry Stickmin Collection — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-henry-stickmin-collection-steam |
 | The House Always Wins — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-house-always-wins-steam |
 | The House of Da Vinci — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-house-of-da-vinci-steam |
 | THE HOUSE OF THE DEAD: Remake — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-house-of-the-dead-remake-steam |
@@ -127,6 +128,8 @@
 | The Inquisitor — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-inquisitor-steam |
 | The Invincible — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-invincible-steam |
 | The Isle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-isle-steam |
+| The Jackbox Party Pack 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-jackbox-party-pack-3-steam |
+| The Jackbox Party Pack 9 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-jackbox-party-pack-9-steam |
 | The Karters 2: Turbo Charged — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-karters-2-turbo-charged-steam |
 | The Killing Antidote — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-killing-antidote-steam |
 | The King is Watching — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-king-is-watching-steam |
@@ -212,6 +215,7 @@
 | The Witness — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-witness-steam |
 | The Wolf Among Us Remastered — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-wolf-among-us-remastered-steam |
 | The Wolf Among Us — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-the-wolf-among-us-steam |
+| theHunter: Call of the Wild — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-thehunter-call-of-the-wild-steam |
 | Theme Hospital™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-theme-hospital-steam |
 | TheoTown — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-theotown-steam |
 | They Are Billions — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-they-are-billions-steam |
@@ -277,6 +281,8 @@
 | Tomb Raider: Anniversary — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tomb-raider-anniversary-steam |
 | Tomb Raider: Legend — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tomb-raider-legend-steam |
 | Tomb Raider: Underworld — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tomb-raider-underworld-steam |
+| Tony Hawk's Pro Skater 1 + 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tony-hawk-s-pro-skater-1-2-steam |
+| Tony Hawk's Pro Skater 3 + 4 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-tony-hawk-s-pro-skater-3-4-steam |
 | TopSpin 2K25 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-topspin-2k25-steam |
 | Torchlight III — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-torchlight-iii-steam |
 | Torment: Tides of Numenera — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-torment-tides-of-numenera-steam |

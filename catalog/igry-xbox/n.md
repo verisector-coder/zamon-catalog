@@ -1,6 +1,6 @@
 # Игры для Xbox — N
 
-Товаров на этой странице: 13. Данные фида на 2026-12-30.
+Товаров на этой странице: 14. Данные фида на 2026-12-31.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -8,6 +8,7 @@
 |---|---|---|
 | Naruto Shippuden Ninja Storm 3 Full Burst — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-naruto-shippuden-ninja-storm-3-full-burst-xbox |
 | Naruto to Boruto: Shinobi Striker — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-naruto-to-boruto-shinobi-striker-xbox |
+| NBA 2K26 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-nba-2k26-xbox |
 | Necromunda: Hired Gun — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-necromunda-hired-gun-xbox |
 | Need for Speed Heat — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-need-for-speed-heat-xbox |
 | Need for Speed Rivals — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-need-for-speed-rivals-xbox |

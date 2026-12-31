@@ -1,6 +1,6 @@
 # Игры для Xbox — M
 
-Товаров на этой странице: 39. Данные фида на 2026-12-30.
+Товаров на этой странице: 40. Данные фида на 2026-12-31.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -21,9 +21,10 @@
 | Mass Effect — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-mass-effect-xbox |
 | Metal Gear Solid V: The Definitive Experience — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metal-gear-solid-v-the-definitive-experience-xbox |
 | Metal Gear Solid: Master Collection Vol.2 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metal-gear-solid-master-collection-vol-2-xbox |
+| Metro 2033 Redux — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metro-2033-redux-xbox |
 | Metro Exodus — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metro-exodus-xbox |
+| Metro Redux Bundle — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metro-redux-bundle-xbox |
 | Metro Saga Bundle — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metro-saga-bundle-xbox |
-| Metro: Last Light Redux — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-metro-last-light-redux-xbox |
 | Middle-earth: Shadow of Mordor - Game of The Year — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-middle-earth-shadow-of-mordor-game-of-the-year-xbox |
 | Middle-earth: Shadow of War — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-middle-earth-shadow-of-war-xbox |
 | Minecraft — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-minecraft-xbox |

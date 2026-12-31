@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — M
 
-Товаров на этой странице: 180. Данные фида на 2026-12-30.
+Товаров на этой странице: 181. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -168,6 +168,7 @@
 | Mount & Blade — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mount-blade-steam |
 | Mount & Blade: Warband — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mount-blade-warband-steam |
 | Mouthwashing — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mouthwashing-steam |
+| Moving Out 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-moving-out-2-steam |
 | Moving Out — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-moving-out-steam |
 | Moving Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-moving-simulator-steam |
 | Mr. Prepper — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-mr-prepper-steam |

@@ -2,7 +2,7 @@
 
 Цифровые игры для Xbox.
 
-Товаров в разделе: 504. Данные фида на 2026-12-30.
+Товаров в разделе: 506. Данные фида на 2026-12-31.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -12,9 +12,9 @@
 |---|---|---|
 | 0–9 | 3 | [igry-xbox/0-9.md](igry-xbox/0-9.md) |
 | A | 37 | [igry-xbox/a.md](igry-xbox/a.md) |
-| B | 33 | [igry-xbox/b.md](igry-xbox/b.md) |
+| B | 32 | [igry-xbox/b.md](igry-xbox/b.md) |
 | C | 46 | [igry-xbox/c.md](igry-xbox/c.md) |
-| D | 55 | [igry-xbox/d.md](igry-xbox/d.md) |
+| D | 56 | [igry-xbox/d.md](igry-xbox/d.md) |
 | E | 8 | [igry-xbox/e.md](igry-xbox/e.md) |
 | F | 27 | [igry-xbox/f.md](igry-xbox/f.md) |
 | G | 14 | [igry-xbox/g.md](igry-xbox/g.md) |
@@ -23,8 +23,8 @@
 | J | 6 | [igry-xbox/j.md](igry-xbox/j.md) |
 | K | 8 | [igry-xbox/k.md](igry-xbox/k.md) |
 | L | 17 | [igry-xbox/l.md](igry-xbox/l.md) |
-| M | 39 | [igry-xbox/m.md](igry-xbox/m.md) |
-| N | 13 | [igry-xbox/n.md](igry-xbox/n.md) |
+| M | 40 | [igry-xbox/m.md](igry-xbox/m.md) |
+| N | 14 | [igry-xbox/n.md](igry-xbox/n.md) |
 | O | 11 | [igry-xbox/o.md](igry-xbox/o.md) |
 | P | 14 | [igry-xbox/p.md](igry-xbox/p.md) |
 | Q | 1 | [igry-xbox/q.md](igry-xbox/q.md) |

@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — B
 
-Товаров на этой странице: 175. Данные фида на 2026-12-30.
+Товаров на этой странице: 176. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -138,6 +138,7 @@
 | BONELAB — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bonelab-steam |
 | Bonki D Bonk — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bonki-d-bonk-steam |
 | BOOK OF HOURS — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-book-of-hours-steam |
+| Booster Pack Heroes — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-booster-pack-heroes-steam |
 | Bopl Battle — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-bopl-battle-steam |
 | Borderlands 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-2-steam |
 | Borderlands 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-borderlands-3-steam |

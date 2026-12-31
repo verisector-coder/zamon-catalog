@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — R
 
-Товаров на этой странице: 129. Данные фида на 2026-12-30.
+Товаров на этой странице: 130. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -117,6 +117,7 @@
 | Roman Sands RE:Build — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-roman-sands-re-build-steam |
 | Roman Triumph: Survival City Builder — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-roman-triumph-survival-city-builder-steam |
 | Romancing SaGa 2: Revenge of the Seven — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-romancing-saga-2-revenge-of-the-seven-steam |
+| Romancing SaGa 3: Destinies United — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-romancing-saga-3-destinies-united-steam |
 | ROMEO IS A DEAD MAN — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-romeo-is-a-dead-man-steam |
 | Romestead — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-romestead-steam |
 | Root — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-root-steam |

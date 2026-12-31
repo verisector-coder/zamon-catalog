@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — E
 
-Товаров на этой странице: 76. Данные фида на 2026-12-30.
+Товаров на этой странице: 77. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -34,6 +34,7 @@
 | Electrician Simulator — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-electrician-simulator-steam |
 | Elin — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elin-steam |
 | Elite Dangerous — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elite-dangerous-steam |
+| Elta: Defy All Gods — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elta-defy-all-gods-steam |
 | Elven Huntress: Sunveil — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-elven-huntress-sunveil-steam |
 | Empire of the Ants — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-empire-of-the-ants-steam |
 | Empires of the Undergrowth — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-empires-of-the-undergrowth-steam |

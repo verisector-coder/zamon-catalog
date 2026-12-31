@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — G
 
-Товаров на этой странице: 107. Данные фида на 2026-12-30.
+Товаров на этой странице: 110. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -64,6 +64,7 @@
 | GONE Fishing — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gone-fishing-steam |
 | Gorogoa — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gorogoa-steam |
 | Gotham Knights — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gotham-knights-steam |
+| Gothic 1 Classic — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gothic-1-classic-steam |
 | Gothic 1 Remake — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gothic-1-remake-steam |
 | Gothic 3: Forsaken Gods Enhanced Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gothic-3-forsaken-gods-enhanced-edition-steam |
 | Gothic® 3 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gothic-3-steam |
@@ -71,6 +72,7 @@
 | Granblue Fantasy: Relink — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-granblue-fantasy-relink-steam |
 | Grand Theft Auto IV: The Complete Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grand-theft-auto-iv-the-complete-edition-steam |
 | Grand Theft Auto V Enhanced — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grand-theft-auto-v-enhanced-steam |
+| Grand Theft Auto: The Trilogy – The Definitive Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-grand-theft-auto-the-trilogy-the-definitive-edition-steam |
 | Granny Remake — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-granny-remake-steam |
 | Granny — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-granny-steam |
 | Granny: Chapter Two — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-granny-chapter-two-steam |
@@ -105,6 +107,7 @@
 | Guilty as Sock! — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-guilty-as-sock-steam |
 | GUILTY GEAR -STRIVE- — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-guilty-gear-strive-steam |
 | Gunbrella — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gunbrella-steam |
+| GUNDAM ROGUE ORBIT — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gundam-rogue-orbit-steam |
 | Gunfire Reborn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gunfire-reborn-steam |
 | Gungrave G.O.R.E — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gungrave-g-o-r-e-steam |
 | Gunman Contracts - Stand Alone — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-gunman-contracts-stand-alone-steam |

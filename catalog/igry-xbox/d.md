@@ -1,6 +1,6 @@
 # Игры для Xbox — D
 
-Товаров на этой странице: 55. Данные фида на 2026-12-30.
+Товаров на этой странице: 56. Данные фида на 2026-12-31.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -55,6 +55,7 @@
 | Dragon Age: Инквизиция - Игра Года — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dragon-age-inkvizitsiya-igra-goda-xbox |
 | Dragon Ball Fighterz — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dragon-ball-fighterz-xbox |
 | Dragon Ball Xenoverse — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dragon-ball-xenoverse-xbox |
+| Dragon's Dogma 2 — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dragon-s-dogma-2-xbox |
 | Dragons Dogma: Dark Arisen — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dragons-dogma-dark-arisen-xbox |
 | Dreamfall Chapters — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dreamfall-chapters-xbox |
 | Dying Light 2: Stay Human Reloaded — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-dying-light-2-stay-human-reloaded-xbox |

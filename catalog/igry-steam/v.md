@@ -1,6 +1,6 @@
 # Игры для ПК (Steam) — V
 
-Товаров на этой странице: 43. Данные фида на 2026-12-30.
+Товаров на этой странице: 45. Данные фида на 2026-12-31.
 
 [← Игры для ПК (Steam)](../igry-steam.md) · [README](../../README.md)
 
@@ -11,10 +11,12 @@
 | Valheim — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-valheim-steam |
 | Valiant Hearts: Coming Home — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-valiant-hearts-coming-home-steam |
 | Valiant Hearts: The Great War™ / Soldats Inconnus : Mémoires de la Grande Guerre™ — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-valiant-hearts-the-great-war-soldats-inconnus-m-moires-de-la-grande-gu-steam |
+| Valkyria Chronicles 4 Complete Edition — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-valkyria-chronicles-4-complete-edition-steam |
 | Valor Mortis — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-valor-mortis-steam |
 | Valorborn — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-valorborn-steam |
 | Vampire Crawlers: The Turbo Wildcard from Vampire Survivors — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-crawlers-the-turbo-wildcard-from-vampire-survivors-steam |
 | Vampire Survivors — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-survivors-steam |
+| Vampire: The Masquerade - Bloodlines 2 — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-the-masquerade-bloodlines-2-steam |
 | Vampire: The Masquerade - Bloodlines — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-the-masquerade-bloodlines-steam |
 | Vampire: The Masquerade - Redemption — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-the-masquerade-redemption-steam |
 | Vampire: The Masquerade – Swansong — ПК, Steam, цифровая версия | ПК, Steam | https://zamon.app/kupit-vampire-the-masquerade-swansong-steam |
