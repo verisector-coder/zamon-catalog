@@ -43,7 +43,7 @@
 | Claude Pro, Max и Ultra | Готовый аккаунт с подпиской на месяц: Pro с верификацией, Max 5x и Ultra. Это отдельный новый аккаунт, на ваш профиль подписка не переносится. | https://zamon.app/podpiska-claude |
 | Grand Theft Auto VI (GTA 6) | Издания для PS5 и Xbox и способы получения на одной странице. | https://zamon.app/igra-grand-theft-auto-vi |
 | Предзаказы игр | Игры для PlayStation, Steam и Xbox, которые ещё не вышли, с датами выхода. | https://zamon.app/predzakazy |
-| Новинки игр | Игры для PlayStation, Steam и Xbox, вышедшие за последние два месяца. | https://zamon.app/novinki |
+| Новинки игр | Игры для PlayStation и Steam, вышедшие за последние два месяца, и свежие релизы Xbox. | https://zamon.app/novinki |
 
 ## Как проходит покупка
 
