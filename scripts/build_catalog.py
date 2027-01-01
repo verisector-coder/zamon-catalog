@@ -138,9 +138,12 @@ FACTS = [
     ("time", "Коды выдаются обычно за минуты, подписки и игры PlayStation — менеджером в часы работы 08:00–24:00 МСК.",
      "contact.html",
      "коды — обычно за минуты, подписки и игры PlayStation — менеджером в часы работы 08:00–24:00 МСК"),
-    ("time", "Пополнение игровых аккаунтов по UID (Genshin Impact, Honkai: Star Rail) обычно занимает 5–60 минут в часы работы менеджера.",
+    ("time", "Игры, ключи, аккаунты и подписки, которые оформляет менеджер, — обычно до 60 минут в рабочее время, ежедневно 08:00–24:00 по Москве; ночные заказы — утром, самое позднее — за 24 часа.",
      "llms.txt",
-     "Usually 5–60 minutes during manager hours, 08:00–24:00 Moscow time."),
+     "Игры, ключи, аккаунты и подписки, которые оформляет менеджер, — обычно до 60 минут в рабочее время, ежедневно 08:00–24:00 по Москве; ночные заказы — утром, самое позднее — за 24 часа"),
+    ("time", "Пополнение игровых аккаунтов по UID (Genshin Impact, Honkai: Star Rail) — обычно до 60 минут.",
+     "llms.txt",
+     "пополнение через официальный магазин игры, обычно до 60 минут"),
     ("time", "Срок выдачи выбранного товара указан в его карточке.",
      "oplata.html",
      "Срок выдачи выбранного товара смотрите в его карточке."),
@@ -186,6 +189,7 @@ SITE_PAGES = [
     ("Возврат", "vozvrat"),
     ("Публичная оферта", "oferta"),
     ("О магазине", "about"),
+    ("Отзывы покупателей", "otzyvy"),
 ]
 
 # Разборы страниц подписок: короткий текст со страницы сервиса на сайте (что это и чем различаются тарифы).
@@ -194,6 +198,11 @@ SITE_PAGES = [
 GUIDES_FILE = "subscription_guides.json"
 GUIDES_SLUG = "razbory-podpisok"
 GUIDES_TITLE = "Разборы подписок: чем различаются тарифы"
+
+# Товары, которых нет в товарном фиде (он собран из страниц игр, подписок и карт): пополнения по логину, игровые
+# подписки, аккаунты. Список написан вручную по страницам сайта, без цен; порядок строк — как в файле.
+EXTRA_FILE = "extra_pages.json"
+EXTRA_TITLE = "Пополнения, игровые подписки и аккаунты"
 
 GROUP_TITLES = [
     ("who", "Кто такие ZAMON и что продают"),
@@ -407,9 +416,9 @@ def build_sections(out, feed_date, categories, items):
     return toc
 
 
-def load_guides(out):
-    """Читает data/subscription_guides.json — список {"page", "name", "summary"}. Нет файла — пустой список."""
-    path = os.path.join(out, "data", GUIDES_FILE)
+def load_guides(out, name=GUIDES_FILE):
+    """Читает data/<name> — список {"page", "name", "summary"}. Нет файла — пустой список."""
+    path = os.path.join(out, "data", name)
     if not os.path.isfile(path):
         return []
     with open(path, encoding="utf-8") as fh:
@@ -462,7 +471,7 @@ def build_data(out, items):
     write_text(os.path.join(out, "data", "catalog.csv"), buf.getvalue())
 
 
-def build_readme(out, feed_date, categories, toc, guides_count=0):
+def build_readme(out, feed_date, categories, toc, guides_count=0, extra_pages=()):
     date_short = feed_date[:10]
     groups = {}
     for key, text, _file, _quote in FACTS:
@@ -480,6 +489,16 @@ def build_readme(out, feed_date, categories, toc, guides_count=0):
     for text, _file, _quote in extra[1:]:
         L.append("- %s" % text)
     L.append("")
+
+    if extra_pages:
+        L.append("## %s\n" % EXTRA_TITLE)
+        L.append("Этих товаров нет в таблицах каталога ниже: он собран из товарного фида, а они в фид не входят. "
+                 "Актуальные цена и наличие указаны на странице.\n")
+        L.append("| Что | Коротко | Страница на сайте |")
+        L.append("|---|---|---|")
+        for row in extra_pages:
+            L.append("| %s | %s | %s%s |" % (md_escape(row["name"]), md_escape(row["summary"]), SITE_URL, row["page"]))
+        L.append("")
 
     L.append("## %s\n" % dict(GROUP_TITLES)["steps"])
     for i, t in enumerate(groups.get("steps", []), 1):
@@ -538,9 +557,9 @@ def build_readme(out, feed_date, categories, toc, guides_count=0):
     L.append("```")
     L.append("python3 scripts/build_catalog.py путь/к/yandex-feed.xml")
     L.append("```\n")
-    L.append("Вместо пути можно указать адрес фида. Результат зависит только от фида и файла "
-             "`data/subscription_guides.json` (короткие разборы подписок): одинаковые входные данные дают "
-             "одинаковые файлы.\n")
+    L.append("Вместо пути можно указать адрес фида. Результат зависит только от фида и файлов "
+             "`data/subscription_guides.json` (короткие разборы подписок) и `data/extra_pages.json` (товары, которых "
+             "нет в фиде): одинаковые входные данные дают одинаковые файлы.\n")
     write_text(os.path.join(out, "README.md"), "\n".join(L).rstrip("\n") + "\n")
 
 
@@ -565,7 +584,7 @@ def main(argv=None):
     toc = build_sections(out, feed_date, categories, items)
     build_data(out, items)
     guides_count = build_guides(out, feed_date, items, load_guides(out))
-    build_readme(out, feed_date, categories, toc, guides_count)
+    build_readme(out, feed_date, categories, toc, guides_count, load_guides(out, EXTRA_FILE))
     print("Собрано товаров: %d; разделов: %d; папка: %s" % (len(items), len(toc), out))
     return 0
 

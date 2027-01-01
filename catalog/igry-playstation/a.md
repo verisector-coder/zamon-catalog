@@ -1,6 +1,6 @@
 # Игры для PlayStation — A
 
-Товаров на этой странице: 71. Данные фида на 2026-12-31.
+Товаров на этой странице: 77. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -12,6 +12,8 @@
 | A Way Out — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-a-way-out-ps4-ps5 |
 | A.I.L.A — PS5, цифровая версия | PS5 | https://zamon.app/kupit-a-i-l-a-ps5 |
 | Abiotic Factor — PS5, цифровая версия | PS5 | https://zamon.app/kupit-abiotic-factor-ps5 |
+| Absolum — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-absolum-ps4-ps5 |
+| Abyssus — PS5, цифровая версия | PS5 | https://zamon.app/kupit-abyssus-ps5 |
 | Ace Attorney Investigations Collection — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ace-attorney-investigations-collection-ps4-ps5 |
 | ACE COMBAT 7: SKIES UNKNOWN — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ace-combat-7-skies-unknown-ps4-ps5 |
 | ACE COMBAT 8: WINGS OF THEVE — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ace-combat-8-wings-of-theve-ps5 |
@@ -41,12 +43,15 @@
 | Ancestors: The Humankind Odyssey — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ancestors-the-humankind-odyssey-ps4-ps5 |
 | Ancient Farm — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ancient-farm-ps5 |
 | Animal Shelter 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-animal-shelter-2-ps5 |
+| Animal Shelter — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-animal-shelter-ps4-ps5 |
 | Anno 117: Pax Romana — PS5, цифровая версия | PS5 | https://zamon.app/kupit-anno-117-pax-romana-ps5 |
 | Anno 1800 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-anno-1800-ps5 |
 | Anvil Saga — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-anvil-saga-ps4-ps5 |
 | AO Tennis 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ao-tennis-2-ps4-ps5 |
+| Apollo Justice: Ace Attorney Trilogy — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-apollo-justice-ace-attorney-trilogy-ps4-ps5 |
 | ARC Raiders — PS5, цифровая версия | PS5 | https://zamon.app/kupit-arc-raiders-ps5 |
 | Arcade Archives 2 XEVIOUS 3D/G — PS5, цифровая версия | PS5 | https://zamon.app/kupit-arcade-archives-2-xevious-3d-g-ps5 |
+| Arizona Sunshine — PS5, цифровая версия | PS5 | https://zamon.app/kupit-arizona-sunshine-ps5 |
 | ARK: Survival Ascended — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ark-survival-ascended-ps5 |
 | ARK: Survival Evolved — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ark-survival-evolved-ps4-ps5 |
 | Arma Reforger — PS5, цифровая версия | PS5 | https://zamon.app/kupit-arma-reforger-ps5 |
@@ -74,6 +79,7 @@
 | ASTRO BOT — PS5, цифровая версия | PS5 | https://zamon.app/kupit-astro-bot-ps5 |
 | Atomfall — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-atomfall-ps4-ps5 |
 | Atomic Heart — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-atomic-heart-ps5 |
+| Attack on Titan 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-attack-on-titan-3-ps5 |
 | Avatar Legends: The Fighting Game — PS5, цифровая версия | PS5 | https://zamon.app/kupit-avatar-legends-the-fighting-game-ps5 |
 | Avatar: Frontiers of Pandora — PS5, цифровая версия | PS5 | https://zamon.app/kupit-avatar-frontiers-of-pandora-ps5 |
 | Avowed — PS5, цифровая версия | PS5 | https://zamon.app/kupit-avowed-ps5 |

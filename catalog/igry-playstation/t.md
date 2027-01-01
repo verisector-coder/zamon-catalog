@@ -1,6 +1,6 @@
 # Игры для PlayStation — T
 
-Товаров на этой странице: 97. Данные фида на 2026-12-31.
+Товаров на этой странице: 108. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -29,6 +29,7 @@
 | The Crew Motorfest — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-crew-motorfest-ps4-ps5 |
 | The Dark Pictures Anthology: The Devil in Me — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-dark-pictures-anthology-the-devil-in-me-ps4-ps5 |
 | The Dark Pictures: Man of Medan — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-dark-pictures-man-of-medan-ps4-ps5 |
+| The Disney Afternoon Collection — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-disney-afternoon-collection-ps4-ps5 |
 | The Dwarves — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-dwarves-ps4-ps5 |
 | The Elder Scrolls IV: Oblivion Remastered — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-elder-scrolls-iv-oblivion-remastered-ps5 |
 | The Elder Scrolls Online — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-elder-scrolls-online-ps4-ps5 |
@@ -60,9 +61,13 @@
 | The Raven Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-raven-remastered-ps4-ps5 |
 | The Relic: First Guardian — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-relic-first-guardian-ps5 |
 | The Riftbreaker — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-riftbreaker-ps5 |
+| The Rogue Prince of Persia — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-rogue-prince-of-persia-ps5 |
+| The Settlers: New Allies — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-settlers-new-allies-ps4-ps5 |
 | The Sinking City 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-sinking-city-2-ps5 |
 | The Sinking City Remastered — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-sinking-city-remastered-ps5 |
+| The Slormancer — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-slormancer-ps5 |
 | The Surge — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-surge-ps4-ps5 |
+| The Survivalists — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-survivalists-ps4-ps5 |
 | The Texas Chain Saw Massacre — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-texas-chain-saw-massacre-ps4-ps5 |
 | The Vig — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-vig-ps5 |
 | The Walking Dead: Streets of Survival — PS5, цифровая версия | PS5 | https://zamon.app/kupit-the-walking-dead-streets-of-survival-ps5 |
@@ -71,6 +76,7 @@
 | The Wolf Among Us — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-the-wolf-among-us-ps4-ps5 |
 | Thief Simulator — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-thief-simulator-ps4-ps5 |
 | Thief — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-thief-ps4-ps5 |
+| This Is the Police 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-this-is-the-police-2-ps4-ps5 |
 | This is the Police — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-this-is-the-police-ps4-ps5 |
 | Thymesia — PS5, цифровая версия | PS5 | https://zamon.app/kupit-thymesia-ps5 |
 | Tides of Tomorrow — PS5, цифровая версия | PS5 | https://zamon.app/kupit-tides-of-tomorrow-ps5 |
@@ -99,7 +105,12 @@
 | Train Sim World 7 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-train-sim-world-7-ps5 |
 | Transport Fever 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-transport-fever-3-ps5 |
 | Trepang2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-trepang2-ps5 |
+| Trials Fusion — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-trials-fusion-ps4-ps5 |
+| Trials Rising — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-trials-rising-ps4-ps5 |
 | Tricky Towers — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-tricky-towers-ps4-ps5 |
 | Trine 4: The Nightmare Prince — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-trine-4-the-nightmare-prince-ps4-ps5 |
 | Trine 5: A Clockwork Conspiracy — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-trine-5-a-clockwork-conspiracy-ps4-ps5 |
+| Tropico 7 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-tropico-7-ps5 |
 | Truck Driver - Gold Edition — PS5, цифровая версия | PS5 | https://zamon.app/kupit-truck-driver-gold-edition-ps5 |
+| TT Isle of Man: Ride on the Edge 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-tt-isle-of-man-ride-on-the-edge-2-ps4-ps5 |
+| Two Point Hospital: Full Health Collection — PS5, цифровая версия | PS5 | https://zamon.app/kupit-two-point-hospital-full-health-collection-ps5 |

@@ -1,6 +1,6 @@
 # Игры для PlayStation — I
 
-Товаров на этой странице: 11. Данные фида на 2026-12-31.
+Товаров на этой странице: 14. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -13,7 +13,10 @@
 | inFAMOUS: Второй сын — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-infamous-second-son-ps5 |
 | Infection Free Zone — PS5, цифровая версия | PS5 | https://zamon.app/kupit-infection-free-zone-ps5 |
 | Injustice 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-injustice-2-ps4-ps5 |
+| Injustice 3 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-injustice-3-ps5 |
 | Inside — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-inside-ps4-ps5 |
 | Insurgency: Sandstorm — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-insurgency-sandstorm-ps4-ps5 |
+| Into the Dead: Our Darkest Days — PS5, цифровая версия | PS5 | https://zamon.app/kupit-into-the-dead-our-darkest-days-ps5 |
 | Invincible VS — PS5, цифровая версия | PS5 | https://zamon.app/kupit-invincible-vs-ps5 |
+| Ion Fury — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ion-fury-ps4-ps5 |
 | It Takes Two — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-it-takes-two-ps4-ps5 |

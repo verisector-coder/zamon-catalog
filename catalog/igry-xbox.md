@@ -2,7 +2,7 @@
 
 Цифровые игры для Xbox.
 
-Товаров в разделе: 506. Данные фида на 2026-12-31.
+Товаров в разделе: 504. Данные фида на 2027-01-01.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -11,13 +11,13 @@
 | Буква | Товаров | Страница каталога |
 |---|---|---|
 | 0–9 | 3 | [igry-xbox/0-9.md](igry-xbox/0-9.md) |
-| A | 37 | [igry-xbox/a.md](igry-xbox/a.md) |
+| A | 36 | [igry-xbox/a.md](igry-xbox/a.md) |
 | B | 32 | [igry-xbox/b.md](igry-xbox/b.md) |
 | C | 46 | [igry-xbox/c.md](igry-xbox/c.md) |
 | D | 56 | [igry-xbox/d.md](igry-xbox/d.md) |
 | E | 8 | [igry-xbox/e.md](igry-xbox/e.md) |
 | F | 27 | [igry-xbox/f.md](igry-xbox/f.md) |
-| G | 14 | [igry-xbox/g.md](igry-xbox/g.md) |
+| G | 13 | [igry-xbox/g.md](igry-xbox/g.md) |
 | H | 12 | [igry-xbox/h.md](igry-xbox/h.md) |
 | I | 6 | [igry-xbox/i.md](igry-xbox/i.md) |
 | J | 6 | [igry-xbox/j.md](igry-xbox/j.md) |

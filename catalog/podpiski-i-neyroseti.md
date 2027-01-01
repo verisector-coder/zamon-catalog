@@ -2,7 +2,7 @@
 
 Подписки на сервисы и нейросети.
 
-Товаров в разделе: 152. Данные фида на 2026-12-31.
+Товаров в разделе: 152. Данные фида на 2027-01-01.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -49,11 +49,11 @@
 | Fotor — подписка | подписка | https://zamon.app/podpiska-fotor |
 | Framer — подписка | подписка | https://zamon.app/podpiska-framer |
 | Gamma — подписка | подписка | https://zamon.app/podpiska-gamma |
+| Gemini — подписка | подписка | https://zamon.app/podpiska-googlegemini |
 | Genmo — подписка | подписка | https://zamon.app/podpiska-genmo |
 | Genshin Impact — донат по UID | донат по UID | https://zamon.app/podpiska-genshin |
 | Genspark — подписка | подписка | https://zamon.app/podpiska-genspark |
 | GitHub Copilot — подписка | подписка | https://zamon.app/podpiska-githubcopilot |
-| Google AI Pro — подписка | подписка | https://zamon.app/podpiska-googlegemini |
 | Google AI Ultra — подписка | подписка | https://zamon.app/podpiska-googleultra |
 | Google Colab — подписка | подписка | https://zamon.app/podpiska-colab |
 | Grammarly — подписка | подписка | https://zamon.app/podpiska-grammarly |

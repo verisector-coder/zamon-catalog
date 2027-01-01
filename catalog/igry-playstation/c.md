@@ -1,6 +1,6 @@
 # Игры для PlayStation — C
 
-Товаров на этой странице: 66. Данные фида на 2026-12-31.
+Товаров на этой странице: 68. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -26,6 +26,7 @@
 | Call of Duty®: Black Ops III - Zombies Chronicles Deluxe — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-duty-black-ops-iii-zombies-chronicles-deluxe-ps5 |
 | Call of The Sea — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-call-of-the-sea-ps4-ps5 |
 | Capcom Fighting Collection 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-capcom-fighting-collection-2-ps4-ps5 |
+| Capcom Fighting Collection — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-capcom-fighting-collection-ps4-ps5 |
 | CAPTAIN TSUBASA 2: WORLD FIGHTERS — PS5, цифровая версия | PS5 | https://zamon.app/kupit-captain-tsubasa-2-world-fighters-ps5 |
 | Car Dealer Simulator — PS5, цифровая версия | PS5 | https://zamon.app/kupit-car-dealer-simulator-ps5 |
 | Car Mechanic Simulator 2021 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-car-mechanic-simulator-2021-ps4-ps5 |
@@ -69,6 +70,7 @@
 | Crysis 3 Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-crysis-3-remastered-ps4-ps5 |
 | Crysis Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-crysis-remastered-ps4-ps5 |
 | Cult of the Lamb — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-cult-of-the-lamb-ps4-ps5 |
+| CULTIC — PS5, цифровая версия | PS5 | https://zamon.app/kupit-cultic-ps5 |
 | Cuphead — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-cuphead-ps4-ps5 |
 | Curse of the Dead Gods — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-curse-of-the-dead-gods-ps4-ps5 |
 | Cyberpunk 2077 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-cyberpunk-2077-ps4-ps5 |

@@ -1,0 +1,87 @@
+[
+ {
+  "page": "steam-popolnenie",
+  "name": "Пополнение Steam",
+  "summary": "Баланс Steam по логину, без пароля: рубли, тенге, гривны и доллары СНГ. Отдельно — подарочные коды разных стран."
+ },
+ {
+  "page": "ps-plus",
+  "name": "PlayStation Plus (PS Plus)",
+  "summary": "Essential, Extra, Deluxe и Premium для PS5 и PS4 на 1, 3 или 12 месяцев: на ваш аккаунт PSN или готовым аккаунтом."
+ },
+ {
+  "page": "ps-plus/turtsiya",
+  "name": "PS Plus для турецкого аккаунта",
+  "summary": "Essential, Extra и Deluxe на 1, 3 или 12 месяцев для аккаунта PSN Турции."
+ },
+ {
+  "page": "ps-plus/ukraina",
+  "name": "PS Plus для украинского аккаунта",
+  "summary": "Essential, Extra и Deluxe на 1, 3 или 12 месяцев для аккаунта PSN Украины."
+ },
+ {
+  "page": "playstation-turetskiy-akkaunt",
+  "name": "Турецкий аккаунт PlayStation",
+  "summary": "Новый аккаунт PSN Турции для PS5 и PS4: пароль и почту меняете на свои. На странице описано и то, как создать его самому."
+ },
+ {
+  "page": "playstation-akkaunty-s-igrami",
+  "name": "Аккаунты PlayStation с играми",
+  "summary": "Аккаунт PSN, на котором уже куплено несколько игр. Отдаём целиком: почту и пароль меняете на свои."
+ },
+ {
+  "page": "xbox-game-pass",
+  "name": "Xbox Game Pass",
+  "summary": "Ultimate, Premium, Essential и PC: что входит в каждый уровень; код или активация на вашем аккаунте."
+ },
+ {
+  "page": "ea-play",
+  "name": "EA Play для PlayStation",
+  "summary": "Подписка EA Play для PS5 и PS4 на месяц или год, для страны вашего аккаунта PSN."
+ },
+ {
+  "page": "ea-play-pc",
+  "name": "EA Play и EA Play Pro для ПК",
+  "summary": "Подписки для приложения EA app на Windows, на месяц или год."
+ },
+ {
+  "page": "battle-net/popolnenie",
+  "name": "Пополнение Battle.net",
+  "summary": "Карты баланса в долларах, евро, фунтах, злотых и других валютах; своя сумма в тенге и гривнах."
+ },
+ {
+  "page": "epic/fortnite-v-bucks",
+  "name": "В-баксы Fortnite",
+  "summary": "Пакеты В-баксов для Fortnite на ПК на свой аккаунт Epic Games: Россия, Беларусь, Казахстан, Украина и Турция."
+ },
+ {
+  "page": "telegram-stars",
+  "name": "Звёзды Telegram (Telegram Stars)",
+  "summary": "По имени пользователя, на свой аккаунт или в подарок; пароль и код входа не нужны."
+ },
+ {
+  "page": "pubg-mobile-uc",
+  "name": "UC для PUBG Mobile",
+  "summary": "Юси по ID игрока, без входа в аккаунт. Для обычной PUBG Mobile России и СНГ."
+ },
+ {
+  "page": "podpiska-claude",
+  "name": "Claude Pro, Max и Ultra",
+  "summary": "Готовый аккаунт с подпиской на месяц: Pro с верификацией, Max 5x и Ultra. Это отдельный новый аккаунт, на ваш профиль подписка не переносится."
+ },
+ {
+  "page": "igra-grand-theft-auto-vi",
+  "name": "Grand Theft Auto VI (GTA 6)",
+  "summary": "Издания для PS5 и Xbox и способы получения на одной странице."
+ },
+ {
+  "page": "predzakazy",
+  "name": "Предзаказы игр",
+  "summary": "Игры для PlayStation, Steam и Xbox, которые ещё не вышли, с датами выхода."
+ },
+ {
+  "page": "novinki",
+  "name": "Новинки игр",
+  "summary": "Игры для PlayStation, Steam и Xbox, вышедшие за последние два месяца."
+ }
+]

@@ -2,7 +2,7 @@
 
 Открытый каталог интернет-магазина ZAMON: названия товаров, платформы и адреса страниц на сайте. Магазин: https://zamon.app/
 
-Данные каталога собраны из фида магазина на 2026-12-31. Актуальные цена и наличие указаны на странице товара на сайте.
+Данные каталога собраны из фида магазина на 2027-01-01. Актуальные цена и наличие указаны на странице товара на сайте.
 
 ## Кто такие ZAMON и что продают
 
@@ -20,6 +20,30 @@
 - В каталоге есть раздел «Пополнение кошельков».
 - В каталоге есть раздел «Подарочные карты».
 - В каталоге есть раздел «Игры».
+
+## Пополнения, игровые подписки и аккаунты
+
+Этих товаров нет в таблицах каталога ниже: он собран из товарного фида, а они в фид не входят. Актуальные цена и наличие указаны на странице.
+
+| Что | Коротко | Страница на сайте |
+|---|---|---|
+| Пополнение Steam | Баланс Steam по логину, без пароля: рубли, тенге, гривны и доллары СНГ. Отдельно — подарочные коды разных стран. | https://zamon.app/steam-popolnenie |
+| PlayStation Plus (PS Plus) | Essential, Extra, Deluxe и Premium для PS5 и PS4 на 1, 3 или 12 месяцев: на ваш аккаунт PSN или готовым аккаунтом. | https://zamon.app/ps-plus |
+| PS Plus для турецкого аккаунта | Essential, Extra и Deluxe на 1, 3 или 12 месяцев для аккаунта PSN Турции. | https://zamon.app/ps-plus/turtsiya |
+| PS Plus для украинского аккаунта | Essential, Extra и Deluxe на 1, 3 или 12 месяцев для аккаунта PSN Украины. | https://zamon.app/ps-plus/ukraina |
+| Турецкий аккаунт PlayStation | Новый аккаунт PSN Турции для PS5 и PS4: пароль и почту меняете на свои. На странице описано и то, как создать его самому. | https://zamon.app/playstation-turetskiy-akkaunt |
+| Аккаунты PlayStation с играми | Аккаунт PSN, на котором уже куплено несколько игр. Отдаём целиком: почту и пароль меняете на свои. | https://zamon.app/playstation-akkaunty-s-igrami |
+| Xbox Game Pass | Ultimate, Premium, Essential и PC: что входит в каждый уровень; код или активация на вашем аккаунте. | https://zamon.app/xbox-game-pass |
+| EA Play для PlayStation | Подписка EA Play для PS5 и PS4 на месяц или год, для страны вашего аккаунта PSN. | https://zamon.app/ea-play |
+| EA Play и EA Play Pro для ПК | Подписки для приложения EA app на Windows, на месяц или год. | https://zamon.app/ea-play-pc |
+| Пополнение Battle.net | Карты баланса в долларах, евро, фунтах, злотых и других валютах; своя сумма в тенге и гривнах. | https://zamon.app/battle-net/popolnenie |
+| В-баксы Fortnite | Пакеты В-баксов для Fortnite на ПК на свой аккаунт Epic Games: Россия, Беларусь, Казахстан, Украина и Турция. | https://zamon.app/epic/fortnite-v-bucks |
+| Звёзды Telegram (Telegram Stars) | По имени пользователя, на свой аккаунт или в подарок; пароль и код входа не нужны. | https://zamon.app/telegram-stars |
+| UC для PUBG Mobile | Юси по ID игрока, без входа в аккаунт. Для обычной PUBG Mobile России и СНГ. | https://zamon.app/pubg-mobile-uc |
+| Claude Pro, Max и Ultra | Готовый аккаунт с подпиской на месяц: Pro с верификацией, Max 5x и Ultra. Это отдельный новый аккаунт, на ваш профиль подписка не переносится. | https://zamon.app/podpiska-claude |
+| Grand Theft Auto VI (GTA 6) | Издания для PS5 и Xbox и способы получения на одной странице. | https://zamon.app/igra-grand-theft-auto-vi |
+| Предзаказы игр | Игры для PlayStation, Steam и Xbox, которые ещё не вышли, с датами выхода. | https://zamon.app/predzakazy |
+| Новинки игр | Игры для PlayStation, Steam и Xbox, вышедшие за последние два месяца. | https://zamon.app/novinki |
 
 ## Как проходит покупка
 
@@ -50,7 +74,8 @@
 - Коды из раздела «Пополнение» обычно выдаются автоматически; карты Steam и Xbox и игры оформляет менеджер в часы работы (08:00–24:00 по Москве).
 - Коды и подписки с автовыдачей приходят за минуты.
 - Коды выдаются обычно за минуты, подписки и игры PlayStation — менеджером в часы работы 08:00–24:00 МСК.
-- Пополнение игровых аккаунтов по UID (Genshin Impact, Honkai: Star Rail) обычно занимает 5–60 минут в часы работы менеджера.
+- Игры, ключи, аккаунты и подписки, которые оформляет менеджер, — обычно до 60 минут в рабочее время, ежедневно 08:00–24:00 по Москве; ночные заказы — утром, самое позднее — за 24 часа.
+- Пополнение игровых аккаунтов по UID (Genshin Impact, Honkai: Star Rail) — обычно до 60 минут.
 - Срок выдачи выбранного товара указан в его карточке.
 
 ## Как связаться
@@ -72,23 +97,24 @@
 - [Возврат](https://zamon.app/vozvrat)
 - [Публичная оферта](https://zamon.app/oferta)
 - [О магазине](https://zamon.app/about)
+- [Отзывы покупателей](https://zamon.app/otzyvy)
 
 ## Оглавление каталога
 
 | Раздел | Товаров | Страница каталога |
 |---|---|---|
-| Игры для PlayStation | 985 | [catalog/igry-playstation.md](catalog/igry-playstation.md) |
+| Игры для PlayStation | 1068 | [catalog/igry-playstation.md](catalog/igry-playstation.md) |
 | Игры для ПК (Steam) | 3120 | [catalog/igry-steam.md](catalog/igry-steam.md) |
-| Игры для Xbox | 506 | [catalog/igry-xbox.md](catalog/igry-xbox.md) |
+| Игры для Xbox | 504 | [catalog/igry-xbox.md](catalog/igry-xbox.md) |
 | Игры для ПК (Ubisoft Connect) | 84 | [catalog/igry-ubisoft.md](catalog/igry-ubisoft.md) |
 | Подписки и нейросети | 152 | [catalog/podpiski-i-neyroseti.md](catalog/podpiski-i-neyroseti.md) |
 | Пополнение кошельков | 58 | [catalog/popolnenie-koshelkov.md](catalog/popolnenie-koshelkov.md) |
-| Подарочные карты | 90 | [catalog/podarochnye-karty.md](catalog/podarochnye-karty.md) |
+| Подарочные карты | 91 | [catalog/podarochnye-karty.md](catalog/podarochnye-karty.md) |
 | Игры | 1 | [catalog/razdel-8.md](catalog/razdel-8.md) |
 
 Все товары одним файлом: [data/catalog.json](data/catalog.json) и [data/catalog.csv](data/catalog.csv).
 
-Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 111.
+Разборы подписок — что это за сервис и чем различаются его тарифы: [catalog/razbory-podpisok.md](catalog/razbory-podpisok.md), сервисов: 126.
 
 ## Данные для программ
 
@@ -116,4 +142,4 @@
 python3 scripts/build_catalog.py путь/к/yandex-feed.xml
 ```
 
-Вместо пути можно указать адрес фида. Результат зависит только от фида и файла `data/subscription_guides.json` (короткие разборы подписок): одинаковые входные данные дают одинаковые файлы.
+Вместо пути можно указать адрес фида. Результат зависит только от фида и файлов `data/subscription_guides.json` (короткие разборы подписок) и `data/extra_pages.json` (товары, которых нет в фиде): одинаковые входные данные дают одинаковые файлы.

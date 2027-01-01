@@ -1,6 +1,6 @@
 # Игры для PlayStation — B
 
-Товаров на этой странице: 51. Данные фида на 2026-12-31.
+Товаров на этой странице: 53. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -23,6 +23,7 @@
 | Bayonetta — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bayonetta-ps4-ps5 |
 | BeamNG.drive — PS5, цифровая версия | PS5 | https://zamon.app/kupit-beamng-drive-ps5 |
 | Beast of Reincarnation — PS5, цифровая версия | PS5 | https://zamon.app/kupit-beast-of-reincarnation-ps5 |
+| Beholder: Conductor — PS5, цифровая версия | PS5 | https://zamon.app/kupit-beholder-conductor-ps5 |
 | Berry Bury Berry — PS5, цифровая версия | PS5 | https://zamon.app/kupit-berry-bury-berry-ps5 |
 | Berserk and the Band of the Hawk — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-berserk-and-the-band-of-the-hawk-ps4-ps5 |
 | Beyond a Steel Sky — PS5, цифровая версия | PS5 | https://zamon.app/kupit-beyond-a-steel-sky-ps5 |
@@ -52,6 +53,7 @@
 | Brotato — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-brotato-ps4-ps5 |
 | Brothers: a Tale of Two Sons Remake — PS5, цифровая версия | PS5 | https://zamon.app/kupit-brothers-a-tale-of-two-sons-remake-ps5 |
 | Brothers: A Tale of Two Sons — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-brothers-a-tale-of-two-sons-ps4-ps5 |
+| Builder Simulator — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-builder-simulator-ps4-ps5 |
 | Bulletstorm: Full Clip Edition — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bulletstorm-full-clip-edition-ps4-ps5 |
 | Bully (Canis Canem Edit) — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-bully-canis-canem-edit-ps5 |
 | Burnout Paradise Remastered — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-burnout-paradise-remastered-ps4-ps5 |

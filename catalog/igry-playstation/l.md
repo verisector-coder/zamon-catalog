@@ -1,6 +1,6 @@
 # Игры для PlayStation — L
 
-Товаров на этой странице: 32. Данные фида на 2026-12-31.
+Товаров на этой странице: 34. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -19,6 +19,7 @@
 | LEGO Marvel's Avengers — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lego-marvel-s-avengers-ps4-ps5 |
 | LEGO Party! — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lego-party-ps4-ps5 |
 | LEGO Star Wars: The Skywalker Saga — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lego-star-wars-the-skywalker-saga-ps4-ps5 |
+| LEGO Voyagers — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lego-voyagers-ps4-ps5 |
 | LEGO® Bricktales — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lego-bricktales-ps4-ps5 |
 | Lies of P — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lies-of-p-ps4-ps5 |
 | Life is Strange: Double Exposure — PS5, цифровая версия | PS5 | https://zamon.app/kupit-life-is-strange-double-exposure-ps5 |
@@ -34,6 +35,7 @@
 | Little Nightmares III — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-little-nightmares-iii-ps4-ps5 |
 | Look Outside — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-look-outside-ps4-ps5 |
 | Lords of the Fallen (2014) — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-lords-of-the-fallen-2014-ps4-ps5 |
+| Lords of the Fallen II — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lords-of-the-fallen-ii-ps5 |
 | Lords of the Fallen — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lords-of-the-fallen-ps4-ps5 |
 | Lost in Random: The Eternal Die — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lost-in-random-the-eternal-die-ps5 |
 | Lost Records: Bloom & Rage — PS5, цифровая версия | PS5 | https://zamon.app/kupit-lost-records-bloom-rage-ps5 |

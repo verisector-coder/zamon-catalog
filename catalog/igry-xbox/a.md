@@ -1,13 +1,12 @@
 # Игры для Xbox — A
 
-Товаров на этой странице: 37. Данные фида на 2026-12-31.
+Товаров на этой странице: 36. Данные фида на 2027-01-01.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
 | Товар | Платформа или вид | Страница на сайте |
 |---|---|---|
 | A Plague Tale: Innocence — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-a-plague-tale-innocence-xbox |
-| Abzu — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-abzu-xbox |
 | Agents of Mayhem — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-agents-of-mayhem-xbox |
 | Agony — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-agony-xbox |
 | Akinofa — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-akinofa-xbox |

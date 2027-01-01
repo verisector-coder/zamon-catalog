@@ -1,6 +1,6 @@
 # Подарочные карты
 
-Товаров в разделе: 90. Данные фида на 2026-12-31.
+Товаров в разделе: 91. Данные фида на 2027-01-01.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
@@ -85,6 +85,7 @@
 | Подарочная карта Xbox — Австралия | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-avstraliya |
 | Подарочная карта Xbox — Бразилия | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-braziliya |
 | Подарочная карта Xbox — Великобритания | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-velikobritaniya |
+| Подарочная карта Xbox — Венгрия | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-vengriya |
 | Подарочная карта Xbox — Европа | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-evropa |
 | Подарочная карта Xbox — Канада | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-kanada |
 | Подарочная карта Xbox — Колумбия | Подарочная карта Xbox | https://zamon.app/podarochnaya-karta-xbox-kolumbiya |

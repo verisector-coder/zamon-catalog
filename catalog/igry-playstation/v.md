@@ -1,6 +1,6 @@
 # Игры для PlayStation — V
 
-Товаров на этой странице: 9. Данные фида на 2026-12-31.
+Товаров на этой странице: 10. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -15,3 +15,4 @@
 | Vampire: The Masquerade® - Bloodlines™ 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-vampire-the-masquerade-bloodlines-2-ps5 |
 | Vampyr — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-vampyr-ps4-ps5 |
 | Viewfinder — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-viewfinder-ps4-ps5 |
+| VOID/BREAKER — PS5, цифровая версия | PS5 | https://zamon.app/kupit-void-breaker-ps5 |

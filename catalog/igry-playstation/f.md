@@ -1,6 +1,6 @@
 # Игры для PlayStation — F
 
-Товаров на этой странице: 49. Данные фида на 2026-12-31.
+Товаров на этой странице: 52. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -8,6 +8,7 @@
 |---|---|---|
 | F1 25 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-f1-25-ps5 |
 | Fable — PS5, цифровая версия | PS5 | https://zamon.app/kupit-fable-ps5 |
+| Fade to Silence — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-fade-to-silence-ps4-ps5 |
 | Fae Farm — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-fae-farm-ps4-ps5 |
 | Fallout 4 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-fallout-4-ps4-ps5 |
 | Fallout 76 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-fallout-76-ps4-ps5 |
@@ -39,12 +40,14 @@
 | FINAL FANTASY XII THE ZODIAC AGE — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-final-fantasy-xii-the-zodiac-age-ps4-ps5 |
 | Final Fantasy XV — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-final-fantasy-xv-ps4-ps5 |
 | Final Fantasy XVI — PS5, цифровая версия | PS5 | https://zamon.app/kupit-final-fantasy-xvi-ps5 |
+| Fishing: North Atlantic — PS5, цифровая версия | PS5 | https://zamon.app/kupit-fishing-north-atlantic-ps5 |
 | Five Elements Chess — PS5, цифровая версия | PS5 | https://zamon.app/kupit-five-elements-chess-ps5 |
 | Five Nights at Freddy's: Secret of the Mimic — PS5, цифровая версия | PS5 | https://zamon.app/kupit-five-nights-at-freddy-s-secret-of-the-mimic-ps5 |
 | Flamecraft — PS5, цифровая версия | PS5 | https://zamon.app/kupit-flamecraft-ps5 |
 | Flintlock: The Siege of Dawn — PS5, цифровая версия | PS5 | https://zamon.app/kupit-flintlock-the-siege-of-dawn-ps5 |
 | FNAF: Security Breach — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-fnaf-security-breach-ps4-ps5 |
 | Fobia - St Dinfna Hotel — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-fobia-st-dinfna-hotel-ps4-ps5 |
+| Football Manager 27 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-football-manager-27-ps5 |
 | FOR HONOR — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-for-honor-ps4-ps5 |
 | For The King II — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-for-the-king-ii-ps4-ps5 |
 | For The King — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-for-the-king-ps4-ps5 |

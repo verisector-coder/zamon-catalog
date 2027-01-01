@@ -1,6 +1,6 @@
 # Игры для Xbox — G
 
-Товаров на этой странице: 14. Данные фида на 2026-12-31.
+Товаров на этой странице: 13. Данные фида на 2027-01-01.
 
 [← Игры для Xbox](../igry-xbox.md) · [README](../../README.md)
 
@@ -19,4 +19,3 @@
 | Greedfall — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-greedfall-xbox |
 | Green Hell — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-green-hell-xbox |
 | Grid Legends — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-grid-legends-xbox |
-| Guns Gore and Cannoli — Xbox, цифровая версия | Xbox | https://zamon.app/kupit-guns-gore-and-cannoli-xbox |

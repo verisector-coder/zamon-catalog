@@ -1,6 +1,6 @@
 # Игры для PlayStation — N
 
-Товаров на этой странице: 30. Данные фида на 2026-12-31.
+Товаров на этой странице: 31. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -13,6 +13,7 @@
 | NBA 2K27 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-nba-2k27-ps5 |
 | Necromunda: Hired Gun — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-necromunda-hired-gun-ps4-ps5 |
 | Need for Speed Heat — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-heat-ps4-ps5 |
+| Need for Speed Payback — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-payback-ps4-ps5 |
 | Need for Speed Rivals — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-rivals-ps4-ps5 |
 | Need for Speed Unbound — PS5, цифровая версия | PS5 | https://zamon.app/kupit-need-for-speed-unbound-ps5 |
 | Need for Speed — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-need-for-speed-ps4-ps5 |

@@ -1,6 +1,6 @@
 # Игры для PlayStation — G
 
-Товаров на этой странице: 44. Данные фида на 2026-12-31.
+Товаров на этой странице: 46. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -28,6 +28,7 @@
 | God of War Ragnarök — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-ragnar-k-ps4-ps5 |
 | God of War Sons of Sparta — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-sons-of-sparta-ps5 |
 | God of War — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-god-of-war-ps4-ps5 |
+| God of Weapons — PS5, цифровая версия | PS5 | https://zamon.app/kupit-god-of-weapons-ps5 |
 | GODBREAKERS — PS5, цифровая версия | PS5 | https://zamon.app/kupit-godbreakers-ps5 |
 | Golf With Your Friends — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-golf-with-your-friends-ps4-ps5 |
 | Gorogoa — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-gorogoa-ps4-ps5 |
@@ -41,6 +42,7 @@
 | Graveyard Keeper — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-graveyard-keeper-ps4-ps5 |
 | GreedFall — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-greedfall-ps4-ps5 |
 | Green Hell — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-green-hell-ps4-ps5 |
+| GRIME II — PS5, цифровая версия | PS5 | https://zamon.app/kupit-grime-ii-ps5 |
 | Grizzy and the Lemmings - Crazy Party — PS5, цифровая версия | PS5 | https://zamon.app/kupit-grizzy-and-the-lemmings-crazy-party-ps5 |
 | Grounded 2 — PS5, цифровая версия | PS5 | https://zamon.app/kupit-grounded-2-ps5 |
 | Grounded — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-grounded-ps4-ps5 |

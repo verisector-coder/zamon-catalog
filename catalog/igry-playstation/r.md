@@ -1,6 +1,6 @@
 # Игры для PlayStation — R
 
-Товаров на этой странице: 44. Данные фида на 2026-12-31.
+Товаров на этой странице: 47. Данные фида на 2027-01-01.
 
 [← Игры для PlayStation](../igry-playstation.md) · [README](../../README.md)
 
@@ -9,6 +9,7 @@
 | Raft — PS5, цифровая версия | PS5 | https://zamon.app/kupit-raft-ps5 |
 | RAGE 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-rage-2-ps4-ps5 |
 | Railway Empire 2 — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-railway-empire-2-ps4-ps5 |
+| Ratatan — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ratatan-ps5 |
 | Ratchet & Clank: Rift Apart — PS5, цифровая версия | PS5 | https://zamon.app/kupit-ratchet-clank-rift-apart-ps5 |
 | Ravenswatch — PS4 и PS5, цифровая версия | PS4 и PS5 | https://zamon.app/kupit-ravenswatch-ps4-ps5 |
 | Rayman Legends Retold — PS5, цифровая версия | PS5 | https://zamon.app/kupit-rayman-legends-retold-ps5 |
@@ -47,6 +48,8 @@
 | RoboCop: Rogue City — PS5, цифровая версия | PS5 | https://zamon.app/kupit-robocop-rogue-city-ps5 |
 | RoboCop: Rogue City — Unfinished Business — PS5, цифровая версия | PS5 | https://zamon.app/kupit-robocop-rogue-city-unfinished-business-ps5 |
 | Roguebook — PS5, цифровая версия | PS5 | https://zamon.app/kupit-roguebook-ps5 |
+| Romancing SaGa 3: Destinies United — PS5, цифровая версия | PS5 | https://zamon.app/kupit-romancing-saga-3-destinies-united-ps5 |
+| ROMEO IS A DEAD MAN — PS5, цифровая версия | PS5 | https://zamon.app/kupit-romeo-is-a-dead-man-ps5 |
 | RuneScape: Dragonwilds — PS5, цифровая версия | PS5 | https://zamon.app/kupit-runescape-dragonwilds-ps5 |
 | Rust Console Edition — PS5, цифровая версия | PS5 | https://zamon.app/kupit-rust-console-edition-ps5 |
 | RV There Yet? — PS5, цифровая версия | PS5 | https://zamon.app/kupit-rv-there-yet-ps5 |

@@ -2,7 +2,7 @@
 
 Цифровые игры для ПК в Steam.
 
-Товаров в разделе: 3120. Данные фида на 2026-12-31.
+Товаров в разделе: 3120. Данные фида на 2027-01-01.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 

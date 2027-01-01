@@ -1,6 +1,6 @@
 # Игры
 
-Товаров в разделе: 1. Данные фида на 2026-12-31.
+Товаров в разделе: 1. Данные фида на 2027-01-01.
 
 [← README](../README.md) · данные: [catalog.json](../data/catalog.json), [catalog.csv](../data/catalog.csv)
 
